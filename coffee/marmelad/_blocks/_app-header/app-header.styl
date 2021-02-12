@@ -1,0 +1,362 @@
+.app-header
+	flex none
+	position fixed
+	top 0
+	left 0
+	width 100%
+	z-index 1001
+	height 115px
+	background-color #fff
+
+	&__inner
+		max-width 1532px
+		padding 26px 20px 22px
+		margin-left auto
+		margin-right auto
+		width 100%
+		
+	&__layouts
+		display flex
+		align-items center
+		
+	&__layout
+		display flex
+		align-items center
+		
+		&--logo
+			flex 1 1 auto
+			
+		&--call
+			margin-right 34px
+			
+	&__logo
+		flex 0 0 216px
+		margin-right 50px
+		
+		a
+			text-decoration none
+			font-size 0
+			display block
+			
+			svg
+				max-width 100%
+				
+	&__download-button
+		flex 0 0 234px
+		
+		a
+			max-width 234px
+			background-color transparent
+			display flex
+			align-items center
+			padding 10px 20px
+			border-radius 40px
+			border 1px solid #ededed
+			font-weight 600
+			font-size 14px
+			height 54px
+			
+			.svg-icon
+				width 12px
+				height 12px
+				margin-right 10px
+				fill #AFCA0B
+				
+			.adaptation-text
+				display none
+				
+			&:hover
+				border-color #000
+				
+				.svg-icon
+					fill #fff
+	
+	&__callback
+		margin-right 30px
+		flex 0 0 180px
+		width 180px
+		max-width 180px
+		
+		&-social
+			display none
+			
+	&__callback-title
+		font-size 14px
+		color #999
+		line-height 1.6
+		
+	&__callback-phone
+		a
+			text-decoration none
+			color #000
+			font-size 24px
+			line-height 1.5
+			
+	&__callback-button
+		display none
+		
+		a
+			display block
+			width 42px
+			height 42px
+			text-decoration none
+			padding 13px
+			border-radius 100%
+			border 1px solid #ededed
+			
+			.svg-icon
+				width 16px
+				height 16px
+				fill #000
+				vertical-align top
+		
+		&--social 
+			a 
+				.svg-icon 
+					width 20px
+					height 20px
+			
+	&__socials
+		display flex
+		align-items center
+		margin-right 70px
+		flex none
+		
+	&__socials-item
+		flex 0 0 22px
+		margin-right 18px
+		
+		&:last-child
+			margin-right 0
+			
+		a
+			text-decoration none
+			display block
+			width 22px
+			height 22px
+			
+			.svg-icon
+				width 22px
+				height 22px
+				fill #878787
+				vertical-align top
+				
+	&__form-button
+		flex 0 0 188px
+		width 188px
+		max-width 188px
+		margin-right 70px
+		
+		.default-button
+			max-width 188px
+			
+	&__menu-button-wrap
+		flex 0 0 54px
+		width 54px
+		max-width 54px
+			
+	&__menu-button
+		width 54px
+		height 54px
+		border-radius 100%
+		background-color #C5E311
+		display flex
+		align-items center
+		justify-content center
+		text-decoration none
+		transition background-color ease-out 0.2s
+		
+
+		
+		&.js-opening
+			.app-header__menu-button-icon
+				span
+					&:nth-child(1)
+						transform rotate(135deg)
+						top 6px
+						
+					&:nth-child(2)
+						opacity 0
+						left -10px
+						
+					&:nth-child(3)
+						transform rotate(-135deg)
+						width 24px
+						bottom 6px
+					
+			
+	&__menu-button-icon
+		display block
+		width 24px
+		height 14px
+		position relative
+		
+		span
+			position absolute
+			width 24px
+			height 2px
+			background-color #000
+			left 0
+			top 0
+			transform rotate(0deg)
+			transition all ease-in-out 0.3s
+			
+			&:nth-child(2)
+				top 6px
+				
+			&:nth-child(3)
+				top auto
+				bottom 0
+				width 19px
+				
+@media all and (max-width: 1520px)
+	.app-header
+		
+		&__layout
+			
+			&--call
+				margin-right 0
+				
+		&__form-button
+			margin-right 16px
+			
+@media all and (max-width: 1366px)
+	.app-header
+		height 80px
+		
+		&__inner
+			max-width 1000px
+			padding 6px 30px 7px
+		
+		&__logo
+			flex 0 0 163px
+			max-width 163px
+			width 163px
+			margin-right 40px
+			
+		&__download-button
+			flex 0 0 166px
+			width 166px
+			max-width 166px
+			
+			a
+				height 42px
+				font-size 0
+				
+				.adaptation-text
+					display block
+					font-size 14px
+					
+		&__menu-button-wrap
+			flex 0 0 42px
+			width 42px
+			max-width 52px
+					
+		&__menu-button
+			width 42px
+			height 42px
+			
+			span
+				width 18px
+				
+				&:nth-child(3)
+					width 13px
+					
+			&.js-opening
+				.app-header__menu-button-icon
+					span
+						&:nth-child(3)
+							width 18px
+							
+		&__form-button
+			flex 0 0 168px
+			width 168px
+			max-width 168px
+			
+			.default-button
+				height 42px
+				padding-left 20px
+				padding-right 20px
+				
+		&__socials
+			margin-right 40px
+			
+		&__callback
+			flex 0 0 145px
+			width 145px
+			max-width 145px
+			margin-right 18px
+			
+		&__callback-phone
+			a
+				font-size 20px
+				line-height 1.2
+				
+@media all and (max-width: 980px)
+	.app-header
+		background-color #fff !important
+		
+		&__logo
+			flex 0 0 134px
+			width 134px
+			max-width 134px
+			margin-right 24px
+			
+		&__callback
+			display none
+			
+		&__form-button
+			margin-right 23px
+			
+		&__socials
+			margin-right 23px
+			
+@media all and (max-width: 750px)
+
+	.app-header
+		height 60px
+		
+		&__menu-button-wrap
+			order -1
+			margin-left -13px
+			flex 0 0 84px
+			width 84px
+			max-width 84px
+		
+		&__callback
+			order 1
+			margin-right -13px
+			
+			&-button 
+				a 
+					border none
+		
+		&__inner
+			padding 9px 20px
+			
+		&__layout
+			
+			&--logo
+				justify-content space-between
+		
+		&__layout--call,&__download-button,&__callback-title,&__callback-phone
+			display none
+			
+		&__logo
+			margin-right 0
+			
+			svg
+				height 42px
+			
+		&__callback
+			display flex
+			flex 0 0 84px
+			width 84px
+			max-width 84px
+			font-size 0
+			
+		&__callback-button
+			display block
+			
+		&__menu-button
+			background-color transparent

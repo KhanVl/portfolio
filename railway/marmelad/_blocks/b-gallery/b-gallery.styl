@@ -1,0 +1,115 @@
+.b-gallery
+	padding-bottom 123px
+	overflow hidden
+	position relative
+	
+	& + .b-documents
+		
+		.b-documents__content 
+			padding-top 25px
+		
+
+	&__slider 
+		position relative
+		z-index 1
+		
+	&__items 
+		display flex
+		align-items center
+		
+	&__item 
+		outline none
+		padding 0 10px 
+		img 
+			width 100%
+			border-radius: 7px
+	
+	.slick-list
+		margin 0 -10px
+		
+	.slick-dots
+		display flex
+		margin-top 0
+		position absolute
+		bottom -45px
+		left 50%
+		transform translateX(-50%)
+		overflow hidden 
+		li 
+			width 10px
+			font-size 0
+			display flex
+			margin 0
+			border none 
+			button 
+				width 10px 
+				height 10px
+				border none 
+				padding 0
+				background #DBDBDB
+				margin 0
+				border-radius 50%
+				outline none 
+				
+			&.slick-active button ,
+			button:hover 
+				background #3485FF
+				
+				
+		li + li 
+			margin-left 8px
+			
+
+			
+	svg 
+		fill #929292
+		width 22px
+		height 22px
+			
+	.b-prev,
+	.b-next 
+		position absolute
+		z-index 2
+		top 50%
+		background #F3F4F6
+		border-radius 50%
+		width 56px 
+		height 56px
+		margin-top -28px 
+		display flex
+		align-items center
+		justify-content center
+		
+	.b-prev
+		left -12px
+		transform rotate(180deg)
+		
+	.b-next 
+		right -12px
+		
+	.slick-dots
+		li 
+			button 
+				&:active 
+					background #3485FF
+					
+				&:focus 
+					background #3485FF
+					
+	@media screen and (max-width: 1280px)
+		.b-prev,
+		.b-next 
+			position static
+			margin 0 5px
+			
+		&__arrows 
+			margin-bottom 40px 
+			display flex 
+			align-items center 
+			justify-content center
+			
+		&__heading 
+			margin-bottom 60px
+			
+
+			

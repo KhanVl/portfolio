@@ -1,0 +1,46 @@
+= yaml =
+pageTitle: Category
+siteName: 'HARDWICK'
+bodyMods: ''
+bodyClasses: ''
+scrollFixClasses: ''
+contentClasses: 'site-width'
+asideLeft: false
+asideRight: false
+layout: !!map
+    header : true
+    footer : true
+    left : false
+    right : false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% set pageInClass = true %}
+{% set contentSiteWidthClass = false %}
+
+{% block beforeContentBlock %}
+{% endblock %}
+
+{% block contentBg %}
+
+{% endblock %}
+
+{% block main %}
+<div class="site-width">
+	<div block="paths">
+		<a href="/">Главная</a> {{ _icon('arrow-right', { tag: 'span' }) }} <a href="#">Крепеж</a> {{ _icon('arrow-right', { tag: 'span' }) }} <span>Гвозди</span>
+	</div><!-- paths -->
+	<div class="d-t-box">
+		<h1>Гвозди</h1>
+		<a href="#modal2" class="question"><span><img src="img/question-mark.svg" alt=""></span>Как выбрать скобу?</a>
+	</div>
+</div>
+
+{% include 'product-list.html' %}
+
+
+{% endblock %}
+
+{% block afterContentBlock %}
+{% endblock %}

@@ -1,0 +1,264 @@
+.b-product
+	margin-bottom 52px
+	&__content
+		display flex
+		max-width 1004px
+	
+	&__nav 
+		width 86px
+		margin-right 20px
+	
+	&__thumbnails
+		padding 0
+		margin 0
+		list-style none
+		
+		li 
+			height 86px
+			background: #FFFFFF;
+			border: 1px solid #EFEFEF;
+			border-radius: 5px;
+			display: flex 
+			align-items center 
+			justify-content center 
+			transition .4s ease all 
+			margin-bottom 20px
+			padding 14px
+			cursor pointer
+			
+			img 
+				max-height 100%
+			
+			&:hover, &.tns-nav-active
+				border-color #98B115;
+	
+	&__slider
+		display: flex 
+		&-wrapper 
+			font-size 0
+			line-height 0
+			flex 1
+			background: #FFFFFF;
+			border: 1px solid #EFEFEF
+			border-radius: 5px;
+			
+		
+		&-item
+			display: flex !important
+			justify-content center 
+			align-items center 
+			min-height 300px		
+			cursor: url(../img/search.svg), auto;
+		
+	&__img
+		width 60%
+		position relative
+		display flex
+		align-items flex-start
+		margin-right 30px
+		justify-content space-between
+		margin-bottom 20px
+	.b-fov 
+		color #DCDCDC
+		position absolute
+		top 20px
+		right 20px
+		z-index 422
+		cursor pointer
+		&:hover
+			color #E5546C
+			text-decoration none
+			
+	&__info
+		display flex
+		flex-direction column
+		width 51%
+		
+	&__title
+		color #403129
+		font-weight: bold;
+		font-size: 30px;
+		line-height: 1.2
+		
+	&__rating
+		margin-bottom 20px
+		a
+			color #EFEFEF	
+			&:hover
+				color #98B115
+				text-decoration none
+				
+	&__note
+		color #857F71
+		font-size: 14px;
+		line-height: 1.21
+		margin-bottom 40px
+		
+	&__info-price
+		display flex	
+		
+	&__purchase
+		display flex
+		justify-content space-between
+		flex-direction column
+		margin-right 95px
+		
+	&__price
+		color #C5C5C5
+		font-size: 14px;
+		line-height: 1.21
+		margin-bottom 15px
+		b
+			font-size 20px
+			line-height 1.2
+			
+	.btn--2
+		width 100%
+		margin-bottom 15px	
+			
+	&__cart
+		display flex
+		justify-content space-between	
+		flex-direction column	
+		
+	.b-amount 
+		display flex 
+		align-items center
+		
+		&__number 
+			border 1px solid #EFEFEF
+			padding 11px 14px 11px 15px
+			font-size 14px
+			line-height 1.21
+			text-align center
+			color #403129
+		
+	.b-amount__button 
+		background #98B115
+		border-radius 5px 0px 0px 7px
+		border none 
+		display flex 
+		align-items center
+		padding 19px 17px 18px 18px 
+		outline none 
+		&--plus
+			background #98B115
+			border-radius 0px 5px 5px 0px
+			padding 13px 17px 12px 18px	
+	
+	.tns-controls
+		button 
+			right auto 
+			left 1px
+			width 86px
+			height 30px
+			&[data-controls="prev"]
+				top -10px
+				margin-top -25px
+				transform: rotate(180deg);
+			
+			&[data-controls="next"]
+				transform: rotate(0);
+				top 100%
+				margin-top 0px
+			
+			&[disabled]
+				opacity 0
+				visibility hidden
+			
+			svg 
+				width 20px
+				height 11px
+			
+		
+	@media (max-width 1024px)
+		padding-top 30px
+		
+		&__thumbnails 
+			li
+				height 40px
+				padding 5px
+				
+		.tns-controls
+			button 
+				width 40px
+				height 30px
+				&[data-controls="prev"]
+					top -0
+					margin-top 0
+				
+				&[data-controls="next"]
+					top auto 
+					margin 0
+					bottom 0
+		&__nav 
+			width 40px
+			padding 40px 0
+			margin: auto 20px auto 0
+	
+		&__content
+			flex-direction column
+			
+		&__img
+			width 100%
+				
+		&__info
+			width 100%
+			
+		&__cart
+			justify-content normal
+			
+		&__price
+			margin-right 20px
+			font-size 12px
+			
+		.b-amount
+			margin-right 20px	
+			
+	@media (max-width 768px)
+	
+		&__title
+			display none
+			
+		&__note
+			display none
+			
+		&__rating
+			display none				
+			
+	@media (max-width 480px)
+		
+		.b-amount
+			margin-right 0
+		
+		&__slider-item
+			min-height 235px
+	
+		&__info-price
+			flex-direction column
+			
+		&__purchase
+			display flex
+			flex-direction unset
+			margin-right 0
+			margin-bottom 20px		
+			
+			
+		&__price
+			width 35%
+			margin-bottom 0
+			
+		.btn
+			justify-content center	
+			width 100%
+			margin-bottom 15px
+			
+		.btn--2
+			margin-bottom 0
+			
+		&__cart
+			flex-direction column-reverse	
+			
+
+																	
+

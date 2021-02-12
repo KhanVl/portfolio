@@ -1,0 +1,280 @@
+.b-reviews
+	position relative
+	overflow hidden
+	z-index 1
+	
+	&__content 
+		position relative
+		z-index 1
+	
+		&:after  
+			content ''
+			display block
+			position absolute
+			z-index -1
+			pointer-events none
+			background url(../img/uk_2.svg) 0 0 no-repeat 
+			width: 159px;
+			height: 239px;
+			left -255px
+			top 20px
+	
+	&__header 
+		display flex
+		justify-content space-between
+		align-items center
+	
+	&__title 
+		flex 1 
+		margin 0 
+		line-height 1
+	
+
+
+	&__inner
+		margin-right -550px
+	
+	&__slider 
+		display inline-flex
+		padding 60px 0 140px
+		
+		&:not(.tns-slider)
+			flex-wrap wrap
+	
+	.tns-ovh
+		overflow inherit
+		
+
+	&__item 
+		background-color: white;
+		width 625px
+		padding 64px 64px 45px
+		border-radius: 10px;
+		box-shadow: inset 0 0 0 1px #dce7fd, 3.3px 47.9px 92px rgba(17, 17, 17, 0.09);
+		display flex 
+		flex-direction column 
+		position relative
+		z-index 1
+		
+		&:before 
+			content ''
+			display block
+			position absolute
+			right 50px
+			top 50px
+			background url(../img/quote.svg) 0 0 no-repeat
+			width: 69px;
+			height: 53px;
+			z-index -1
+		
+		&-wrap 
+			display inline-flex !important
+			opacity 0
+			padding-right 50px
+			transition .4s ease opacity
+			
+			&.tns-slide-active
+				opacity 1
+
+		
+		&-text 
+			font-size: 16px;
+			font-weight: 500;
+			line-height: 22px;
+			border-bottom 1px solid #DADADA
+			height 130px
+			overflow hidden
+			position relative
+			padding-right 40px
+			margin-bottom 48px
+			
+			&:before 
+				content ''
+				display block
+				position absolute
+				left 0
+				right 0
+				bottom 15px
+				z-index 1
+				height 40px
+				background: rgb(255,255,255);
+				background: linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(255,255,255,.3) 100%);
+			
+			&:after 
+				content ''
+				display block
+				position absolute
+				left 0
+				right 0
+				bottom 0
+				height 20px
+				background-color #fff
+				z-index 1
+		
+		&-content 
+			display flex
+			justify-content space-between
+			align-items center
+		
+		&-logo 
+			width 120px
+			margin-left 10px
+		
+		&-user 
+			display flex
+			align-items center 
+			flex 1  
+		
+		&-in 
+			flex 1 
+		
+		&-icon 
+			width 35px
+			margin-right 30px
+			font-size 0
+			line-height 0
+			
+			.svg-icon 
+				width: 35px;
+				height: 35px;
+				fill: #00abd8;
+		
+		&-name 
+			color #000
+			font-size: 14px;
+			font-weight: 700;
+			line-height: 1;
+			margin-bottom 6px
+		
+		&-date 
+			font-size: 12px;
+		
+
+	&__star 
+		display flex
+		margin-bottom 50px
+		
+		.svg-icon 
+			width: 16px;
+			height: 16px;
+			fill: #d2d2d2;
+			margin-right 5px
+			
+			&.active 
+				fill: #ffbf27;
+				
+
+
+	&,
+	&__inner
+		opacity 0
+		transition 1s ease all
+		transform translateX(-100px)
+		
+	&__inner
+		transition-delay: 0.3s;
+
+
+	&.is-visible
+		opacity 1
+		transform translate(0)
+		
+		.b-reviews
+			&__inner
+				opacity 1
+				transform translate(0)
+	
+
+	@media screen and (max-width: 1280px) 
+		
+		&:after 
+			top 33px
+			right -52px
+		
+		&__slider 
+			padding-bottom 92px
+		
+		&__item 
+			&-wrap 
+				padding-right 30px
+		
+		&__header 
+			margin-bottom -10px
+			align-items flex-end
+	
+	@media screen and (max-width: 640px) 
+		
+		&:before, 
+		&:after 
+			content none 
+		
+		&__slider 
+			padding-bottom 130px
+		
+		&__button 
+			position absolute
+			z-index 1
+			bottom 50px
+			left 50%
+			transform translateX(-50%)
+		
+		&__header 
+			margin-bottom -30px
+		
+		&__item
+			width 320px
+			padding 40px 25px 30px 
+			
+			&:before 
+				width: 42px;
+				height: 32px;
+				right 30px
+				top 30px
+			
+			&-wrap 
+				padding-right 15px
+			
+			&-content 
+				display block
+			
+			&-user 
+				margin-bottom 16px
+			
+			&-icon 
+				width 25px
+				margin-right 20px
+				
+				.svg-icon 
+					width 25px
+					height 25px
+			
+			&-name 
+				font-size 12px
+				margin-bottom 4px
+			
+			&-date 
+				font-size 10px
+			
+			&-logo 
+				margin-left 0
+			
+			&-text 
+				height 174px
+				font-size 12px
+				line-height: 18px;
+				margin 0 -24px 25px
+				padding 0 25px 
+		
+		&__star 
+			margin-bottom 40px
+
+					
+
+	@media screen and (max-width: 360px) 
+		
+		&__item 
+			width 260px
+			
+			&-wrap 
+				padding-right 10px
+			

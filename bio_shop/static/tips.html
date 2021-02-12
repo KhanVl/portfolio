@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="ru">
+
+    <head>
+
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <meta name="theme-color" content="">
+
+        <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+        <meta name="format-detection" content="telephone=no">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<link type="image/png" href="favicon.png" rel="icon">
+
+        <meta name="msapplication-tap-highlight" content="no">
+
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+
+        <meta name="MobileOptimized" content="320">
+        <meta name="HandheldFriendly" content="True">
+
+        
+        <!-- Primary Meta Tags -->
+        <meta name="title" content="tips - Marmelad v6.10.4 / develop">
+        <meta name="description" content="Заготовка фронтенд проекта для продвинутых и начинающих 🤘">
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://github.com/solversgroup/marmelad">
+        <meta property="og:title" content="tips">
+        <meta property="og:description" content="Заготовка фронтенд проекта для продвинутых и начинающих 🤘">
+        <meta property="og:image" content="https://github.com/solversgroup/marmelad/blob/master/marmelad.svg?sanitize=true">
+
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary_large_image">
+        <meta property="twitter:url" content="https://github.com/solversgroup/marmelad">
+        <meta property="twitter:title" content="tips">
+        <meta property="twitter:description" content="Заготовка фронтенд проекта для продвинутых и начинающих 🤘">
+        <meta property="twitter:image" content="https://github.com/solversgroup/marmelad/blob/master/marmelad.svg?sanitize=true">
+        
+
+        <title>tips - Marmelad v6.10.4 / develop</title>
+
+        <link rel="stylesheet" href="css/app.css">
+        <link rel="stylesheet" href="css/plugins.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+        
+
+
+    </head>
+
+    <body class="app">
+
+		<div class="svg-sprite-wrapper"></div>
+
+        <!--[if lte IE 9]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+        <![endif]-->
+
+        <div class="app__wrapper">
+
+            <header class="app-header">
+    <div class="app-header__fixBlock">
+        <div class="app-header__inner site-width">
+            <a href="/static/" class="app-header__logo"><img src="img/logo_head.svg" alt=""></a><!-- <= logo -->
+            <nav class="app-header__mainMenu">
+                <ul class="mainMenuUl">
+                    <li><a href="#">Каталог товаров</a>
+                        <ul>
+                            <li><a href="#">Препараты</a></li>
+                            <li><a href="#">Инвентарь</a></li>
+                            <li><a href="#">Литература</a></li>
+                            <li><a href="#">Швейная продукция</a></li>
+                            <li><a href="#">Для уничтожения крыс и мышей</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">О компании</a>
+                        <ul>
+                            <li><a href="/static/history.html">История</a></li>
+                            <li><a href="#">Пирозводство</a></li>
+                            <li><a href="/static/laboratory.html">Лаборатория</a></li>
+                            <li><a href="/static/achievements.html">Достижения</a></li>
+                            <li><a href="/static/certificates.html">Сертификаты</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Сотрудничество</a>
+                        <ul>
+                            <li><a href="#">Дистрибьюторам</a></li>
+                            <li><a href="#">Карьера</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Информация</a>
+                        <ul>
+                            <li><a href="/static/companysNews.html">Новости компании</a></li>
+                            <li><a href="#">Советы по уходу</a></li>
+                            <li><a href="#">Союз пчеловодов</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Доставка и оплата</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="app-header__mobBasketcontainer">
+                <div class="app-header__mobAccount">
+      <div class="svg-icon svg-icon--user_ico" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#user_ico"></use>
+        </svg>
+      </div>
+    <a href="#">Вход</a> / <a href="#">Регистрация</a></div><!-- <= mobAccount -->
+                <a href="#" class="app-header__basket"><span class="app-header__basket-icon">
+      <div class="svg-icon svg-icon--shop_ico" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#shop_ico"></use>
+        </svg>
+      </div>
+    <span class="app-header__basket-number">1</span></span><span class="app-header__basket-button">Корзина</span></a>
+                <a href="#" class="app-header__menu-button b-aside-menu-btn"></a><!-- <= b-aside-menu-btn -->
+            </div><!-- <= mobBasketcontainer -->
+        </div><!-- <= inner -->
+    </div><!-- <= fixBlock -->
+</header><!-- b:app-header -->
+
+<div class="b-aside-menu">
+    <div class="b-aside-menu__content">
+        <div class="b-aside-menu__navs">
+            <div class="b-aside-menu__scroller">
+                <div class="b-aside-menu__head">
+                    <a class="b-aside-menu__logo-link" href="http://{$smarty.server.HTTP_HOST}">
+                        <img class="b-aside-menu__logo" src="img/logo_head.svg">
+                    </a>
+                    <div class="b-aside-menu__close"></div>
+                </div>
+                <div class="b-aside-menu__scroller-content">
+                    <div class="b-aside-menu__phones">
+                        <a href="tel:+79854112620">+7 (985) 411-26-20</a><!-- <= phone -->
+                        <a href="tel:+74956076781">+7 (495) 607-67-81</a><!-- <= phone -->
+                        <a href="tel:+74956086481">+7 (495) 608-64-81</a><!-- <= phone -->
+                    </div><!-- <= phones -->
+                </div>
+                <div class="b-aside-menu__foot"></div>
+            </div>
+        </div>
+    </div>
+    <div class="b-aside-menu__overlay"></div>
+</div>
+
+            
+
+
+            <div class="app__content site-width">
+
+                <main class="app__main">
+                    
+<div class="b-path"><a href="/static/">Главная</a> — <a href="/static/InformationNews.html">Информация</a> — <a href="#">Советы по уходу</a> — Органическое пчеловодство и экологические препараты для лечения пчел</div><!-- /b-path -->
+
+<div class="productionSlider productionSlider--news">
+	<div class="productionSlider__inner">
+		<div class="productionSlider__slider">
+			<a href="img/slider6.jpg" class="productionSlider__item spotlight" style="background-image: url(img/slider6.jpg);"><img src="img/slider6.jpg" alt=""></a><!-- <= item -->
+		</div><!-- <= slider -->
+		<ul class="productionSlider__thumbnails">
+			<li>
+				<span style="background-image: url(img/slider6.jpg);"></span>
+			</li>
+		</ul><!-- <= thumbnails -->
+	</div><!-- <= inner -->
+</div><!-- productionSlider -->
+
+<div class="b-date">13.11.2017</div>
+
+<h1>Органическое пчеловодство и экологические препараты для лечения пчел</h1>
+
+<h2>
+Лечебные и диетические качества меда давно известны. Особенно ценятся в мировой практике продукты так называемого органического пчеловодства, которое начинает набирать обороты и в нашей стране. В отличие от индустриального способа производства, органический запрещает размещать пасеку вблизи полей, на которых используют агрохимию и генномодифицированные культуры, а также, согласно законодательству Европейского Союза по вопросам безопасности и качества органической продукции пчеловодства, формулируются определенные правила профилактики болезней и ветеринарного лечения пчел. Cтандарты на органическое пчеловодство и органический мед в Российской Федерации пока отсутствуют.  
+</h2>
+
+<p>
+	Когда человечество устало травить себя и окружающую среду пестицидами, начались поиски альтернативы. Ученые повернулись в сторону природных соединений, не обладающих ужасающим перечнем ограничений в применении и побочных действий. Среди объектов оказались и эфирные масла, которым и в природе приписывают свойство отгонять вредителей. В последние годы ЗАО «Агробиопром» в своих новых разработках стал примененять эфирные масла и их компоненты в качестве экологически безопасных средств для борьбы с заболеваниями пчел.
+</p> 
+<p>
+	В настоящее время самым серьезным препятствием на пути развития пчеловодства продолжает считаться варроатоз – самая страшная болезнь пчёл. Несмотря на более чем 40-летний период изучения этой болезни и способов борьбы с ней, болезнь продолжает прогрессировать, менять формы, течение и патогенность.
+</p>
+<p>
+	Не менее опасным заболеванием также является акарапидоз. Он вновь начинает распространяться на территории постсоветского пространства. Коварство акарапидоза заключается в том, что от момента заражения пчелиной семьи до появления первых клинических признаков (раскрылица, прыганье и ползанье перед летком, ослабление и полная гибель семей пчёл) проходит 3 – 5 лет. Поэтому чаще это заболевание замечают, когда им поражено большинство семей пасеки. Многолетнее использование на пасеке одного и того же препарата при варроатозе и акарапидозе пчел приводит к появлению популяции этих клещей, устойчивых к применяемым акарицидам. В связи с этим, ЗАО «Агробиопром» предлагает, наряду с уже зарекомендовавшими себя, как высокоэффективные  — Амипол-Т, Апидез, Варроадез, Флувалидез новый, экологически чистый, на основе натуральных эфирных масел препарат ЭКОПОЛ. Одно из существенных качеств препарата — экологическая чистота. При его применении устраняются не только указанные выше заболевания, но и другие патогенные микроорганизмы. ЭКОПОЛ – акарицидное средство в форме пластин, содержащее в качестве действующих веществ, следующие эфирные масла с высокой степенью очистки и высоким содержанием действующих веществ: тимьяновое (с содержанием тимола и карвакрола до 60%), полыни горькой (с содержанием камфоры до 35%), кориандровое (с содержанием цинеола до 80%) и мятное (до 50% ментола). Эфирные масла, входящие в состав Экопола, обладают ярко выраженным акарицидным и репеллентным действием против варроатоза, акарапидоза и восковой моли. Его применение не приводит к возникновению резистентных популяций клещей. Другой натуральный препарат, для борьбы с варроатозом, это БИСАНАР. В его состав входят тимол, щавелевая кислота, пихтовое и кориандровое масло. Экофумидез  — картонные пластины, пропитанные муравьинной кислотой и покрытые эвколиптовым маслом. Их применение также не вызывает привыкания у клещей Варроа.
+
+</p>
+<p>
+	Тимол обладает выраженными акарицидными, бактерицидными и фунгицидными свойствами. Применяется для лечения варроатоза и акарапидоза пчел, а также для профилактики нозематоза, аскосфероза и гнильцовых заболеваний расплода пчел. Чтобы предупредить появление устойчивых генераций клещей, рекомендуется использовать препараты на основе действующих веществ из различных химических групп. Так, муравьиная кислота — одно из самых экологически чистых средств, для лечения пчел. Это природный продукт, который всегда присутствует в цветочном и падевом меде. На воздухе муравьиная кислота распадается на углекислый газ и воду и не загрязняет продукты пчеловодства. Она обладает широким спектром действия, успешно применяется при лечении варроатоза и акарапидоза пчел, ее используют для профилактики аскосфероза, нозематоза и гнильцовых болезней, ее пары уничтожают восковую моль и других паразитов пчелиной семьи, одновременно дезинфицируя улей и соты. Щавелевая кислота является двухосновной кислотой, при нагревании переходит в одноосновную (муравьиную) с выделением углекислого газа. Поэтому, исключая процесс нагревания, она с тимолом используется в препарате Бисанар.
+</p>
+<p>
+	Здоровая пасека — одна из главных задач пчеловода. И без дезинфекции здесь не обойтись. Ее проводят как с профилактической целью, так и для ликвидации очага заболевания. В комплексе мероприятий по профилактике и лечению болезней пчел большое значение имеет дезинфекция ульев, сотов, разного пчеловодного инвентаря и материалов, на которые могут попадать возбудители. Для проведения этих необходимых мероприятий на пасеке, ЗАО «Агробиопром» предлагает ДЕЗИНФЕКТОН — новое дезинфицирующее средство широкого спектра действия, разработанное в соответствии с требованиями западноевропейских стандартов, которое в своем составе содержит галлопирид (военная разработка для дезинфекции ран в полевых условиях), молочная кислота и экстракт прополиса.  Препарат обладает бактерицидным, вирулицидным, фунгицидным и спороцидным свойствами. Действует на граммположи-тельные и граммотрицательные микроорганизмы, а также на возбудителей грибковых болезней пчел. В результате функциональный состав АДВ, разрушает оболочку бактерий и вирусов в несколько раз быстрее по сравнению с другими дезинфектантами. Рекомендуется для дезинфекции ульев против возбудителей нозематоза, аскофероза, гнильцовых, а также других заболеваний, вызываемых патогенными микроорганизмами.
+</p>
+<p>
+	Необходимо отметить, что препараты, изготовленные на основе растительного сырья, не являются основными средствами лечения болезней пчел. Их эффективность несколько ниже, чем у препаратов химического происхождения. Однако в большинстве случаев они позволяют существенно снизить количество обработок химическими препаратами, значительно повысить их терапевтическую эффективность, снизить степень их отрицательного воздействия на пчел за счет повышения иммунитета пчел.
+</p>
+<div class="b-social">
+	<div class="b-social__title">Поделиться новостью</div>
+	<div class="b-social__cotnent">
+		<a href="#" target="_blank"><img src="img/soc1.png" alt=""></a>
+		<a href="#" target="_blank"><img src="img/soc2.png" alt=""></a>
+		<a href="#" target="_blank"><img src="img/soc3.png" alt=""></a>
+		<a href="#" target="_blank"><img src="img/soc4.png" alt=""></a>
+	</div>
+</div><!-- b-social -->
+
+<div class="b-offer">
+	<div class="b-offer__content">
+		<ul class="b-offer__controls">
+			<li class="prev"></li>
+			<li class="next"></li>
+		</ul>
+		<div class="b-offer__slider">
+			<div class="b-offer__slider-item">
+				<div class="b-offer__item b-offer__item--orange">
+					<div style="background-image: url(img/tovar_1.jpg);" class="b-offer__image">
+						<div class="b-offer__labels">
+							<div class="b-offer__label b-offer__label--news">новинка</div>
+						</div>
+						<div class="b-offer__icon">
+							<img src="img/tovar_ico_1.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" class="b-offer__name">Дезинфектон</a>
+					<div class="b-offer__bottom">
+						<div class="b-offer__text">Для дезинфекции ульев и  пчеловодческого инвентаря</div>
+						<a href="/static/product.html" class="b-offer__more">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div class="b-offer__slider-item">
+				<div class="b-offer__item b-offer__item--green">
+					<div style="background-image: url(img/tovar_2.jpg);" class="b-offer__image">
+						<div class="b-offer__labels">
+							<div class="b-offer__label b-offer__label--hit">ХИТ</div>
+						</div>
+						<div class="b-offer__icon">
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" class="b-offer__name">Шампунь антибактериальный</a>
+					<div class="b-offer__bottom">
+						<div class="b-offer__text">для профилактики и лечения заболеваний кожи</div>
+						<a href="/static/product.html" class="b-offer__more">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div class="b-offer__slider-item">
+				<div class="b-offer__item b-offer__item--green">
+					<div style="background-image: url(img/tovar_2.jpg);" class="b-offer__image">
+						<div class="b-offer__labels">
+							<div class="b-offer__label b-offer__label--hit">ХИТ</div>
+						</div>
+						<div class="b-offer__icon">
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" class="b-offer__name">Шампунь антибактериальный</a>
+					<div class="b-offer__bottom">
+						<div class="b-offer__text">для профилактики и лечения заболеваний кожи</div>
+						<a href="/static/product.html" class="b-offer__more">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div class="b-offer__slider-item">
+				<div class="b-offer__item b-offer__item--green">
+					<div style="background-image: url(img/tovar_2.jpg);" class="b-offer__image">
+						<div class="b-offer__labels">
+							<div class="b-offer__label b-offer__label--hit">ХИТ</div>
+						</div>
+						<div class="b-offer__icon">
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" class="b-offer__name">Шампунь антибактериальный</a>
+					<div class="b-offer__bottom">
+						<div class="b-offer__text">для профилактики и лечения заболеваний кожи</div>
+						<a href="/static/product.html" class="b-offer__more">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+
+			<div class="b-offer__slider-item">
+				<div class="b-offer__item b-offer__item--orange">
+					<div style="background-image: url(img/tovar_1.jpg);" class="b-offer__image">
+						<div class="b-offer__labels">
+							<div class="b-offer__label b-offer__label--news">новинка</div>
+						</div>
+						<div class="b-offer__icon">
+							<img src="img/tovar_ico_1.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" class="b-offer__name">Дезинфектон</a>
+					<div class="b-offer__bottom">
+						<div class="b-offer__text">Для дезинфекции ульев и  пчеловодческого инвентаря</div>
+						<a href="/static/product.html" class="b-offer__more">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div class="b-offer__slider-item">
+				<div class="b-offer__item b-offer__item--green">
+					<div style="background-image: url(img/tovar_2.jpg);" class="b-offer__image">
+						<div class="b-offer__labels">
+							<div class="b-offer__label b-offer__label--hit">ХИТ</div>
+						</div>
+						<div class="b-offer__icon">
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" class="b-offer__name">Шампунь антибактериальный</a>
+					<div class="b-offer__bottom">
+						<div class="b-offer__text">для профилактики и лечения заболеваний кожи</div>
+						<a href="/static/product.html" class="b-offer__more">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div class="b-offer__slider-item">
+				<div class="b-offer__item b-offer__item--green">
+					<div style="background-image: url(img/tovar_2.jpg);" class="b-offer__image">
+						<div class="b-offer__labels">
+							<div class="b-offer__label b-offer__label--hit">ХИТ</div>
+						</div>
+						<div class="b-offer__icon">
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" class="b-offer__name">Шампунь антибактериальный</a>
+					<div class="b-offer__bottom">
+						<div class="b-offer__text">для профилактики и лечения заболеваний кожи</div>
+						<a href="/static/product.html" class="b-offer__more">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div class="b-offer__slider-item">
+				<div class="b-offer__item b-offer__item--green">
+					<div style="background-image: url(img/tovar_2.jpg);" class="b-offer__image">
+						<div class="b-offer__labels">
+							<div class="b-offer__label b-offer__label--hit">ХИТ</div>
+						</div>
+						<div class="b-offer__icon">
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" class="b-offer__name">Шампунь антибактериальный</a>
+					<div class="b-offer__bottom">
+						<div class="b-offer__text">для профилактики и лечения заболеваний кожи</div>
+						<a href="/static/product.html" class="b-offer__more">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+
+		</div>	
+	</div>
+</div><!-- b-offer -->
+
+
+                </main><!-- e:main -->
+
+                
+
+                
+
+            </div><!-- b:m-content -->
+
+            
+
+
+            <footer class="app-footer">
+    <div class="app-footer__inner site-width">
+    	<a href="#" class="app-footer__logo"><img src="img/logofoot.png" alt=""></a>
+		<div class="app-footer__info">
+			<div class="app-footer__contacts">
+				<div class="app-footer__address"><span>Адрес:</span> 107140 Россия, г. Москва, Орликов переулок д. 3, стр. 1</div>
+				<div class="app-footer__workTime"><span>Режим работы:</span> <strong>Понедельник - пятница <br>с 9:30 - 17:30</strong></div>
+				<div class="app-footer__phones">
+					<a href="tel:+79854112620" class="app-footer__phone">+7 (985) 411-26-20</a>
+					<a href="tel:+74956076781" class="app-footer__phone">+7 (495) 607-67-81</a>
+					<a href="tel:+74956086481" class="app-footer__phone">+7 (495) 608-64-81</a>
+				</div>
+				<div class="app-footer__copyright">© 2020 ООО «ЗАО Агробиопром». ВСЕ ПРАВА ЗАЩИЩЕНЫ.</div>
+			</div>
+			<nav class="app-footer__botMenu">
+				<ul>
+					<li><a href="#">О компании</a>
+						<ul>
+							<li><a href="/static/history.html">История</a></li>
+							<li><a href="/static/achievements.html">Достижения</a></li>
+							<li><a href="/static/production.html">Производство</a></li>
+							<li><a href="/static/laboratory.html">Лаборатория</a></li>
+							<li><a href="#">Документы</a></li>
+						</ul>
+					</li>
+					<li><a href="#">Каталог товаров</a>
+						<ul>
+							<li><a href="#">Препараты</a></li>
+							<li><a href="#">Инвентарь</a></li>
+							<li><a href="#">Литература</a></li>
+							<li><a href="#">Швейная продукция</a></li>
+						</ul>
+					</li>
+					<li><a href="#">Сотрудничество</a>
+						<ul>
+							<li><a href="#">Дистрибьюторам</a></li>
+							<li><a href="#">Вакансии</a></li>
+						</ul>
+					</li>
+					<li><a href="#">Информация</a>
+						<ul>
+							<li><a href="#">Советы по уходу</a></li>
+							<li><a href="#">Союз пчеловодов</a></li>
+							<li><a href="/static/companysNews.html">Новости компании</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>
+		</div>
+    </div>
+</footer>
+  
+
+        </div><!-- b:wrapper -->
+
+        <script src="js/vendors/jquery-3.4.1.min.js"></script>
+        <script src="js/plugins.min.js"></script>
+        <script src="js/app.js"></script>
+        <script>
+            $('body .svg-sprite-wrapper').load('/svg-sprite.html');
+        </script>
+    </body><!-- b:w-page -->
+</html>

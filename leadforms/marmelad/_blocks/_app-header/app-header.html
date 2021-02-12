@@ -1,0 +1,39 @@
+<header block="app-header" >
+	<div elem="part" mods="top">
+		<div elem="content" class="site-width">
+			<a href="/" elem="logo">
+				<img src="img/logo1.svg" alt="">
+				<img src="img/logo_text1.svg" alt="">
+				<img src="img/logo_text2.svg" alt="">
+			</a>
+			<div elem="links">
+				<a elem="link" href="#">Создать квиз</a>
+				<a block="b-lk" href="#">Личный кабинет {{ _icon('lock') }}</a>
+			</div>
+			<a block="m-button" href="#">{{ _icon('menu') }}</a>
+		</div>
+	</div>	
+	<div elem="part" mods="bottom">
+		<a block="m-close" >{{ _icon('close') }}</a>
+	    <div elem="content" class="site-width">
+			<div elem="soc">
+				<a href="#" target="_blank" style="color: #4F7DB3;">
+					<img src="img/soc1.svg" alt="">
+					вконтакте
+				</a>
+				<a href="#" target="_blank" style="color: #3A569A;">
+					<img src="img/soc2.svg" alt="">
+					facebook
+				</a>
+			</div>
+			<div elem="menu">
+				{% include 'b-menu.html' %}
+			</div>
+			<div elem="links" mods="mobile">
+				<a elem="link" href="#">Создать квиз</a>
+				<a block="b-lk" href="#">Личный кабинет {{ _icon('lock') }}</a>
+			</div>
+	    </div>
+	</div>
+</header>
+<!-- b:app-header -->

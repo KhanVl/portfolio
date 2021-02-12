@@ -1,0 +1,149 @@
+.b-links
+	
+	&-title 
+		font-size: 48px;
+		line-height: 130%;
+		color: #000000;
+		padding-right 60px
+		
+	&__list 
+		flex none
+		display flex
+		flex-wrap wrap
+		justify-content space-between
+		padding 0
+		margin 0 0 0 -40px
+		list-style none
+		margin-bottom 20px
+		
+		li 
+			width 33%
+			margin-top 40px
+			display flex
+
+	&__link, .r-tabs-anchor
+		margin-left 40px
+		background: linear-gradient(0deg, #FFFFFF, #FFFFFF), linear-gradient(0deg, #00111B, #00111B), linear-gradient(199.96deg, #F3F3F3 0%, #FAFAFA 100%);
+		box-shadow: 0px 5px 15px #E7F0F3;
+		display flex
+		padding 48px 50px 34px 53px
+
+	.r-tabs-state-active .r-tabs-anchor, .r-tabs-anchor:hover 
+		background #643964
+		color #fff
+		transition 0.4s ease all
+		
+		.path1
+			stroke #FA1A8E
+			
+		.path2 
+			stroke #fff
+		
+		&:before,
+		&:after 
+			background-color #FFF
+			
+		
+
+			
+		
+
+	&__text
+		font-size 18px
+		line-height 1.5
+		
+		
+	&__icon
+		width 145px
+		
+	.path1
+		stroke #850986
+		
+	.path2 
+		stroke #000
+
+	@media( max-width 1280px )
+		
+		&__text 
+			font-size 16px
+			line-height 1.2
+			
+		&__list 
+			margin 0 0 0 -20px	
+			a
+				margin-left 20px
+				padding 35px 35px 30px 35px
+			
+		&__icon
+			width 96px
+	
+	@media screen and (max-width: 1024px)
+	
+		&__text 
+			flex 1
+		
+		&__icon 
+			width 75px
+	
+		&--tabs  
+			
+			.b-links__list 
+				display none
+		
+		&-title 
+			font-size 32px
+		
+		.r-tabs-accordion-title
+			display block
+			margin-top 10px
+		
+		.t-block
+			margin-bottom 40px
+		
+		&__list 
+			display block
+			margin 0
+			
+			li 
+				width 100%
+				margin-top 10px
+
+		&__link, .r-tabs-anchor 
+			padding: 15px 20px 15px 0
+			align-items center 
+			margin 0
+			margin-left 0
+			width 100%
+				
+		
+		&__icon 
+			text-align center
+		
+		.r-tabs-anchor 
+			position relative
+			padding-right 60px
+			&:before,
+			&:after 
+				content ''
+				display block
+				position absolute
+				right 20px
+				top 37px
+				width 18px
+				height 2px
+				background-color #000
+				transition .4s ease all
+			
+			&:before 
+				margin-right 12px
+				transform rotate(45deg)
+			
+			&:after
+				transform rotate(-45deg)
+		.r-tabs-state-active
+			a 
+				&:before
+					transform rotate(-45deg)
+				
+				&:after
+					transform rotate(45deg)

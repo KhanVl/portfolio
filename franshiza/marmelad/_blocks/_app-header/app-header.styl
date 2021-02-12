@@ -1,0 +1,207 @@
+.app-header
+	flex none
+	color #fff
+	font-family: 'Roboto', sans-serif;
+	position relative
+	z-index 10
+	
+
+	&__content 
+		display: flex 
+		justify-content space-between
+		align-items center 
+	
+	&__top 
+		background #292929
+		height 40px
+		display: flex 
+	
+	&__list 
+		flex 1 
+		display: flex 
+		padding 0
+		margin 0
+		list-style none
+		align-items center
+		
+		> li 
+			position relative
+			> a 
+				margin-left 14px
+				font-size: 13px;
+				line-height: 1.25
+				color: #FFFFFF;
+				
+				&.active 
+					margin-left 0
+					background: linear-gradient(53.68deg, #DC5306 8.43%, #FF8947 93.28%);
+					height 40px
+					display: flex 
+					align-items center 
+					justify-content center 
+					padding: 4px 18px 
+				
+				&:hover 
+					text-decoration none
+			
+			&:hover 
+				ul 
+					opacity 1
+					visibility visible
+			
+			ul 
+				margin 0
+				list-style none
+				position: absolute;
+				left: 0
+				opacity 0
+				visibility hidden
+				transition .4s ease all 
+				top: 100%;
+				padding: 8px 16px;
+				border-top: 10px solid transparent;
+				background: rgba(51,51,51,.9);
+				background-clip: padding-box;
+				box-shadow: inset 0 1px 0 #ed8231;
+			
+			a 
+				font-size 13px
+				color #FFF
+				white-space nowrap
+	
+	&__part 
+		display: flex 
+		align-items center 
+		
+		a 
+			display: flex 
+			align-items center 
+			font-size: 13px;
+			line-height: 15px;
+			text-decoration none
+			color: #FFFFFF;
+			
+
+		.svg-icon 
+			fill #FE8745;
+			width 11px
+			height 13px
+			margin-right 8px
+		
+		span 
+			width 3px
+			height 3px
+			background: #C4C4C4;
+			opacity: 0.2;	
+			display inline-block
+			vertical-align middle
+			margin 0 10px 
+			border-radius 3px
+	
+	&__bottom 
+		height 80px
+		display: flex
+		background-color #333
+	
+	&__logo 
+		display: flex 
+		align-items center
+	
+	&__form 
+		display: flex 
+		
+	&__item 
+		width 208px
+		margin-right 8px
+		
+	select 
+		width 100%
+		height 40px
+		background: #FFFFFF;
+		border-radius: 5px;
+		border none 
+		outline none
+		padding: 0 14px
+		font-size: 15px;
+		line-height: 18px;
+		letter-spacing: -0.5px;
+		color: #292929;
+	
+	&__button
+		min-width: 216px;
+		padding 6px 20px 4px
+
+	
+	&__fixed 
+		position fixed
+		left 0
+		right 0
+		top 0
+		z-index -1
+		background-color #FFF
+		transform translateY(-100%)
+		transition .4s ease all 
+		
+		.app-header
+			&__logo 
+				width 130px
+				
+			&__bottom 
+				background-color #FFF
+				box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.05);
+	
+	&__pic 
+		width 170px
+		border-left 1px solid #EAEAEA
+		border-right 1px solid #EAEAEA
+		display: flex 
+		align-items center 
+		justify-content center 
+		height 100%
+	
+	&__menu 
+		display: flex 
+		justify-content center 
+		flex 1 
+		padding 32px 0 0 
+		height 100%
+		margin 0
+		list-style none
+		
+		a 
+			display: flex 
+			justify-content center 
+			text-decoration none
+			font-size: 14px;
+			line-height: 1.14
+			position relative
+			color: #000000;
+			height 100%
+			
+			&:before 
+				content ''
+				display block
+				position absolute
+				left 0
+				right 0
+				bottom 0
+				height 0
+				background: #EB6716;
+				transition .4s ease all 
+		
+			&:hover, &.is-active 
+				&:before 
+					height 2px
+			
+		span 
+			position absolute
+			font-size: 9px;
+			line-height: 11px;
+			color: #EF7F3B;
+			left 100%
+			top 0
+			margin-left 4px
+		
+		li 
+			padding: 0 15px
+			

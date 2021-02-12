@@ -1,0 +1,26 @@
+<div block="b-form">
+	<div elem="content" {% if non %}{% else %}class="site-width"{% endif %}>
+		<form elem="info">
+			<h2 elem="title">Записаться на просмотр помещения</h2>
+			<div elem="text">Оставьте заявку на бесплатный  просмотор помещения. <br>Мы свяжемся с Вами течение 15 минут</div>
+			<div elem="inputs">
+				<input type="text" placeholder="Ваше имя:" required="">
+				<input type="tel" placeholder="Ваш номер телефона:">
+				<input type="text" placeholder="E-mail:">
+			</div>
+			<div elem="block">
+				<div elem="send">
+					<label block="b-check">
+						<input type="checkbox" name="remember" required="" checked="">
+						<div elem="in"></div>
+					</label>
+					<div elem="send-text">
+						Согласен на обработку персональных данных. <br><span><a href="#">Ознакомиться</a></span>
+					</div>
+				</div>
+				<div elem="button"><button type="submit" class="btn-1">Подобрать вариант</button></div>
+			</div>
+		</form>
+		<div elem="img" style="background-image: url(img/form-bg.jpg);"><img src="img/form-bg.jpg"></div>
+	</div>
+</div><!-- b-form -->

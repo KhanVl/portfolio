@@ -1,0 +1,62 @@
+.o-galery 
+	margin 150px 0
+	&__title 
+		margin-bottom 30px 
+		text-align center 
+	
+	&__content,
+	&__part 
+		display flex 
+		flex-wrap wrap 
+		justify-content space-between 
+	
+	&__item,
+	&__part 
+		width calc(50% - 15px)
+	
+		&--1 
+			width 100% !important
+	&__item 
+		display block
+		margin-top 30px
+		background-size cover 
+		background-repeat no-repeat
+		background-position 50% 0
+		overflow hidden 
+		
+		
+		img 
+			opacity 0
+			width 100%
+	
+	@media screen and (max-width: 1024px) 	
+		margin 50px 0
+		&__title 
+			margin-bottom 30px
+		
+		&__item,
+		&__part 
+			width calc(50% - 5px)
+		
+		&__item 
+			margin-top 10px 
+	
+	@media screen and (max-width: 768px) 
+		
+		&__content 
+			display block
+		
+		&__part 
+			width 100%
+			
+			.o-galery 
+				&__item 
+					width calc(50% - 5px)
+			
+		&__item 
+			width 100%
+			
+			
+			
+
+			

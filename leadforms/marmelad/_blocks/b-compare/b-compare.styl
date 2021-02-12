@@ -1,0 +1,180 @@
+.b-compare
+	flex none
+	
+	& + .b-work 
+		border-top-right-radius: 0
+
+	&__title 
+		max-width 550px
+		margin 0 auto 76px
+		text-align center
+	
+	&__content 
+		display flex
+		position relative
+		
+	&__vs 
+		position absolute
+		font-weight: 800;
+		font-size: 96px;
+		line-height: 104px;
+		color: rgba(107, 128, 159, 0.16);
+		left 15px
+		top 0
+		transform translateY(-50%)
+		pointer-events none
+	
+	&__item 
+		flex 1
+		padding-right 48px
+		padding-bottom 60px
+		
+		& + & 
+			border-left 1px solid rgba(107, 128, 159, 0.16)
+			padding-left 48px
+		
+		&-title 
+			font-weight: 600;
+			font-size: 20px;
+			line-height: 24px;
+		
+		&-number 
+			font-weight: bold;
+			font-size: 28px;
+			line-height: 40px;
+		
+		&-text 
+			font-size: 14px;
+			line-height: 16px;			
+	
+	&__part 
+		&--top 
+			background url(../img/comp1.svg) 50% 100% no-repeat 
+			
+			
+			.b-compare
+				
+				&__item 
+					height 342px
+					
+					&--3 
+						padding-top 100px
+					
+					&--4
+						padding-top 150px
+			
+		&--bottom 
+			color #4cc724
+			background #1C2736 url(../img/comp2.svg) 50% 0 no-repeat 
+			
+			.b-compare
+				
+				&__item 
+					height 413px		
+					display flex
+					flex-direction column 
+					justify-content flex-end
+					
+					&--3 
+						padding-bottom 80px
+					
+					&--4
+						padding-bottom 130px
+			
+			
+	@media screen and (max-width: 1024px) 
+		&__item 
+			height 250px !important
+			padding-right 10px
+			& + & 
+				padding-left 10px
+			&-number 
+				line-height 1
+				font-size 20px
+				margin-bottom 6px
+			
+			&-title 
+				font-size 16px
+			
+			&-text 
+				font-size 12px
+				
+		&__part 
+			background-size auto 200px
+			&--top 
+				
+				.b-compare
+					
+					&__item 
+						
+						&--3 
+							padding-top 60px
+						
+						&--4
+							padding-top 120px
+
+		
+			&--bottom 
+				
+				.b-compare
+					
+					&__item 
+						padding-bottom 0
+
+						&--3 
+							padding-bottom 20px
+						
+						&--4
+							padding-bottom 50px
+						
+	@media screen and (max-width: 768px) 
+		&__item 
+			padding-right 5px
+			height 150px !important
+			
+			& + & 
+				padding-left 5px
+			&-number 
+				line-height 1
+				font-size 16px
+				margin-bottom 0
+			
+			&-title 
+				font-size 14px
+			
+			&-text 
+				font-size 10px
+		
+		&__vs 
+			font-size 30px
+				
+		&__part 
+			background-size auto 120px
+			&--top 
+				
+				.b-compare
+					
+					&__item 
+						
+						
+						&--3 
+							padding-top 30px
+						
+						&--4
+							padding-top 70px
+
+		
+			&--bottom 
+				
+				.b-compare
+					
+					&__item 
+						padding-bottom 0
+						height 200px !important
+
+						&--3 
+							padding-bottom 20px
+						
+						&--4
+							padding-bottom 50px
+						

@@ -1,0 +1,245 @@
+.b-orders
+	background: #FFFFFF
+	border: 1px solid #D1D1D1
+	box-sizing: border-box
+	border-radius: 5px
+	position relative
+	margin-bottom 30px
+	color: #403129
+	font-size: 14px
+	line-height: 1.21
+	
+	&__header,
+	&__discription,
+	&__footer
+		display: flex 
+		padding-bottom 20px
+		padding-left 26px
+	
+	&__footer 
+		padding-top 12px
+		margin-bottom 2px
+	
+	&__header
+		padding: 25px 100px 20px 26px
+	
+	&__sum,
+	&__title 
+		font-weight: bold
+		font-size: 17px
+		line-height: 1.18
+		color: #403129
+	
+	&__title 
+		color: #403129
+
+	
+	&__right 
+		flex 1 
+	
+	&__left 
+		width 180px
+		color: #A5A5A5
+	
+	&__status 
+		position absolute
+		right 25px
+		top 25px
+		font-weight: 600
+		font-size: 17px
+		line-height: 20px
+		text-align: right
+		color: #98B115
+		
+		&--wait
+			color #E5546C
+	
+	&__footer 
+		a 
+			margin-right 30px
+			min-width 150px
+	
+	&__trigger 
+		&:before 
+			content attr(data-close)
+			
+		&.is-opened
+			&:before 
+				content attr(data-open)
+	
+	&__item 
+		border-top 1px solid #D1D1D1
+		padding 15px 25px
+		
+		&-content 
+			display: flex 
+			align-items center 
+			justify-content space-between
+		
+		&-footer 
+			text-align right
+			
+			a 
+				font-size: 14px
+				line-height: 17px
+				text-decoration: underline
+				color: #A5A5A5
+				
+				&:hover 
+					text-decoration none
+	
+	&__total 
+		text-align right
+		width 259px
+		padding-bottom 20px
+	
+	&__image 
+		width 180px
+		display: flex 
+		align-items center 
+		justify-content center
+		padding-right 40px
+		
+		img 
+			max-height 100%
+	
+	&__name 
+		font-weight: 600;
+		font-size: 17px;
+		line-height: 1.18
+		color: #403129;
+		flex 1 
+	
+	&__note
+		padding-top 5px
+	&__note,
+	&__amount 
+		font-size: 14px;
+		line-height: 1.21
+		color: #A5A5A5;
+	
+	&__amount 
+		width 40px
+		text-align center
+	
+
+	&__items
+		display none 
+	
+
+	@media screen and (min-width: 769px) 
+		&__content
+			display block !important		
+	
+	@media screen and (max-width: 768px) 	
+		
+		&__total 
+			width 150px
+		
+		&__item 
+			padding 15px
+		
+		&__image 
+			width 80px
+			height 80px
+			padding 0
+			margin-right 10px
+		
+		&__name,
+		&__sum,
+		&__title,
+		&__status
+			font-size 15px
+	
+	@media screen and (max-width: 480px) 
+		
+		&__item 
+			padding: 20px 15px 27px 30px
+			
+			&-content 
+				flex-wrap wrap
+				
+			
+			&-footer 
+				padding-top 25px
+				text-align: left
+		
+		&__amount 
+			text-align: left 
+			width 50%
+			order 1 
+		
+		&__total 
+			padding-bottom 0
+			width 50%
+			margin-bottom: auto
+			text-align: left
+		
+		&__image 
+			height 90px
+			width 50%	
+			margin: 0 0 20px -15px
+			padding-right 30px
+		
+		&__name 
+			flex none 
+			width 50%
+		
+		&__status 
+			position static
+			text-align: left 
+			
+
+		&__status,
+		&__discription,
+		&__footer
+			padding-left 15px
+			padding-right 15px
+			padding-bottom 20px
+		
+		&__footer 
+			display: block
+			
+			a 
+				width 100%
+				margin: 0 0 20px
+		
+		&__left 
+			width 130px
+			padding-right 5px
+		
+		&__content 
+			display none 
+		
+		&__header
+			padding: 22px 80px 22px 15px
+			cursor pointer
+			position relative
+			
+			&:before, 
+			&:after 
+				content ''
+				display block
+				border-radius 10px 
+				background: #98B115;
+				transition .4s ease all 
+				position absolute
+				width 16px
+				height 3px
+				right 30px
+				top 50%
+				margin-top -1px
+			
+			&:before 
+				transform rotate(45deg)
+				margin-right 10px
+			
+			&:after
+				transform rotate(-45deg)
+			
+			&.is-opened 
+				&:before
+					transform rotate(-45deg)
+				
+				&:after
+					transform rotate(45deg)

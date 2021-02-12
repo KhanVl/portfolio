@@ -1,0 +1,138 @@
+= yaml =
+pageTitle: инвестор
+href: investor
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+
+	<div block="b-slider">
+		<div elem="content" class="site-width">
+			<div elem="inner" class="owl-carousel">
+				<div elem="block">
+					<div elem="info">
+						<div block="b-crumbs">
+							<a href="/">Главная</a>
+							<span></span>
+							Инвестору
+						</div>
+						<div elem="title">Инвестиционные возможности для каждого</div>
+						<a elem="button" href="#callback" class="btn btn--purple">Оставить заявку</a>
+					</div>
+					<div elem="img">
+						<img src="img/pic2.gif" alt="">
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div block="b-info">
+		<div elem="inner" class="site-width">
+			<div elem="items">
+				<div elem="item">
+					<div elem="title">До 18%</div>
+					<div elem="text">Процентная ставка</div>
+				</div>
+				<div elem="item">
+					<div elem="title">От 10 000 ₽</div>
+					<div elem="text">Сумма инвестиций</div>
+				</div>
+				<div elem="item">
+					<div elem="title">Более 2 000</div>
+					<div elem="text">Довольных инвесторов</div>
+				</div>
+				<div elem="item">
+					<div elem="title">Более 68 млн ₽</div>
+					<div elem="text">Получено инвесторами<br>за 2019 год</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{% include 'b-tables.html' %}
+	{% include 'b-work.html' %}
+	<div block="b-calc">
+		<div elem="content" class="site-width">
+			<div elem="part" >
+				<div elem="part-inner">
+					<div elem="title">Калькулятор инвестора</div>
+		
+						<div elem="tab" id="tab1">
+					
+							<div block="s-calc">
+									<div elem="items">
+										<div elem="item">
+											<div elem="title">Сумма инвестиций</div>
+											<div elem="part" mods="left">
+												<div class="range1 js-invest-summ" elem="range" data-min="1000" data-max="1000000"></div>
+											</div>
+											<div elem="part" mods="right">
+												<div elem="sum" class="b-index i-invest" data-text="₽">19 000 </div>
+												<div elem="sum-title">Процентный доход</div>
+											</div>
+										</div>
+										<div elem="item">
+											<div elem="title">Срок месяцев</div>
+											<div elem="part" mods="left">
+												<div class="range2 js-invest-time" elem="range" data-min="1" data-max="24"></div>
+											</div>
+											<div elem="part" mods="right">
+												<div elem="sum" class="b-index i-losses" data-text="₽">3 000 </div>
+												<div elem="sum-title">Ожидаемые потери</div>
+											</div>
+										</div>
+										<div elem="item">
+											<div elem="title"></div>
+											<div elem="part" mods="left">
+												<label block="b-radio">
+													<input type="radio" name="calc1" checked="" id="balance">
+													<span elem="block"></span>
+													Сбалансированная стратегия (заёмщики с рейтингом А, В, С)
+												</label>
+												<label block="b-radio">
+													<input type="radio" name="calc1" id="conservative">
+													<span elem="block"></span>
+													Консервативная стратегия (заёмщики с рейтингом А, В)
+												</label>
+											</div>
+											<div elem="part" mods="right">
+												<div elem="sum" class="b-index i-restrained" data-text="₽">2 470 </div>
+												<div elem="sum-title">НДФЛ удержанный</div>
+											</div>
+										</div>
+									</div>
+									<div elem="info">
+										<div elem="info-header">
+											<div elem="big" class="b-index" data-text="%">18,7 </div>
+											<div elem="separator"></div>
+											<div elem="small" class="b-index" data-text="₽">187 050 </div>
+										</div>
+										<a elem="button" href="#" class="btn btn--white">Начать инвестирование</a>
+									</div>
+								</div>
+						
+						</div>
+				</div>
+			</div>
+			<div elem="image" style="background-image: url(img/pic3.gif);">
+			</div>
+		</div>
+	</div>
+	{% include 'b-graph.html' %}
+	{% include 'b-represent.html' %}
+	{% include 'b-offer.html' %}
+	{% include 'b-reviews.html' %}
+	{% include 'b-accordion.html' %}
+	{% include 'b-request.html' %}
+	<div block="b-separator"></div>
+
+{% endblock %}

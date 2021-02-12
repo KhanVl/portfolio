@@ -1,0 +1,58 @@
+= yaml =
+pageTitle: Избранное
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="/cabinet.html">Личный кабинет</a>
+		<div elem="separator"> > </div>
+		<a href="#"> Избранное</a>
+	</div>
+
+	<div block="b-personal">
+		<h1>Избранное</h1>
+			<div elem="inner">
+				<div elem="left">
+					<div block="c-order">
+						<div elem="content">
+							<h2>Пока у Вас нет избранных товаров.</h2>
+							<div elem="text">Вы можете исправить это, отправьтесь в наш каталог и выберете
+интересующие вас товары!</div>
+							<a href="#" elem="button" class="btn">Перейти в каталог</a>
+						</div>
+					</div><!-- c-order -->
+				</div>
+
+				<div elem="column">
+					<a href="#" elem="item">
+						<span elem="img" href="#">{{ _icon('png2') }}</span>
+						<span href="#" elem="text">Мои заказы</span>
+					</a>
+					<a href="#" elem="item">
+						<span elem="img" href="#">{{ _icon('png3') }}</span>
+						<span href="#" elem="text">Избранное</span>
+					</a>
+					<a href="#" elem="item">
+						<span elem="img" href="#">{{ _icon('png4') }}</span>
+						<span href="#" elem="text">Корзина</span>
+					</a>
+				</div>
+			</div>
+		</div>
+
+{% endblock %}
+

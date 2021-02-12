@@ -1,0 +1,190 @@
+html,
+body
+  margin 0
+  padding 0
+  font-family 'Manrope'
+  
+
+html
+  min-height 100%
+  min-height 100vh
+
+.app
+  display flex
+  flex-direction column
+  height 100%
+  height 100vh
+  background-color #F3F4F6
+  &:not(.about) 
+    background #F3F4F6 url(../img/bg.png) 50% 0 no-repeat
+    background-size cover 
+  
+  @media screen and (max-width: 1024px) 
+    padding-top 50px
+  &__wrapper
+    display flex
+    flex-direction column
+    height 100%
+    height 100vh
+
+  &__content
+    display flex
+    flex 1 0 auto
+    padding-bottom 100px
+    
+
+    @media screen and (max-width: 1024px)   
+      padding-bottom 60px
+
+  &__main
+    flex 1
+  
+  img 
+    max-width 100%
+    
+ul 
+  list-style none 
+  margin 0
+  padding 0
+
+a 
+  &:hover 
+    text-decoration none
+    
+.site-width 
+  max-width 1350px 
+  width 100%
+  padding-left 15px
+  padding-right 15px
+  margin 0 auto 
+
+.btn-1 
+  display inline-flex
+  align-items center
+  text-align center
+  justify-content center
+  font-size 16px
+  line-height 28px
+  color #fff 
+  font-weight 500
+  background: transparent linear-gradient(90deg, #3485FF 0%, #6498E5 100%) 0% 0% no-repeat padding-box;
+  border-radius 6px
+  padding 13px 20px
+  min-width 210px
+  outline none 
+  border none 
+  position relative 
+  z-index 1 
+  
+  &:before 
+    content ''
+    display block 
+    position absolute 
+    left 0 
+    top 0 
+    right 0 
+    bottom 0 
+    border-radius 6px 
+    background #0D479E
+    opacity 0
+    z-index -1
+    transition .4s ease all
+  
+  svg 
+    transition .4s ease all
+    fill #1C56AC
+    margin-left 10px
+    
+  &:hover 
+    text-decoration none
+    color #fff 
+    
+    &:before 
+      opacity 1
+      
+    svg 
+      fill #fff 
+    
+  
+  @media screen and (max-width: 768px) 
+    padding 10px 25px
+    
+
+h1 
+  font-size 28px
+  margin-bottom 61px
+  
+  @media screen and (max-width: 768px)
+      font-size 24px
+      line-height 1.4
+
+    
+    
+.site-title 
+  font-size 28px
+  display flex
+  flex-direction column
+  align-items center
+  text-align center
+  line-height 1.4
+  color #1A1A1A
+  font-weight bold
+  margin-bottom 61px
+  &:after
+    content ''
+    margin-top 12px 
+    display block
+    width 70px
+    height 10px
+    background: transparent linear-gradient(90deg, #3485FF 0%, #6498E5 100%) 0% 0% no-repeat padding-box;
+    border-radius: 3px;
+    
+
+  @media screen and (max-width: 768px)
+      font-size 24px
+      line-height 1.4
+      margin-bottom 40px
+      
+      &:after 
+        height 7px
+        
+
+.b-check 
+  display inline-block 
+  cursor pointer 
+  position relative 
+  margin-right 10px
+  width: 22px;
+  min-width 22px
+  
+  &__in 
+    height: 22px;
+    background: #F9F9F9;
+    border: 1px solid #D8D8D8;
+    border-radius: 4px;
+    
+    &:before 
+      content ''
+      display block 
+      position absolute 
+      left 50%
+      top 50%
+      height 6px 
+      width 12px 
+      border-left 2px solid #3485FF
+      border-bottom 2px solid #3485FF
+      transform translate(-50%, -50%) rotate(-45deg)
+      opacity 0 
+      transition .4s ease all 
+  
+  input 
+    position absolute 
+    left 50%
+    transform translateX(-50%)
+    bottom 0 
+    opacity 0 
+    
+    &:checked 
+      & + .b-check__in:before
+        opacity 1
+    

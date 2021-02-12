@@ -1,0 +1,240 @@
+= yaml =
+pageTitle: Персонал
+bodyClasses: 
+footermin: false
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+	<div block="about" mods="{{aboutMods}}">
+		<div elem="inner">
+			<div elem="layout" mods="content">
+				<div elem="content" class="container">
+					<div elem="content-inner">
+						<div elem="path">
+							<div block="site-path" mods="{{sitePathMods}}">
+								<div elem="inner">
+									<a href="/index.html" elem="item">
+										Главная
+									</a>
+									<span elem="separator">></span>
+									Персонал
+								</div>
+							</div><!-- b:site-path -->
+						</div>
+						<div elem="title">
+							<h1>
+								Обучение персонала  и руководства
+							</h1>
+						</div>
+						<div elem="description">
+							Детальная инструкция по найму сотрудников, способы их мотивации, контроля качества их работы
+						</div>
+					</div>
+				</div>
+			</div>
+			<div elem="layout" mods="video">
+				<div elem="video-block" data-section-bg="img/staffbg.jpg">
+					<img src="img/staffbg.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</div><!-- b:about -->
+
+	<div block="c-block" mods="white">
+		<div elem="item">
+			<div elem="part" mods="image" style="background-image: url(img/staffpic1.jpg);">
+				<div elem="info">
+					<div elem="info-header">
+						<div elem="info-date">5 марта 2020</div><!-- <= info-date -->
+						<div elem="info-text">Для франчайзи</div><!-- <= info-text -->
+					</div><!-- <= info-header -->
+					<div elem="info-text">Любовь Белова</div><!-- <= info-text -->
+					<div elem="info-title">
+						Вебинар: подготовка к проверкам Роспотребнадзора для кофеен
+					</div><!-- <= info-title -->
+				</div><!-- <= info -->
+			</div><!-- <= part -->
+			<div elem="part" mods="info">
+				<div elem="inner">
+					<div block="c-text">
+						<div elem="title" class="default-title">Развивающие <div class="green-text">мероприятия</div></div><!-- <= title -->
+						<div elem="block">
+							<div block="c-activity">
+								<div elem="item">
+									<div elem="part" mods="first">
+										<div elem="title">5 марта 2020</div><!-- <= title -->
+										Встреча с франчайзи  в Москве
+									</div><!-- <= part -->
+									<div elem="part" mods="last">
+										<div elem="title">Любовь Белова</div><!-- <= title -->
+										Встреча: подготовка к проверкам Роспотребнадзора для кофеен
+									</div><!-- <= part -->
+								</div><!-- <= item -->
+								<div elem="item">
+									<div elem="part" mods="first">
+										<div elem="title">5 марта 2020</div><!-- <= title -->
+										Встреча с франчайзи  в Москве
+									</div><!-- <= part -->
+									<div elem="part" mods="last">
+										<div elem="title">Любовь Белова</div><!-- <= title -->
+										Встреча: подготовка к проверкам Роспотребнадзора для кофеен
+									</div><!-- <= part -->
+								</div><!-- <= item -->
+								<div elem="item">
+									<div elem="part" mods="first">
+										<div elem="title">5 марта 2020</div><!-- <= title -->
+										Встреча с франчайзи  в Москве
+									</div><!-- <= part -->
+									<div elem="part" mods="last">
+										<div elem="title">Любовь Белова</div><!-- <= title -->
+										Встреча: подготовка к проверкам Роспотребнадзора для кофеен
+									</div><!-- <= part -->
+								</div><!-- <= item -->
+							</div><!-- /c-activity -->
+							<a href="#" class="default-button">Все мероприятия</a>
+						</div><!-- <= block -->
+					</div><!-- /c-text -->
+				</div><!-- <= inner -->
+			</div><!-- <= part -->
+		</div><!-- <= item -->
+		<div elem="item">
+			<div elem="part" mods="image" style="background-image: url(img/staffpic2.jpg);"></div><!-- <= part -->
+			<div elem="part" mods="info">
+				<div elem="inner">
+					<div block="c-text">
+						<div elem="title" class="default-title">Для наших франчайзи <div class="green-text">разработана детальная инструкция по:</div></div><!-- <= title -->
+						<div elem="block">
+							<div block="c-instruction">
+								<div elem="item">
+									<div elem="image"><img src="img/stafficon1.png" alt=""></div><!-- <= image -->
+									Найму сотрудников
+								</div>
+								<div elem="item">
+									<div elem="image"><img src="img/stafficon2.png" alt=""></div><!-- <= image -->
+									Способам мотивации
+								</div>
+								<div elem="item">
+									<div elem="image"><img src="img/stafficon3.png" alt=""></div><!-- <= image -->
+									Контролю качества работы
+								</div>
+							</div>
+						</div><!-- <= block -->
+					</div><!-- /c-text -->
+				</div><!-- <= inner -->
+			</div><!-- <= part -->
+		</div><!-- <= item -->	
+	</div><!-- c-block -->
+	
+	<div block="c-gallery">
+		<div elem="inner" class="container">
+			<div elem="title" class="default-title">Хорошая команда — <span class="green-text">залог успеха вашего базнеса</span></div><!-- <= title -->
+		</div><!-- <= inner -->
+		<div elem="slider" class="owl-carousel disabled-navs">
+			<figure elem="slider-item"><a elem="item" data-size="1920x1920" href="img/staff1.jpg" style="background-image: url(img/staff1.jpg);">
+				<img src="img/staff1.jpg" alt="">
+			</a><!-- <= item -->
+			</figure>
+			<figure elem="slider-item"><a elem="item" data-size="1920x1920" href="img/staff2.jpg" style="background-image: url(img/staff2.jpg);">
+				<img src="img/staff2.jpg" alt="">
+			</a><!-- <= item -->
+			</figure>
+			<figure elem="slider-item"><a elem="item" data-size="1920x1920" href="img/staff3.jpg" style="background-image: url(img/staff3.jpg);">
+				<img src="img/staff3.jpg" alt="">
+			</a><!-- <= item -->
+			</figure>
+			<figure elem="slider-item"><a elem="item" data-size="1920x1920" href="img/staff4.jpg" style="background-image: url(img/staff4.jpg);">
+				<img src="img/staff4.jpg" alt="">
+			</a><!-- <= item -->
+			</figure>
+			<figure elem="slider-item"><a elem="item" data-size="1920x1920" href="img/staff5.jpg" style="background-image: url(img/staff5.jpg);">
+				<img src="img/staff5.jpg" alt="">
+			</a><!-- <= item -->
+		</div><!-- <= slider</figure> -->
+		<div elem="info">
+			<strong>Более 420</strong>
+			Человек работает в сети наших кофеен уже сейчас
+		</div><!-- <= info -->
+	</div><!-- c-gallery -->
+
+	<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+	    <!-- Background of PhotoSwipe. 
+	         It's a separate element as animating opacity is faster than rgba(). -->
+	    <div class="pswp__bg"></div>
+
+	    <!-- Slides wrapper with overflow:hidden. -->
+	    <div class="pswp__scroll-wrap">
+
+	        <!-- Container that holds slides. 
+	            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+	            Don't modify these 3 pswp__item elements, data is added later on. -->
+	        <div class="pswp__container">
+	            <div class="pswp__item"></div>
+	            <div class="pswp__item"></div>
+	            <div class="pswp__item"></div>
+	        </div>
+
+	        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+	        <div class="pswp__ui pswp__ui--hidden">
+
+	            <div class="pswp__top-bar">
+
+	                <!--  Controls are self-explanatory. Order can be changed. -->
+
+	                <div class="pswp__counter"></div>
+
+	                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+	                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+	                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+	                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+	                <!-- Preloader demo https://codepen.io/dimsemenov/pen/yyBWoR -->
+	                <!-- element will get class pswp__preloader--active when preloader is running -->
+	                <div class="pswp__preloader">
+	                    <div class="pswp__preloader__icn">
+	                      <div class="pswp__preloader__cut">
+	                        <div class="pswp__preloader__donut"></div>
+	                      </div>
+	                    </div>
+	                </div>
+	            </div>
+
+	            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+	                <div class="pswp__share-tooltip"></div> 
+	            </div>
+
+	            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+	            </button>
+
+	            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+	            </button>
+
+	            <div class="pswp__caption">
+	                <div class="pswp__caption__center"></div>
+	            </div>
+
+	        </div>
+
+	    </div>
+
+	</div>
+	
+	{% include 'c-base.html' %}
+	{% include 'push-block.html' %}
+
+{% endblock %}

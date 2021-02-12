@@ -1,0 +1,78 @@
+.b-mans
+	&__items
+		display flex
+		justify-content space-between
+		flex-wrap wrap
+		
+		
+	&__item
+		width 49%
+		position relative
+		background-color #00111B
+		color #fff
+		margin-bottom 32px
+		padding-top 62px
+		padding-left 70px
+		padding-bottom 98px
+		z-index 1
+		
+	&__img
+		position absolute 
+		right 0
+		bottom 0
+		z-index -1
+
+	&__title
+		font-weight bold
+		font-size 24px
+		line-height 1.29
+		padding-bottom 17px
+		
+	&__predtitle
+		font-size 18px
+		line-height 1.5
+		max-width 460px
+		padding-bottom 32px
+		
+	&__lists
+		padding-bottom 48px
+		
+	&__list
+		position relative
+		
+		
+	&__text
+		padding-left 36px
+		padding-bottom 16px
+		
+	&__arrow
+		position absolute
+		left 0
+		top 3px
+
+	@media(max-width 1280px)
+		&__item
+			padding-left 35px
+			padding-top 35px
+		
+	@media(max-width 1024px)
+		&__items
+			flex-wrap wrap
+		&__item
+			width 100%
+			margin-bottom 20px
+			
+	@media(max-width 768px)
+		&__items
+			flex-direction column
+			position relative
+		&__img
+			z-index 0
+			max-height 250px
+			position absolute
+		&__man
+			max-height 250px
+			
+	@media(max-width 320px)
+		&__item
+			padding-bottom 271px		

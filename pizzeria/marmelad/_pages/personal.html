@@ -1,0 +1,29 @@
+= yaml =
+pageTitle: Персональные данные
+bodyClasses: home
+layout: !!map
+    header: false
+    footer: false
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<h1>политика обработки персональных данных</h1>
+		<div block="b-path">
+			<a href="#">Главная</a>
+			<div class="b-path__separator">• </div>
+			политика обработки персональных данных
+		</div>
+
+{% include 'b-datas.html' %}
+
+
+
+{% endblock %}

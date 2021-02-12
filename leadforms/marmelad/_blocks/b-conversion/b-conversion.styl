@@ -1,0 +1,429 @@
+.b-conversion
+	flex none 
+	position relative
+	overflow hidden
+	z-index 1
+	background: #F1F3F6;
+	border-radius: 0px 144px 0px 0px;
+	padding 104px 0 157px 
+	
+	&__block 
+		min-height 480px
+		position relative
+		z-index 1
+		padding-top 39px
+		display flex
+		align-items flex-start
+	
+	
+	
+	&__title 
+		max-width 676px
+		margin 0 auto 123px 
+		color: #6B809F; 
+		text-align center
+	
+
+	
+	&__item
+		position relative
+
+						
+		&-image 
+			max-height 100%
+		
+		&-name 
+			font-weight: 600;
+			font-size: 18px;
+			line-height: 24px;
+			color: #6B809F;
+			margin-bottom 24px
+			
+		&-text 
+			font-size: 14px;
+			line-height: 24px;
+			color: rgba(107, 128, 159, 0.72);
+		
+		&-content,
+		&-image 
+			transform translateX(-10px) 
+			opacity 0
+
+		&-percent
+			text-align center
+			font-weight: bold;
+			font-size: 32px;
+			line-height: 39px;
+			display: flex;
+			justify-content center
+			color: #4CC724;
+			position relative
+			padding-top 39px 
+			
+				
+			span, 
+			&:after 
+				opacity 0
+			
+			&:before,
+			&:after 
+				content ''
+				display block
+				position absolute
+				left 50%
+				transform translateX(-50%)
+			
+			&:before 
+				width: 12px;
+				height: 12px;
+				top: 0px;
+				background: #F1F3F6;
+				border: 3px solid #4CC724;
+				border-radius 100%
+			
+			&:after 
+				width 1px
+				height 24px
+				top 12px
+				background: rgb(76,199,36);
+				background: linear-gradient(0deg, rgba(76,199,36,0) 0%, rgba(76,199,36,1) 100%);
+				
+
+	@media screen and (min-width: 1281px) 
+		&.is-visible 
+			.b-conversion
+				&__item
+					&-percent
+						span,
+						&:after 
+							animation-name: item-percent 
+							/* Продолжительность анимации */
+							animation-duration: .6s;
+							animation-fill-mode: forwards
+					
+					&-image,
+					&-content 
+						animation-name: item-in  
+						/* Продолжительность анимации */
+						animation-duration: 1s;
+						animation-fill-mode: forwards
+						animation-timing-function: ease-in-out
+
+				
+				&__graph 
+					width 112%
+				
+		&__item
+			&--first 
+				display flex
+				width 40.2%
+				height 255px
+				margin-right 136px
+				
+				.b-conversion
+					&__item 
+						&-image 
+							width 120px
+							font-size 0
+							line-height 0
+							
+						&-content 
+							flex 1 
+							padding-left 88px
+						
+						&-percent
+							position absolute
+							left 120px
+							top 100%
+							margin-top 52px
+							span,
+							&:after
+								animation-delay .7s 
+								
+						&-image,
+						&-content 
+							animation-delay .8s 
+							
+			
+			&--second 
+				width 280px
+				margin-right 33px
+				.b-conversion
+					&__item 
+						&-image 
+							margin-bottom 36px
+							height 90px
+						
+						&-percent
+							margin-bottom 36px
+							max-width 188px
+							span,
+							&:after
+								animation-delay 1.6s 
+								
+						&-image,
+						&-content 
+							animation-delay 1.7s 
+							
+			
+			&--third 
+				width 280px
+				.b-conversion
+					&__item 
+						&-image 
+							height 90px
+							text-align right
+							padding-left 100px
+						
+						&-percent
+							margin-bottom 25px
+							margin-top -31px
+							max-width 60px
+							span,
+							&:after
+								animation-delay 2.2s
+								
+						&-image,
+						&-content 
+							animation-delay 2.3s 
+								
+		&__lines 
+			background url(../img/lines.svg) 0 50% repeat-y
+			background-size 100% auto
+			position absolute
+			left 0
+			top 0
+			right 0
+			z-index -1
+			height 480px
+
+		&__graph 
+			position absolute
+			left -77px
+			width 0
+			bottom 0
+			z-index -1
+			overflow hidden
+			transition 4s ease width
+			
+			img 
+				width 1353px
+				max-width none
+	
+	@media screen and (max-width: 1280px) 
+		
+		&__block 
+			display block
+			max-width 680px
+			margin 0 auto
+			padding 0 0 0 100px
+		
+		&__item 
+			margin 0 0 40px 
+			padding-top 40px
+			width 100%
+			display flex
+			align-items center
+			
+			& + & 
+				border-top 2px solid rgba(107, 128, 159, 0.16);
+			
+			&-content 
+				flex 1
+			
+			&-image 
+				width 170px
+				margin-right 40px
+			
+			&-percent 
+				position absolute
+				right 100%
+				width 100px
+				justify-content flex-start
+				top 50%
+				margin-top 20px
+				transform translateY(-50%)
+				padding 0 0 0 10px
+				border-radius 0 0 10px 0
+				
+				&:after
+					content none 
+				
+				&:before 
+					left 0
+					top 50%
+					margin-top -6px
+		
+		&__graph 
+			top 45px
+			bottom 45px
+			background #4cc724
+			position absolute
+			left 0
+			right 0
+			
+			img 
+				display none 
+		&__lines 
+			width 2px
+			position absolute
+			left -1px
+			overflow hidden
+			top 0
+			height 0
+			transition 4s ease height
+			
+			
+			&:before,
+			&:after 
+				content ''
+				display block
+				position absolute
+				left 0
+				right 0
+				background: rgb(76,199,36);
+				height 48px
+				
+			&:after 
+				top 0
+				background: linear-gradient(0deg, rgba(76,199,36,1) 0%, rgba(76,199,36,0) 100%);
+			
+			&:before
+				bottom 0
+				background: linear-gradient(0deg, rgba(76,199,36,0) 0%, rgba(76,199,36,1) 100%);
+				
+	
+		&__title 
+			margin-bottom 48px
+			
+		&.is-visible 
+			.b-conversion
+				&__lines 
+					height 100%
+					
+				&__item
+					&-percent
+						span,
+						&:after 
+							animation-name: item-percent 
+							/* Продолжительность анимации */
+							animation-duration: .6s;
+							animation-fill-mode: forwards
+					
+					&-image,
+					&-content 
+						animation-name: item-in  
+						/* Продолжительность анимации */
+						animation-duration: 1s;
+						animation-fill-mode: forwards
+						animation-timing-function: ease-in-out
+
+
+				
+		&__item
+			&--first 
+				
+				.b-conversion
+					&__item 
+						
+						&-percent
+							span,
+							&:after
+								animation-delay .7s 
+								
+						&-image,
+						&-content 
+							animation-delay .8s 
+							
+			
+			&--second 
+				.b-conversion
+					&__item 
+						&-percent
+							span,
+							&:after
+								animation-delay 1.6s 
+								
+						&-image,
+						&-content 
+							animation-delay 1.7s 
+							
+			
+			&--third 
+				.b-conversion
+					&__item 
+						&-percent
+							span,
+							&:after
+								animation-delay 2.2s
+								
+						&-image,
+						&-content 
+							animation-delay 2.3s 
+
+	@media screen and (max-width: 1024px) 	
+		border-radius 0 40px 0 0	
+		
+		&__title 
+			max-width 480px
+	
+	@media screen and (max-width: 768px) 
+		padding 60px 0 
+		
+		&__lines 
+			left -15px
+		
+		&__item 
+			display block
+			&-percent 
+				line-height 1
+				width 70px
+				left -23px
+				height 90px
+				align-items center
+				transform none
+				top 40px
+				margin 0
+				padding-left 22px
+				
+				&:after
+					content ''
+					left 2px
+					top 50%
+					transform rotate(-90deg)
+					transform-origin: left top;
+			
+			
+			&-image 
+				height 90px
+				width 100%
+				margin-bottom 36px
+				overflow hidden
+				padding-left 100px
+				text-align right
+				
+				img 
+					max-height none
+					min-width 176px
+		
+		&__block 
+			padding-left 10px
+			padding-top 20px
+			padding-bottom 1px
+			max-width 320px
+			
+
+@keyframes item-percent 
+	from 
+		opacity: 0 
+	to
+		opacity: 1 
+
+@keyframes item-in 
+	from 
+		transform translateX(-10px)
+		opacity 0
+	to
+		transform translateX(0)
+		opacity 1
+

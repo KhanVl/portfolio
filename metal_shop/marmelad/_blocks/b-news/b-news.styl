@@ -1,0 +1,224 @@
+.b-news
+    margin-bottom 100px
+
+    &__title
+        margin-bottom 80px
+        display flex
+        align-items flex-end
+        justify-content space-between
+        position relative
+        z-index: 1
+        img 
+            margin-right: 45px 
+        a 
+            font-size: 15px
+            line-height 1
+            margin-bottom 5px
+            
+    &.not-slider   
+        margin-bottom: 46px     
+        & ^[0]
+            &__title 
+                font-weight 600
+                margin-bottom 48px
+            &__items
+                display flex
+                flex-wrap wrap
+                margin-left -15px
+                margin-right -15px
+            &__item
+                margin-bottom: 32px
+                
+    &__items
+        position relative
+        margin 0 auto
+        &-in 
+            max-width 1320px
+            padding-left 20px
+            padding-right 20px
+            margin 0 auto
+            
+    &__item
+        padding-left: 15px
+        padding-right 15px
+        width 33.33%
+        &-image
+            margin-bottom 24px
+            position relative
+            cursor pointer
+            display block
+            img
+                width 100%   
+            img.play-icon   
+                position absolute
+                left 50%
+                top 50%
+                transform translate(-50%, -50%)
+                width 56px
+                height 56px
+            iframe 
+                width 100%    
+                height 100%
+                display none
+        &-title
+            font-size: 20px 
+            margin-bottom 22px
+            font-weight 600
+            line-height 1.5
+            a
+                color #000
+                text-decoration none
+                transition all 0.3s ease
+                &:hover
+                    color $colorAccent  
+        // &-date            
+            
+        &.play 
+            img.play-icon   
+                display none
+            iframe     
+                display block
+    .owl-carousel
+        & ^[0]
+            &__item
+                width 100%
+                padding 0
+                            
+    &.video
+        & ^[0]
+            &__title
+                a 
+                    font-size 20px
+            &__item
+                &-image
+                    height 305px
+    
+    &.type-2
+        padding 100px 0
+        background: url(../img/news-bg.png) center 0 repeat        
+        max-width 1600px
+        margin-left auto
+        margin-right auto
+        position relative
+        overflow hidden
+        &:before,
+        &:after
+            content ""
+            position absolute
+            width 195px
+            height 195px
+            background: #000
+            transform rotate(45deg)
+            
+        &:before
+            left -97px
+            bottom -97px
+        &:after
+            right -97px
+            top -97px
+        
+
+    .owl-carousel 
+        .owl-nav
+            .owl-prev,
+            .owl-next
+                top 36%
+            .owl-prev
+                left -25px                      
+            .owl-next
+                right -25px                      
+               
+    @media (max-width $appTabletWidth)
+        margin-bottom 70px
+        &.video
+            & ^[0]
+                &__title 
+                    a 
+                        font-size 16px
+                        margin-bottom 8px
+                        img 
+                            width 30px
+                            margin-right 15px
+        &.type-2
+            padding 40px 0 50px                    
+            &:before,
+            &:after
+                width: 150px
+                height: 150px
+            &:before
+                left -75px
+                bottom -75px
+            &:after
+                right -75px
+                top -75px
+        &__title 
+            margin-bottom: 40px
+            a 
+                font-size 16px
+        &__items
+            &-in
+                max-width 768px
+        &__item
+            &-image
+                margin-bottom: 18px
+            &-title 
+                font-size 18px
+                margin-bottom: 5px
+        &__date    
+            font-size 13px
+            
+        &.not-slider 
+            margin-bottom 20px
+            & ^[0]
+                &__title 
+                    margin-bottom 30px
+                &__item
+                    width 50%
+            
+    @media (max-width 579px)
+        &.not-slider
+            margin-bottom: 50px
+            & ^[0]
+                &__items 
+                    display block
+                    margin-left 0
+                    margin-right 0
+                &__item 
+                    width 100%
+                    padding 0
+    
+    @media (max-width 578px)
+        &.type-2
+            padding 40px 0 50px                    
+            &:before,
+            &:after
+                width: 70px
+                height: 70px
+            &:before
+                left -35px
+                bottom -35px
+            &:after
+                right -35px
+                top -35px
+    
+    @media (max-width 540px)
+        &.video            
+            & ^[0]
+                &__title 
+                    a
+                        margin-bottom 4px
+        &.type-2 
+            margin-bottom 45px
+            
+    @media (max-width 460px)
+        &__title 
+            display block
+            > span 
+                display block
+                margin-bottom 10px
+                
+    @media (max-width 420px)
+        &__items
+            &-in 
+                padding-left 12px
+                padding-right 12px

@@ -1,0 +1,81 @@
+.b-tabs
+	padding 30px 0 
+	
+	&__item 
+		margin-bottom 40px
+	
+	&__link
+		color: black;
+		font-size: 24px;
+		font-weight: 700;
+		line-height: 1
+		text-transform: uppercase;
+		text-decoration none
+		display flex 
+		align-items center 
+		padding 10px 0 10px 76px
+		position relative
+		
+		&:hover 
+			text-decoration none
+		
+		&:not(.is-link):after 
+			content ''
+			display inline-block
+			vertical-align middle
+			border-style: solid;
+			border-width: 6px 0 6px 10px;
+			margin-left 20px
+			border-color: transparent transparent transparent #000;
+		
+		&.is-opened 
+			color: #ec6d1d;
+			
+			&:after 
+				transform rotate(90deg)
+			
+			.b-tabs__icon
+				img 
+					filter: brightness(125%) hue-rotate(245deg);
+					-webkit-filter: brightness(125%) hue-rotate(245deg);
+	
+	&__icon 
+		width 50px
+		height 50px
+		display flex 
+		align-items center 
+		position absolute
+		left 0
+		top 50%
+		transform translateY(-50%)
+		
+		img 
+			max-height 100%
+	
+	&__content 
+		margin-top 50px
+		border-left 5px solid #ec6d1d
+		padding 20px 0 20px 50px 
+		display none
+		
+	@media screen and (max-width: 1024px) 
+		&__content 
+			margin-top 30px
+			padding 0
+			border none
+		
+		&__item 
+			margin-bottom 45px
+	
+	@media screen and (max-width: 560px) 
+		
+		&__link
+			font-size 18px
+			padding-left 50px
+		
+		&__icon 
+			width 30px
+			height 30px
+
+		&__item 
+			margin-bottom 20px

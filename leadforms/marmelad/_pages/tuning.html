@@ -1,0 +1,43 @@
+= yaml =
+pageTitle: Как настроить квиз?
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+
+{% block beforeMain %}
+
+
+	{% include 'b-first.html' %}
+
+
+{% endblock %}
+
+
+
+
+{% block main %}
+	
+	{% include 'b-instruction.html' %}
+	{% include 'b-customization.html' %}
+	{% include 'b-links.html' %}
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+
+
+
+
+{% include 'b-form.html' %}
+
+{% endblock %}

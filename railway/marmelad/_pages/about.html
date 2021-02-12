@@ -1,0 +1,18 @@
+= yaml =
+pageTitle: О нас
+bodyClasses: about
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+
+{% include 'b-about.html' %}
+{% include 'b-gallery.html' %}
+
+{% endblock %}

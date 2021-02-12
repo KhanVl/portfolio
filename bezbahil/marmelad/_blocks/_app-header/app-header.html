@@ -1,0 +1,111 @@
+<header block="app-header">
+	<div elem="content" class="site-width">
+		<a elem="menu-button" href="#" >
+			<span class="menu-icon">
+				<span class="menu-icon__line menu-icon__line-left"></span>
+				<span class="menu-icon__line"></span>
+				<span class="menu-icon__line menu-icon__line-right"></span>
+			</span>
+		</a>
+		<a elem="logo" href="#">
+			<img src="img/logo.png" width="199" alt="">
+		</a>
+		<div elem="in">
+			<div elem="location">
+				{{ _icon('location') }}
+				<span>Ваш регион: </span>
+				<a href="#loacation" class="js-loacation">Москва и область</a>
+			</div>
+			<nav elem="list">
+				<ul>
+					<li><a class="js-scroll" href="#first">Возврат денег за ОМС</a></li>
+					<li><a class="js-scroll" href="#rating">Рейтинг страховых компаний</a></li>
+					<li><a class="js-scroll" href="#work">О проекте</a></li>
+					<li><a class="js-scroll" href="#faq">FAQ</a></li>
+				</ul>
+			</nav>
+			<a elem="lk" href="#" class="btn">
+				{{ _icon('lk') }}
+				Личный кабинет
+			</a>
+		</div>	
+	</div>
+</header><!-- b:app-header -->
+<div block="nav-mobile">
+	<div elem="content">
+		<div elem="in">
+			<div elem="location-wrapper">
+				<div elem="location">
+					{{ _icon('location') }}
+					<span>Ваш регион: </span>
+					<a href="#loacation" class="js-loacation">Москва и область</a>
+				</div>
+			</div>
+			<ul elem="list">
+				<li elem="list-item"><a class="js-scroll" href="#first">Возврат денег за ОМС</a></li>
+				<li elem="list-item"><a class="js-scroll" href="#rating">Рейтинг страховых компаний</a></li>
+				<li elem="list-item"><a class="js-scroll" href="#work">О проекте</a></li>
+				<li elem="list-item"><a class="js-scroll" href="#faq">FAQ</a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+
+<div class="remodal" data-remodal-id="loacation" data-remodal-options="hashTracking: true, closeOnOutsideClick: true">
+    <div data-remodal-action="close" class="remodal-close">
+		{{ _icon('close') }}
+    </div>
+    <div class="remodal-title">Выбрать регион</div>
+    <div class="remodal-content">
+    	<div block="l-list" >
+    		<div elem="item">
+    			<a href="#">Москва</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Казань</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Воронеж</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Санкт-Петербург</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Краснодар</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Казань</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Воронеж</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Красноярск</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Краснодар</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Екатеринбург</a>
+    		</div>
+    		<div elem="item">
+    			<a href="#">Нижний Новгород</a>
+    		</div>
+    	</div>	
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

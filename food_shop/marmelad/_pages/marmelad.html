@@ -1,0 +1,95 @@
+= yaml =
+pageTitle: Документация
+bodyClasses: page
+layout: !!map
+    header: false
+    footer: false
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	<style>
+		h1,
+		h2,
+		h3,
+		h4,
+		h5,
+		h6 {
+			margin: 0 0 10px;
+		}
+
+		p {
+			margin: 0 0 20px;
+		}
+		.container {
+			padding: 20px;
+		}
+
+		.icon-marmelad-logo {
+			width: 120px;
+			height: 120px;
+		}
+
+		.mmd-head {
+			display: flex;
+			align-items: center;
+		}
+
+		.mmd-head__logo {
+			flex: 0 0 120px;
+			max-width: 120px;
+			margin-left: 30px;
+		}
+
+		.mmd-head__meta {
+			flex: 1;
+		}
+
+		.mmd-head__title {
+			font-size: 30px;
+			margin: 0 0 10px;
+		}
+
+		.mmd-head__description {
+			font-size: 16px;
+		}
+
+		.info-section {
+			margin: 40px 0;
+			padding: 30px 30px 10px 30px;
+			border: 2px dashed #cdcdcd;
+		}
+
+		@media (min-width: 960px) {
+			.container {
+				width: 100%;
+				max-width: 960px;
+				margin: 0 auto;
+			}
+		}
+	</style>
+{% endblock %}
+
+{% block main %}
+
+{% include 'b-form.html' %}
+{% include 'b-oneClickPay.html' %}
+{% include 'b-request.html' %}
+{% include 'b-forgotPass.html' %}
+{% include 'b-changePass.html' %}
+{% include 'b-recdPass.html' %}
+{% include 'b-signIn.html' %}
+{% include 'b-logIn.html' %}
+{% include 'b-regFiz.html' %}
+{% include 'b-logSelect.html' %}
+{% include 'b-thanksReg.html' %}
+{% include 'b-feedback.html' %}
+{% include 'b-thanksComment.html' %}
+{% include 'b-cancelChange.html' %}
+{% include 'b-request2.html' %}
+{% include 'b-signPersonal.html' %}
+
+{% endblock %}

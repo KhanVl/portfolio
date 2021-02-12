@@ -1,0 +1,29 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="#">Акции</a>
+	</div>
+	<h1 class="potatoPage">
+		Акции
+	</h1>
+{% set mods = "page" %}
+{% include 'b-promotion.html' %}
+
+{% endblock %}

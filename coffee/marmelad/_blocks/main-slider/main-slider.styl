@@ -1,0 +1,266 @@
+.main-slider
+	
+	&__inner
+		position relative
+		
+	&__form
+		position absolute
+		top 50%
+		left 50%
+		transform translate(-50%, -50%)
+		max-width 1532px
+		padding 0 20px
+		width 100%
+		z-index 1
+		pointer-events none
+		
+	&__form-block
+		pointer-events auto
+		max-width 430px
+		margin 0 22px 0 auto
+		background rgba(0,0,0,0.6)
+		border-radius 20px
+		padding 50px 40px
+	
+	&__form-title
+		font-size 24px
+		font-weight 700
+		line-height 1.5
+		color #fff
+		
+	&__form-fields
+		margin-top 28px
+		
+	&__form-field
+		margin-top 10px
+		
+		&:first-child
+			margin-top 0
+			
+		&--input
+			input
+				border none
+				color #000000
+				
+				&::-webkit-input-placeholder
+					color: #000000;
+				&::-moz-placeholder
+					color: #000000;
+				&:-ms-input-placeholder
+					color: #000000;
+				&:-moz-placeholder
+					color: #000000;
+					
+		&--privacy
+			margin-top 20px
+			display flex
+			
+			.jq-checkbox
+				flex 0 0 15px
+				border-color #C5E311
+				
+				&.checked
+				
+					.jq-checkbox__div
+						border-color #fff
+						
+			label
+				color #fff
+				
+		&--submit
+			margin-top 22px
+			
+			.default-button
+				margin-left auto
+				margin-right auto
+	
+	&__block
+		
+		.owl-nav
+			
+			& > button
+				display block
+				width 40px
+				height 40px
+				position absolute
+				top 50%	
+				right 60px
+				transform translateY(-50%)
+				
+				svg
+					fill none
+					width 20px
+					height 20px
+					vertical-align middle
+					
+				&.owl-prev
+					transform translateY(-50%) rotateY(180deg)
+					left 60px
+					right auto
+	
+	&__block-item
+		height 830px
+		background-size cover
+		display flex
+		
+	&__block-item-content
+		max-width 1532px
+		padding-left 20px
+		padding-right 20px
+		margin-left auto
+		margin-right auto
+		width 100%
+		display flex
+		flex-direction column
+		
+	&__block-item-title
+		font-size 48px
+		font-weight 700
+		line-height 1.3
+		color #fff
+		margin-top auto
+		
+		.green-text
+			color #C5E311
+			
+	&__block-item-text
+		font-size 24px
+		font-weight 600
+		line-height 1.5
+		color #fff
+		margin 15px 0 190px
+		
+	&__block-item-button
+		display none
+		
+		.default-button
+			max-width 168px
+			height 42px
+			padding 5px 20px
+			margin 0 auto
+		
+@media all and (max-width: 1520px)
+	.main-slider
+		
+		&__form-block
+			margin-right 0
+			
+@media all and (max-width: 1366px)
+	.main-slider
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					right 40px
+					
+					&.owl-prev
+						left 40px
+		
+		&__block-item
+			height 579px
+			
+		&__form-block
+			max-width 366px		
+			
+		&__form-title
+			text-align center
+			
+			br
+				display none
+				
+		&__form-field
+			
+			&--input
+				input
+					height 40px
+					
+			&--privacy
+				max-width 210px
+				margin 20px auto 0
+				
+				label
+					br
+						display none
+						
+			&--submit
+				
+				.default-button
+					
+					max-width 168px
+					height 42px
+					padding 5px 20px
+		
+		&__block-item-title
+			font-size 32px
+		
+		&__block-item-text
+			font-size 16px
+			margin-bottom 78px
+			
+@media all and (max-width: 1080px)
+	.main-slider
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					right 0
+					
+					&.owl-prev
+						left 0
+						
+@media all and (max-width: 980px)
+	.main-slider
+		
+		&__form
+			display none 
+			
+		&__block-item
+			height 820px
+			
+		&__block-item-content
+			max-width 700px
+		
+		&__block-item-title
+			text-align center
+			font-size 48px
+			
+		&__block-item-text
+			text-align center
+			font-size 24px
+			margin-bottom 32px
+			
+			br
+				display none
+
+		&__block-item-button
+			display block
+			margin-bottom 60px
+
+@media all and (max-width: 750px)
+	.main-slider
+		
+		&__block-item
+			height 600px
+			background-position: 40% 0
+		
+		&__block-item-title
+			font-size 20px
+			
+		&__block-item-text
+			font-size 14px
+			margin-bottom 22px
+			
+
+			
+@media all and (max-width: 480px)
+	.main-slider
+		
+		&__block-item
+			height 507px
+			
+		&__block-item-button
+			margin-bottom 43px

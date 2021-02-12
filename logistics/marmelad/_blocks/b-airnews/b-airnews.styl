@@ -1,0 +1,39 @@
+.b-airnews
+	flex none
+	
+
+	&__content
+		display flex
+		flex-wrap wrap
+		justify-content space-between
+		
+	&__part
+		width 49%
+	
+		
+	&__title 
+		font-size 22px
+		line-height 28px
+		color #393939
+		font-weight bold 
+		padding-bottom 30px
+		
+	&__text 
+		font-size 15px
+		line-height 18px
+		color #393939
+		font-weight 500
+			
+	@media(max-width 1024px)
+		&__content 
+			display block 
+		
+		&__part 
+			width 100%
+			
+			& + & 
+				padding-top 40px
+		
+		&__text 
+			line-height 1.4
+		

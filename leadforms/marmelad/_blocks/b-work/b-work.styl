@@ -1,0 +1,248 @@
+.b-work 
+	flex none 
+	background: #1C2736 
+	border-radius: 0px 144px;
+	padding 45px 0 145px
+	position relative
+	z-index 1
+	overflow hidden
+	
+	&:before 
+		content ''
+		display block
+		position absolute
+		background: url(../img/screen2.jpg) 0 0 no-repeat 
+		top 0
+		bottom 0
+		z-index -1
+		right 50%
+		left 50%
+		margin-right -272px
+		margin-left -928px
+		
+	&__content 
+		display flex
+		flex-wrap wrap 
+		justify-content space-between
+	
+	&__image 
+		margin-bottom 96px
+		
+
+		
+		
+	&__part 
+		width 48%
+		
+		.b-work__part 
+			width 100% !important
+			padding-top 80px
+		
+		&--info 
+			max-width 488px
+			padding-top 91px
+			margin-bottom 112px	
+		
+		&--links 
+			max-width 592px
+		
+		&--button 
+			max-width 488px
+			display flex
+			align-items flex-start
+			flex-direction column
+		
+		&--image 
+			.b-work__tab
+				margin-left: -95px
+			
+		
+		&-text 
+			margin-bottom 56px
+			font-size: 18px;
+			line-height: 178%
+			color: #FFFFFF;
+		
+		&-button 
+			display inline-flex
+			font-weight: bold;
+			font-size: 16px;
+			line-height: 16px;
+			display: flex;
+			align-items: center;
+			color: #4CC724;
+			padding 20px 0 20px 43px
+
+
+	&__button 
+		display inline-flex
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 16px;
+		color: #FFFFFF;
+		margin-bottom 16px
+		text-decoration none
+		padding 20px 0 20px 24px 
+		position relative
+		transition .4s ease all
+		
+		&:before
+			content ''
+			display block
+			width: 6px;
+			height: 6px;
+			left: 0px;
+			top: calc(50% - 3px);
+			position absolute
+			background: #4CC724;
+			border-radius: 50px;
+			transition .4s ease all
+			
+		&:hover 
+			background-color #1c2736
+			
+			&:before 
+				width 5px
+				height 100%
+				top 0
+				border-radius: 4px 0px 0px 4px;
+		
+		&.is-active 
+			background: linear-gradient(90deg, rgba(76, 199, 36, 0.16) 0%, rgba(76, 199, 36, 0) 86.13%);
+			border-radius: 4px 0px 0px 4px;
+			text-decoration none
+			
+			&:before 
+				width 5px
+				height 100%
+				top 0
+				border-radius: 4px 0px 0px 4px;
+				
+
+	
+	&__title 
+		color: #FFFFFF;
+		margin-bottom 56px
+		
+		span 
+			display block
+	
+	&__text 
+		font-size: 14px;
+		line-height: 24px;
+		color: rgba(255, 255, 255, 0.42);
+	
+	&__links 
+		display inline-flex
+		flex-direction column 
+	
+	&__link 
+		display flex
+		align-items center
+		justify-content space-between
+		font-size: 14px;
+		line-height: 16px;
+		color: #4CC724;
+		text-decoration none
+		margin-bottom 24px
+		
+		.svg-icon 
+			width 12px
+			height 12px
+			margin-left 8px
+	
+	&__tab 
+		display none
+		
+		&.is-active 
+			display block
+	
+	&--page 
+		padding-top 80px
+		&:before 
+			content none
+		
+		.b-work
+			&__image
+				margin-bottom 40px
+				
+				&--fix 
+					margin-top 40px
+					margin-bottom -80px
+			
+			&__part
+				&--image 
+					.b-work__tab 
+						margin 0
+				&--info 
+					margin-bottom 0
+				&-text 
+					margin 0
+					max-width 590px
+					
+	
+	&--partners 
+		box-shadow 0 150px 0 0 #1c2736
+		border-radius 0px 144px 0 0 
+		padding-top 90px
+		
+		&:before 
+			content none
+		
+		.b-work__part--info
+			margin-bottom 0
+		
+		.b-work__part .b-work__part
+			padding-top 40px
+		.b-work
+			&__image
+				text-align center
+	
+	@media screen and (max-width: 1024px) 
+		border-radius 0px 0px 0px 40px
+		padding 45px 0
+		
+		&:before 
+			left -100px
+			right -100px
+			margin 0
+			background-position 50% 0
+		
+		&__content 
+			flex-direction column 
+		
+		&__part 
+			width 100%
+			max-width 480px 
+			margin 0 auto 45px  
+			padding 0
+			
+			&--button 
+				order -1
+			
+			.b-work__part 
+				padding-top 20px
+		
+		&--page 
+			.b-work 
+				&__image 
+					&--fix 
+						margin-top 0
+				&__part 
+					&--image 
+						order 1
+	
+	@media screen and (max-width: 480px) 
+		&:before 
+			background-size 100% auto
+			left -200px
+			right -200px
+		
+		&__image 
+			margin 0
+			
+		&__part 
+			
+			&--image 
+				.b-work__tab
+					margin 0

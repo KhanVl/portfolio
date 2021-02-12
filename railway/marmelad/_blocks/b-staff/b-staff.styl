@@ -1,0 +1,85 @@
+.b-staff
+	flex none 
+
+	&__container
+		background-size: cover;
+		background-position: 50% 50%
+		background-repeat: no-repeat;
+		
+	&__items
+		display flex
+		flex-wrap wrap
+		justify-content center
+		padding-bottom 38px
+		margin-left -23px
+		
+	&__item 
+		background-color #fff
+		width calc(25% - 23px)
+		padding 21px 19px 21px 19px
+		border-radius: 9px;
+		margin-bottom 22px
+		margin-left 23px
+		text-align center
+		min-height 648px 
+		
+		&:hover 
+			num-decoration none
+		
+	&__img
+		img 
+			width 100%
+			border-radius: 18px;
+	
+	&__name
+		margin-top 24px
+		font-weight 700
+		font-size 18px
+		color: #1A1A1A;
+		
+	&__text
+		margin-top 20px
+		font-weight 400
+		font-size 16px
+		color: #1A1A1A;
+		
+	&__num
+		display flex
+		flex-direction column
+		margin-top 13px
+		
+		a 
+			font-weight 400
+			font-size 16px
+			color: #3485FF;
+		
+		span
+			a 
+				font-weight 600
+				font-size 18px
+				color: #3485FF;
+			
+
+	@media(max-width 1280px)
+		&__item 
+			width calc(33.33% - 23px)
+			
+
+	@media screen and (max-width: 1024px) 
+		
+		&__items 
+			margin-left -10px 
+		
+		&__item 
+			margin-left 10px 
+			padding  15px 15px 25px
+			width calc(50% - 10px)
+	
+	@media screen and (max-width: 640px) 	
+	
+		&__items 
+			margin-left 0 
+		
+		&__item 
+			margin-left 0 
+			width 100%

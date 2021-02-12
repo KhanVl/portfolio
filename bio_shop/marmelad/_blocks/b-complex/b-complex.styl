@@ -1,0 +1,187 @@
+.b-complex
+	padding-bottom 130px
+	&__content 
+		display flex 
+	
+	&__part 
+		&--action
+			flex 1 
+			
+			.h1
+				margin-bottom 46px 
+		
+		&--new 
+			width 270px
+			margin-left 6.2%
+			margin-right 2.5%
+			
+			.h1 
+				padding-left 20px
+				margin-bottom 22px
+	
+	.b-offer
+		&__content
+			padding 0
+		
+		&__item 
+			box-shadow 0 0 15px rgba(0,0,0,.2)
+			
+				
+
+			&--green 
+				border-color #009C3D
+				background-color #009C3D
+				color #fff
+				.b-offer__name
+					background-color #01772B
+					
+					
+			&--orange 
+				border-color #EC6D1D
+				background-color #EC6D1D
+				color #fff
+				.b-offer__name
+					background-color #C44F0E
+					
+					
+		&__more
+			color #000
+			background-color #FFDE17
+			box-shadow 0 0 0 1px inset #FFDE17 
+			text-decoration underline
+			
+			&:hover 
+				text-decoration none
+	
+		&__controls li
+			&:before, &:after
+				background-color #646365
+				
+	@media screen and (max-width: 1280px) 
+		padding-bottom 120px
+		
+		&__part 
+			&--new 
+				display none
+	
+	@media screen and (max-width: 560px) 
+		padding-bottom 100px
+				
+.b-action 
+	box-shadow 0 0 15px rgba(0,0,0,.2)
+	position relative
+	
+	&__slider
+		display flex 
+	
+	&__item 
+		display flex !important
+		
+	&__image 
+		width 50%
+		background-repeat no-repeat
+		background-position 50% 50%
+	
+	&__info 
+		flex 1
+		min-height 449px
+		padding 20px
+		background: #009f45;
+		background: linear-gradient(90deg, #009f45 0%, #005838 100%);
+		display flex 
+		flex-direction column 
+		justify-content center 
+		align-items center 
+		text-align center
+		color: #fff
+	
+	&__title 
+		font-size: 30px;
+		font-weight: 400;
+		line-height: 1.67
+		text-transform: uppercase;
+		margin-bottom 20px
+		span
+			color: #ffde17;
+			display block
+		
+	&__note 
+		width 100%
+		max-width 306px
+		min-height 76px
+		border 1px solid rgba(255,255,255,.3)
+		display flex 
+		align-items center 
+		justify-content center 
+		text-align center
+		font-size: 18px;
+		font-weight: 400;
+		line-height: 50px;
+		text-transform: uppercase;
+		margin-bottom 66px
+	
+	&__button 
+		width 100px
+		height 30px
+		display inline-flex 
+		align-items center 
+		justify-content center 
+		text-align center
+		text-decoration underline
+		border-radius: 16px;
+		transition: 0.4s ease all;
+		color: #a7a9ac;
+		font-size: 12px;
+		font-weight: 700;
+		line-height: 1;
+		text-transform: uppercase;
+		color: #000;
+		background-color: #ffde17;
+		
+		&:hover 
+			text-decoration none
+	
+	.tns-nav
+		position absolute
+		left 0
+		top 100%
+		right 0
+		margin-top 20px
+		text-align center
+		display flex 
+		align-items center 
+		justify-content center 
+		text-align center
+		flex-wrap wrap 
+		
+
+		button 
+			width 11px
+			height 11px
+			border none 
+			padding 0
+			outline none
+			border-radius 100%
+			background #E5E5E5
+			margin: 0 10px 10px;
+			transition .4s ease all 
+			
+			&:hover, &.tns-nav-active
+				background-color #009C3D
+		
+	@media screen and (max-width: 768px) 
+		
+		&__image 
+			display none
+	
+	@media screen and (max-width: 560px) 
+		
+		&__title 
+			font-size 24px
+		
+		&__info
+			min-height 300px
+			padding 30px 10px
+		
+		&__note 
+			margin-bottom 30px

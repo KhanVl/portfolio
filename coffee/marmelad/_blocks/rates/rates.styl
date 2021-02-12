@@ -1,0 +1,212 @@
+.rates
+	padding 150px 0 110px
+	
+	&__items
+		margin 64px 0 0 -40px
+		display flex	
+	
+	&__item
+		padding 0 0 40px 40px
+		flex 0 0 25%
+		width 25%
+		max-width 25%
+		
+	&__elem
+		border 1px solid #ececec
+		padding 50px 40px 45px
+		position relative
+		
+	&__elem-title
+		font-size 32px
+		line-height 1.3
+		font-weight 700
+		color #000
+		
+	&__elem-description
+		margin-top 3px
+		font-weight 600
+		font-size 14px
+		line-height 1.6
+		color #999
+		
+	&__elem-toggle
+		width 40px
+		height 40px
+		position absolute
+		top 30px
+		right 30px
+		cursor pointer
+		display none
+		
+		&:before
+			content ""
+			position absolute
+			top 50%
+			left 50%
+			width 30px
+			height 2px
+			transform translate(-50%,-50%)
+			background-color #000
+			
+		&:after
+			content ""
+			position absolute
+			top 50%
+			left 50%
+			width 2px
+			height 30px
+			transform translate(-50%,-50%)
+			background-color #000
+			
+		&.active
+			&:after
+				content none
+		
+	&__elem-list-title
+		margin-top 31px
+		font-weight 700
+		font-size 16px
+		line-height 1.6
+		color #000
+		
+	&__elem-list
+		margin-top 19px
+		
+	&__elem-list-item
+		font-size 16px
+		line-height 1.6
+		color #000
+		font-weight 600
+		margin-top 9px
+		
+	&__elem-price
+		margin-top 32px
+		font-weight 700
+		font-size 24px
+		line-height 1.5
+		color #000
+		
+	&__elem-cost
+		font-weight 700
+		font-size 16px
+		line-height 1.6
+		color #AFCA0B
+		margin-top 4px
+		
+	&__elem-button
+		margin-top 26px
+		
+	&__black-elem
+		background url('../img/ratesbg.png') 100% 50% no-repeat #000
+		padding 50px 70px 50px 40px
+		
+	&__black-elem-title
+		font-size 32px
+		font-weight 700
+		line-height 1.3
+		color #fff
+		
+	&__black-elem-price
+		margin-top 146px
+		font-size 24px
+		line-height 1.5
+		font-weight 700
+		color #fff
+		
+	&__black-elem-city
+		margin-top 10px
+		display flex
+		
+	&__black-elem-cityicon
+		flex 0 0 36px
+		font-size 0
+		margin-right 14px
+
+		img
+			max-width 100%
+			
+	&__black-elem-citytext
+		font-weight 700
+		font-size 16px
+		line-height 1.3
+		color #AFCA0B
+		
+	&__black-elem-button
+		margin-top 43px
+		
+@media all and (max-width: 1366px)
+	.rates
+		
+		&__items
+			margin 40px 0 0 -20px
+			flex-wrap wrap
+			
+		&__item
+			flex 0 0 50%
+			width 50%
+			max-width 50%
+			padding 0 0 20px 20px
+			
+		&__elem,&__black-elem
+			height 100%
+			display flex
+			flex-direction column
+			
+		&__black-elem-bottom
+			flex 1 1 auto
+			display flex
+			flex-direction column
+			
+		&__elem-button,&__black-elem-button
+			margin-top auto
+			
+		&__elem-cost
+			margin-bottom 10px
+			
+@media all and (max-width: 750px)
+	.rates
+		
+		&__item
+			flex 0 0 100%
+			width 100%
+			max-width 100%
+			
+		&__elem
+			padding 30px 20px
+			
+		&__elem-toggle
+			display block
+			
+		&__elem-accordion
+			display none
+			
+		&__elem-button
+			margin-top 25px
+			
+		&__black-elem
+			padding 30px 120px 30px 20px
+
+		&__black-elem-price
+			margin-top 20px
+			
+		&__black-elem-title,&__black-elem-citytext
+			br
+				display none
+
+		&__black-elem-button
+			margin-top 25px
+			
+@media all and (max-width: 480px)
+	.rates
+		padding 60px 0
+		
+		&__elem-toggle
+			width 30px
+			height 30px
+		
+		&__black-elem
+			background-position-x: 120%
+			padding-right 60px
+		
+		&__elem-title,&__black-elem-title
+			font-size 26px

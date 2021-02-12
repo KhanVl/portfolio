@@ -1,0 +1,77 @@
+.b-steps
+	padding 30px 0 40px
+	text-align center
+	
+	&__title 
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 24px;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		padding-bottom 43px
+
+	
+	&__line 
+		position relative
+		display flex 
+		justify-content space-between 
+		
+		&:before 
+			content ""
+			display block
+			position absolute
+			left 0
+			right 0
+			top 50%
+			border: 1px solid #08CCC5;
+			margin-top -1px
+	
+	&__item 
+		width: 14px;
+		height: 14px;
+		border-radius 14px 
+		position relative
+		background: #08CCC5;
+		
+		&-title 
+			position absolute
+			top -37px
+			left 50%
+			font-weight: 500;
+			font-size: 12px;
+			line-height: 1;
+			white-space nowrap
+			transform translateX(-50%)
+	
+	&__block 
+		padding 44px 63px 0
+	
+	@media (max-width 640px)
+	
+		&__line 
+			display block
+			
+			&:before 
+				top 0
+				margin 0
+				right auto 
+				bottom 0
+				left 6px
+		
+		&__item 
+			margin-bottom 20px
+			&-title 
+				top 50%
+				transform translateY(-50%)
+				left 100%
+				margin-left 10px
+				font-size 16px
+			
+
+		&__block 
+			max-width 170px
+			margin 0 auto 
+			padding 0
+		
+		&__title 
+			padding-bottom 30px

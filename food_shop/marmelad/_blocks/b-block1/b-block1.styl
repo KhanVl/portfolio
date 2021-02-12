@@ -1,0 +1,153 @@
+.b-block1
+	flex none 
+	font-size 0
+	margin-bottom 25px
+	position relative
+	
+	&__img  
+		// flex 1 
+		background-size cover
+		background-position 0 0
+		background-repeat no-repeat
+		// border-radius 0 0 0 440px
+		position absolute
+		right 0
+		top -120px
+		bottom -60px
+		width 55.6%
+		border-radius 50% 0 0 100%
+		
+	&__content
+		background-color #F4F4F4
+		border-radius 0px 0px 5px 5px
+		overflow hidden
+		display flex
+		height 400px
+		position relative
+		
+	&__text
+		padding 65px
+		width 50%		
+		display flex
+		flex-direction column
+		justify-content center
+		align-items flex-start
+		
+	&__title
+		color #403129
+		font-weight: bold;
+		font-size: 36px;
+		line-height: 1.19
+		margin-bottom 16px
+		
+	&__note
+		color #857F71
+		font-size: 15px;
+		line-height: 1.2
+		margin-bottom 35px
+	
+
+	
+
+	@media (max-width 1024px)
+		
+		.tns-controls
+			display none
+	
+		.btn
+			width auto
+			justify-content center	
+		
+		&__text 
+			padding 20px
+			
+	@media (max-width 768px)
+	
+		&__content
+			display block
+			height auto
+			border-radius 0 0 5px 5px 
+			
+		&__img
+			border-radius 5px 
+			height 230px
+			width 100%	
+			position static
+			
+		&__text
+			padding 30px
+			width 100%		
+			align-items center
+			text-align center
+		
+		.tns-nav
+			bottom -22px
+			
+	@media (max-width 480px)
+	
+		&__img
+			height 173px	
+			
+
+
+
+.tns-nav
+	position absolute
+	bottom 15px
+	left 0
+	right 0
+	display flex 
+	align-items center 
+	justify-content center 
+	z-index 2
+	
+	button 
+		margin: 0 4px 
+		width: 12px;
+		height: 12px;
+		padding 0
+		border: 1px solid #98B115;
+		border-radius 100% 
+		background transparent
+		transition .4s ease all
+		outline none
+		
+		&.tns-nav-active, &:hover
+			background-color #98B115
+
+.tns-controls
+	
+	button 
+		z-index 2
+		position absolute
+		width 40px
+		height 40px
+		top 50%
+		padding 0
+		margin-top -20px
+		display: flex 
+		align-items center 
+		justify-content center 
+		background transparent
+		border none 
+		
+		svg 
+			fill #98B115
+		
+		&[data-controls="prev"]
+			left -35px
+		&[data-controls="next"]
+			right -35px
+			transform rotate(180deg)
+		
+	
+@media (max-width 1280px)
+	.tns-controls
+		button 
+
+			
+			&[data-controls="prev"]
+				left 0
+			&[data-controls="next"]
+				right 0
+			

@@ -1,0 +1,72 @@
+= yaml =
+pageTitle: laboratory
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+<div block="b-path"><a href="/static/">Главная</a> — <a href="#">О компании</a> — Лаборатория</div><!-- /b-path -->
+<div block="b-topMenu">
+	<nav elem="inner">
+		 <ul>
+		 	<li><a href="/static/about.html">О компании</a></li>
+		 	<li><a href="/static/history.html">История</a></li>
+		 	<li><a href="/static/production.html">Производство</a></li>
+		 	<li><a class="active" href="/static/laboratory.html">Лаборатория</a></li>
+		 	<li><a href="/static/achievements.html">Достижения</a></li>
+		 	<li><a href="/static/certificates.html">Сертификаты</a></li>
+		 </ul> 
+	</nav><!-- <= inner -->
+</div><!-- b-topMenu -->
+{% include 'productionSlider.html' %}
+<div block="manufacture">
+	<div elem="inner">
+		<h1>лаборатория контроля качества</h1>
+		<div elem="content">
+			<div elem="text">
+				<div elem="text-title">Cобственная лаборатория контроля качества, с отличной технической базой помогают нам выпускать качественную и безопасную продукцию.</div><!-- <= text-title -->
+				<div elem="anonce">
+					<p>Руководство компании следует международным стандартам деятельности и внедряет передовые технологии, помогающие повысить эффективность процессов во всех подразделениях организации.
+					Для обеспечения качества исследований лаборатории осуществляют:
+					Внутрилабораторный контроль (ВЛКК):
+					оперативный контроль качества результатов до их передачи для клинического использования.
+					Внешняя оценка качества (ВОК):
+					ретроспективная оценка качества результатов после их клинического использования, оценка эффективности внутрилабораторного контроля.</p>
+				</div><!-- <= anonce -->
+			</div><!-- <= text -->
+			<div elem="items">
+				<div elem="item">
+					<div elem="item-img"><img src="img/lab1.png" alt=""></div><!-- <= item-img -->
+					<div elem="item-title">Проведение контроля качества продукции</div><!-- <= item-title -->
+				</div><!-- <= item -->
+				<div elem="item">
+					<div elem="item-img"><img src="img/lab2.png" alt=""></div><!-- <= item-img -->
+					<div elem="item-title">оценка соответствия химической продукции установленным требованиям</div><!-- <= item-title -->
+				</div><!-- <= item -->
+				<div elem="item">
+					<div elem="item-img"><img src="img/lab3.png" alt=""></div><!-- <= item-img -->
+					<div elem="item-title">Входной контроль поступающего сырья</div><!-- <= item-title -->
+				</div><!-- <= item -->
+				<div elem="item">
+					<div elem="item-img"><img src="img/lab4.png" alt=""></div><!-- <= item-img -->
+					<div elem="item-title">Приемо-сдаточный контроль готовогопродукта</div><!-- <= item-title -->
+				</div><!-- <= item -->
+			</div><!-- <= items -->
+		</div><!-- <= content -->
+	</div><!-- <= inner -->
+</div><!-- manufacture -->
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

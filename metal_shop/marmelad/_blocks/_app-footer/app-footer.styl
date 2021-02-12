@@ -1,0 +1,86 @@
+.app-footer
+    flex none
+    background: $color3 url(../img/footer-bg.svg) right 0 no-repeat
+    color #fff
+    &__content
+        padding-top 104px
+        padding-bottom: 90px
+        font-size 18px                    
+        
+    &__top,
+    &__bot
+        display flex
+        justify-content space-between
+        
+    &__top
+        margin-bottom 75px
+        
+    &__logo
+        width: 170px    
+        
+    &__socials
+        font-size 0
+        display flex
+        a 
+            margin-left: 24px
+            height 30px
+            transition all 0.2s ease
+            &:hover
+                transform scale(1.08)
+            img 
+                height 100%
+    &__menu            
+        line-height 21px
+        margin-bottom: 45px
+        ul 
+            column-count 4
+            li 
+                margin-bottom: 30px
+                a 
+                    color #fff
+                    transition all 0.3s ease
+                    
+                    &:hover                    
+                        text-decoration none
+                        color $colorAccent           
+    @media (max-width $appTabletWidth)
+        background-size 130px 130px
+        &__content
+            padding-top 30px
+            padding-bottom 25px
+            font-size 16px
+        &__top 
+            margin-bottom 30px    
+        &__menu 
+            margin-bottom 10px
+            ul 
+                li 
+                    margin-bottom: 15px    
+          
+    @media (max-width 578px)
+        &__menu 
+            ul 
+                column-count auto
+                li 
+                    display none
+                    &.account 
+                        display block
+                        
+    @media (max-width 420px)
+        &__content 
+            text-align center
+            padding-top 40px
+            padding-bottom 35px
+        &__top, 
+        &__bot 
+            display block
+        &__logo
+            margin 0 auto  25px   
+        &__socials            
+            justify-content center
+            a 
+                margin 0 8px
+                height 25px
+        &__copyright
+            margin-bottom 20px
+            

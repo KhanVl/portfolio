@@ -1,0 +1,159 @@
+= yaml =
+pageTitle: Создавайте сайт-квиз, генерирующий клиентов. Бесплатно!
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+
+
+
+
+{% block beforeMain %}
+
+
+<div block="b-first" mods="page">
+	<div elem="content" class="site-width">
+		<div block="b-path">
+			<a href="№">Главная</a>
+			{{ _icon('arrow-r') }}
+			<a href="№">Квиз сайт</a>
+			{{ _icon('arrow-r') }}
+			Блог
+		</div><!-- b-path -->
+		<h1 elem="title">Создавайте сайт-квиз, генерирующий клиентов. Бесплатно!</h1>
+		<div elem="text">Хотите протестироват нишу? Узнать если ли реальный спрос? Квиз идеальный вариант для Вас. Запуск через 1 час</div>
+		<a elem="button" href="#" class="btn">
+			Создать квиз
+			{{ _icon('arm') }}
+		</a>
+	</div>
+</div><!-- b-first -->
+<div class="b-first-pic"></div>
+{% include 'b-advantages.html' %}
+{% include 'b-compare.html' %}
+<div block="b-work" mods="page">
+	<div elem="content" class="site-width">
+		<div elem="part" mods="image">
+			<div elem="tab" data-type="first" class="is-active">
+				<div elem="image" mods="fix">
+					<img src="img/screen2.png" alt="">
+				</div>
+				<div elem="part-text">
+					Закрывает потребность клиента, он быстро получает то, что искал.
+				</div>
+			</div>
+			<div elem="tab" data-type="second">
+				<div elem="image">
+					<img src="img/screen3.png" alt="">
+				</div>
+				<div elem="part-text">
+					На сайте от посетителя требуется только одно простое действие - пройти тест
+				</div>
+			</div>
+			<div elem="tab" data-type="third">
+				<div elem="image">
+					<img src="img/screen4.png" alt="">
+				</div>
+				<div elem="part-text">
+					Интерактивные тесты с проработанными вопросами под целевую аудиторию вовлекают посетителей
+				</div>
+			</div>
+		</div>	
+		<div elem="part" mods="info">
+			<h2 elem="title">
+				Почему <span>это работает</span>
+			</h2>
+			<div elem="text">
+				LeadForms - это эффективный инструмент для привлечения лидов с сайта.
+				Три простых шага, чтобы сделать опрос
+			</div>
+			<div elem="part" mods="button">
+				<a elem="button" data-type="first" href="#" class="is-active">Оффер бьёт точно в цель</a>
+				<a elem="button" data-type="second" href="#">Ничего лишнего</a>
+				<a elem="button" data-type="third" href="#">Не просто обычная форма</a>
+			</div>
+		</div>
+
+	</div>
+</div><!-- b-work -->
+
+<div block="b-steps" mods="page">
+	<div elem="content" class="site-width">
+		<div elem="block">
+			<div elem="part" mods="first">
+				<h2 elem="title">
+					Просто как <br><span>раз-два-три</span>
+				</h2>
+				<div elem="item">
+					<div elem="number">01</div>
+					<div elem="item-title">Дизайн</div>
+					<div elem="text">
+						Создайте дизайн вашей будущей страницы
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						1 минута  на выбор оформления
+					</div>
+				</div>
+			</div>
+			<div elem="part" mods="second">
+				<div elem="item">
+					<div elem="number">02</div>
+					<div elem="item-title">
+						Создание опроса
+					</div>
+					<div elem="text">
+						Подберите правильные вопросы и сформируйте предложение для клиента
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						10-30 минут  на создание
+					</div>
+				</div>
+			</div>
+			<div elem="part" mods="third">
+				<div elem="item">
+					<div elem="number">03</div>
+					<div elem="item-title">
+						Размещение
+					</div>
+					<div elem="text">
+						Размещайте квиз-сайт либо на своем домене, либо на нашем - абсолютно бесплатно.
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						5 минут на размещение
+					</div>
+				</div>
+			</div>
+		</div>	
+	</div>
+</div><!-- b-steps -->
+
+
+{% endblock %}
+
+
+
+
+{% block main %}
+
+
+{% include 'b-questions.html' %}
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+
+{% include 'b-form.html' %}
+
+{% endblock %}

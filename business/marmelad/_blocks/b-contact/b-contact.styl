@@ -1,0 +1,221 @@
+.b-contact
+	flex none 
+	
+	&__content
+		display flex
+		align-items flex-start
+		
+	&__title 
+		margin-bottom 56px
+		
+	&__items 
+		width 42%
+		
+	&__map 
+		flex 1 
+		margin-right 45px
+		height 542px
+		
+	&__item
+		background-color #fff
+		border: 1px solid #E4E4E4;
+		border-radius: 3px;
+		padding 25px 32px 
+		margin-bottom 10px
+		
+		&:last-child 
+			margin-bottom 0
+		
+	&__info
+		font-size: 18px;
+		line-height: 25px;
+		color: #7A7A7A;
+		padding-bottom 11px
+		
+		&--info 
+			padding-bottom 0
+		
+
+	&__note
+		font-size: 24px;
+		line-height: 34px;
+		color: #1C1C1C;
+		padding-bottom 30px
+		
+	&__form 
+		display flex
+		
+	&__phone 
+		padding-right 30px
+		
+		a 
+			font-size: 18px;
+			display inline-block
+			line-height:25px;
+			color: #0494CF;
+			padding-right 15px
+			
+			&:last-child
+				padding-right 0
+
+	&__mail 
+		a 
+			font-size: 18px;
+			line-height: 25px;
+			color: #0494CF;
+			
+	&__text 
+		font-size: 15px;
+		line-height: 21px;
+		color: #000000;
+		p 
+			margin-bottom 11px
+			
+			&:last-child
+				margin-bottom 0
+				
+	&__address
+		font-size: 18px;
+		line-height: 25px;
+		color: #0494CF;
+		padding-bottom 11px
+		
+	&__predtext 
+		font-size: 15px;
+		line-height: 21px;
+		color: #7A7A7A;
+		
+		span 
+			color #0494CF
+			
+	&__about 
+		display flex
+		padding-top 30px
+			
+	&__block 
+		display flex
+		align-items center
+		padding-right 19px
+		
+	&__image 
+		padding-right 10px
+		
+
+		
+
+	@media screen and (max-width: 1280px)
+		&__content
+			display block
+			
+		&__map 
+			margin 0 -15px 40px 
+			height 60vw	
+			max-height 480px
+
+				
+		&__items 
+			width 100%
+	
+	@media screen and (max-width: 1024px) 
+		&__title 
+			margin-bottom 40px
+			
+		&__note 
+			font-size 18px 
+			line-height 1.2
+			padding-bottom 24px
+			
+		&__text 
+			font-size 14px
+			
+				
+	@media screen and (max-width: 768px)
+		&__about 
+			flex-direction column
+			
+		&__block 
+			padding-bottom 20px
+			padding-right 0
+			
+		&__form 
+			flex-direction column
+			
+		&__phone 
+			padding-right 0
+			padding-bottom 20px
+		
+		&__info 
+			line-height 1.2
+			
+			
+			
+	@media screen and (max-width: 480px)
+		&__text 
+			font-size 16px
+			
+		&__phone,
+		&__mail 
+			a 
+				font-size 16px
+		&__item 
+			padding 15px 15px
+			
+		&__map 
+			margin 0 -15px 25px 
+			border-radius none
+			
+
+.b-dropdown 
+	background #FFFFFF
+	border 1px solid #E4E4E4
+	box-sizing border-box
+	border-radius 3px
+	margin-bottom 10px
+	
+	&__title 
+		font-size 18px
+		line-height 25px
+		color #7A7A7A
+		cursor pointer
+		padding 23px 60px 23px 32px 
+		position relative
+		
+		&.is-opened 
+			.b-dropdown 
+				&__icon 
+					transform rotate(0)
+							
+	&__icon 
+		position absolute 
+		right 31px
+		top 16px
+		transform rotate(45deg)
+		transition .4s ease all
+		
+
+		
+	&__text 
+		font-size 15px
+		line-height 1.2
+		color #000000
+		padding 0 24px 24px 32px
+		p 
+			margin-bottom 11px
+			
+
+			
+	@media screen and (max-width: 1024px)
+		&__text 
+			font-size 14px
+		
+	@media screen and (max-width: 480px) 
+		&__title 
+			padding-left 15px
+		
+		&__icon 
+			right 10px
+			top 14px
+		
+		&__text 
+			padding-left 15px
+			padding-right 15px

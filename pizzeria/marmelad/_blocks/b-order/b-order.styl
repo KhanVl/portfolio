@@ -1,0 +1,249 @@
+.b-order 
+	display flex 
+	justify-content space-between
+	
+	&__part 
+		width 48.75%
+		
+		&--form 
+			background: #FFE527;
+			border-radius: 5px;
+			padding 20px 23px
+		
+
+
+	&__item 
+		width 100%
+		position relative
+		margin-bottom 15px
+		
+		&-icon 
+			position absolute
+			right 14px
+			top 50%
+			transform translateY(-50%)
+			font-size 0
+			line-height 0
+			pointer-events none
+			
+			& ~ input 
+				padding-right 50px
+		
+
+		&--3 
+			width 30%
+
+		&--2 
+			width 47%
+
+	&__item-wrap 
+		border-bottom 1px solid #EBD324;
+		padding 20px 0 5px 
+		display flex 
+		flex-wrap wrap 
+		justify-content space-between 
+		
+		&:last-child 
+			border-bottom-color transparent
+		
+		.b-radio 
+			width 100%
+			margin-bottom 15px
+			
+		&--receiving
+			justify-content flex-start
+			border-bottom 1px solid #EBD324 !important
+			
+			.b-radio 
+				width auto 
+				margin-right 35px
+			
+	
+	&__title 
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 24px;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		color: #000000;
+		margin-bottom 20px
+		width 100%
+		
+
+	a 
+		color #000
+		text-decoration underline
+		
+		&:hover 
+			text-decoration none
+	
+		
+
+	&__form 
+		
+		&-footer 
+			font-size: 12px;
+			line-height: 19px;
+			text-align center
+			padding-top 5px
+	
+	&__note 
+		padding-top 15px
+	
+	input, 
+	textarea,
+	select
+		width 100%
+		border: 1px solid #EBD324;
+		border-radius: 5px;
+		background-color transparent
+		outline none
+		font-size: 16px;
+		
+
+	input,
+	select
+		height: 50px;
+		padding 0 20px
+		
+	select
+		color: #A89400;
+		
+	textarea 
+		min-height 100px
+		padding 13px 20px
+	
+	.btn3
+		background #ffe527
+		
+	.c-cart__item
+		background: #FAFAFA;
+		border-radius: 5px;
+		padding 20px
+		margin-bottom 10px
+	
+	.c-cart__header
+		padding 0
+		border-bottom none
+	
+	.b-amount__button
+		background-color transparent
+	
+	.c-cart__part-left
+		color #000
+	
+	.c-cart__part--param
+		padding-right 0
+	
+	.c-cart__add
+		margin-right 0
+		padding-left 10px
+		border-left 1px solid #ebebeb
+		margin-left 10px
+	
+	.c-cart__part
+		border-top 1px solid #ebebeb
+		background-color #fff
+		margin-top 16px
+	
+	.b-amount--light .b-amount__number
+		font-size 12px
+	
+	.c-cart__summ
+		text-align right 
+		padding 20px
+		justify-content flex-end
+		border-bottom-color #EBEBEB;
+	
+	.c-cart__footer
+		padding 10px 20px 20px
+		text-align left 
+		display flex 
+		justify-content space-between
+		flex-wrap wrap
+	
+		a 
+			font-weight: 500;
+			font-size: 12px;
+			line-height: 12px;
+			text-align: right;
+			color: #878787;
+			text-decoration underline
+			
+			&:hover 
+				text-decoration none
+				
+	.c-cart__code
+		padding-bottom 0
+		
+
+	@media screen and (max-width: 1280px) 
+		flex-wrap wrap 
+		&__part 
+			margin 40px 0
+			width 100%
+	
+	@media screen and (max-width: 480px) 
+		
+		.c-cart__header, .c-cart__part
+			flex-wrap wrap 
+		
+		.c-cart__item-title
+			width 100%
+			flex none
+			padding-bottom 10px
+		
+		.c-cart__code
+			order 1
+			padding-top 20px
+		
+		&__item--3,
+		&__item--2 
+			width 100%
+
+.remodal 
+	max-width: 432px;
+	background: #FFFFFF;
+	box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+	border-radius: 5px;
+	padding 36px 30px 30px
+	
+	&-title 
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 24px;
+		text-align: center;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		color: #000000;
+		margin-bottom 30px
+		
+	input 
+		width 100%
+		height: 50px;
+		border: 1px solid #E9E9E9;
+		border-radius: 5px;
+		padding 0 20px 
+		font-weight: 500;
+		font-size: 16px;
+		line-height: 24px;
+		color: #A2A2A2;
+
+
+	
+	&-close 
+		position absolute
+		right 0
+		top 0
+		width 50px
+		height 50px
+		display flex
+		justify-content center 
+		align-items center 
+		
+		.svg-icon 
+			width 18px
+			height 18px
+			fill #000 
+			transform rotate(45deg)
+		

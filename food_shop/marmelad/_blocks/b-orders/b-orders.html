@@ -1,0 +1,82 @@
+{% for i in range(0, 3) -%}
+<div block="b-orders">
+	<div elem="header">
+		<div elem="left">
+			<div elem="title">Заказ №52</div>
+		</div>	
+		<div elem="right">
+			<div elem="sum">240 ₽</div>
+		</div>	
+	</div>	
+	<div elem="content">
+		
+		<div elem="discription">
+			<div elem="left">Дата доставки</div>
+			<div elem="right">05.07.2020</div>
+		</div>	
+		<div elem="discription">
+			<div elem="left">Способ оплаты</div>
+			<div elem="right">По карте</div>
+		</div>	
+		<div elem="discription">
+			<div elem="left">Адрес доставки</div>
+			<div elem="right">Тула, ул. Френзе, д. 6, кв. 5</div>
+		</div>	
+		<div elem="status" mods="wait">Доставлен</div>
+		<div elem="footer">
+			<a href="#" data-close="Подробнее" elem="trigger" data-open="Скрыть" class="btn--1"></a>
+			<a href="#" class="btn">Повторить заказ</a>
+		</div>
+		<div elem="items">
+			<div elem="item">
+				<div elem="item-content">
+					<div elem="image">
+						<img src="img/1.png" alt="">
+					</div>
+					<div elem="name">Помидоры черри</div>
+					<div elem="amount">1.1 кг</div>
+					<div elem="total">
+						<div elem="sum">250 ₽</div>
+						<div elem="note">0.1 кг за 14₽</div>
+					</div>	
+				</div>
+				<div elem="item-footer">
+					<a href="#">Оставить отзыв к товару</a>
+				</div>
+			</div>	
+			<div elem="item">
+				<div elem="item-content">
+					<div elem="image">
+						<img src="img/2.png" alt="">
+					</div>
+					<div elem="name">Томатный сок</div>
+					<div elem="amount">1 шт.</div>
+					<div elem="total">
+						<div elem="sum">100 ₽</div>
+						<div elem="note">1 шт. за 100₽</div>
+					</div>	
+				</div>
+				<div elem="item-footer">
+					<a href="#">Оставить отзыв к товару</a>
+				</div>
+			</div>	
+			<div elem="item">
+				<div elem="item-content">
+					<div elem="image">
+						<img src="img/3.png" alt="">
+					</div>
+					<div elem="name">Вишня</div>
+					<div elem="amount">0.5 кг</div>
+					<div elem="total">
+						<div elem="sum">174 ₽</div>
+						<div elem="note">0.1 кг за 28₽</div>
+					</div>	
+				</div>
+				<div elem="item-footer">
+					<a href="#">Оставить отзыв к товару</a>
+				</div>
+			</div>	
+		</div>	
+	</div>
+</div><!-- b-orders -->
+{%- endfor %}

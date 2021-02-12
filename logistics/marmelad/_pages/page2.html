@@ -1,0 +1,92 @@
+= yaml =
+pageTitle: О компании
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+
+
+
+{% block beforeMain %}
+
+
+<div block="b-first" mods="slider">
+	<div elem="inner">
+		<div elem="content" class="site-width">
+			<div elem="info">
+				<div block="b-path">
+					<a href="#">Главная</a>
+					<span elem="separator"> > </span>
+					<span>О компании</span>
+				</div>
+				<h1 elem="title">О компании</h1>
+				<div elem="text">
+					<div elem="subtitle">
+						<b>ООО «АТОМ ГРУПП»</b> является специализированным логистическим оператором по организации перевозок с соблюдением всех требований Холодовой цепи
+					</div>
+					<p>
+						Накопленный опыт, позволяет нам брать на себя ответственность за транспортировку иммунобиологических лекарственных препаратов (ИЛП), инсулинов и других лекарственных препаратов, чувствительных к температурному режиму, а также за транспортировку и выполнение сложных такелажных работ при доставке медицинского и лабораторного оборудования. 
+					</p>
+					<p>
+						<b>ООО «АТОМ ГРУПП»</b> осуществляет доставку лекарственных препаратов в полном соответствии с санитарно-эпидемиологическими правилами СП 3.3.2.3332-16 «Условия транспортирования и хранения иммунобиологических лекарственных препаратов» и с Правилами надлежащей практики хранения и перевозки лекарственных препаратов для медицинского применения, утвержденных приказом Минздрава России №646н от 31.08.2016 г.
+					</p>
+				</div>	
+			</div>
+			<div elem="part">
+				<div elem="part-inner">
+					<div elem="slider" class="owl-carousel">
+						<a class="spotlight" href="img/pic30.png" elem="item" style="background-image: url(img/pic30.png);">
+							<img src="img/pic30.png">
+						</a>	
+						<a class="spotlight" href="img/pic16.png" elem="item" style="background-image: url(img/pic16.png);">
+							<img src="img/pic16.png">
+						</a>	
+						<a class="spotlight" href="img/pic71.png" elem="item" style="background-image: url(img/pic71.png);">
+							<img src="img/pic71.png">
+						</a>
+						<a class="spotlight" href="img/pic30.png" elem="item" style="background-image: url(img/pic30.png);">
+							<img src="img/pic30.png">
+						</a>	
+						<a class="spotlight" href="img/pic16.png" elem="item" style="background-image: url(img/pic16.png);">
+							<img src="img/pic16.png">
+						</a>	
+						<a class="spotlight" href="img/pic71.png" elem="item" style="background-image: url(img/pic71.png);">
+							<img src="img/pic71.png">
+						</a>	
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+{% endblock %}
+
+
+
+
+
+{% block main %}
+
+
+
+{% include 'b-partners.html' %}
+
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+{% include 'b-confidence.html' %}
+{% include 'b-certificates.html' %}
+{% endblock %}

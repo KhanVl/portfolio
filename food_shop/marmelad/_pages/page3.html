@@ -1,0 +1,31 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="#">Каталог</a>
+		<div elem="separator"> > </div>
+		Овощи и зелень
+	</div>
+	<h1 class="page3">
+		Овощи и зелень
+	</h1>
+{% include 'f-controls.html' %}	
+{% include 'b-catalog.html' %}
+
+{% endblock %}

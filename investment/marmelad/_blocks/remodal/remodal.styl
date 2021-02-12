@@ -1,0 +1,67 @@
+.remodal
+	
+	&-title 
+		font-size: 48px;
+		line-height: 130%;
+		margin-bottom 48px
+	
+	&-close 
+		font-size 0
+		.svg-icon 
+			stroke #000
+			stroke-width 2px
+			
+	&[data-remodal-id="request"]
+		padding: 45px 40px
+		max-width 1360px
+		text-align: left
+		
+	&[data-remodal-id="frame"]
+		padding 0
+		max-width 1360px
+		text-align: left
+		
+		.remodal-close
+			.svg-icon 
+				stroke #fff
+	
+	&[data-remodal-id="callback"]
+		max-width 800px
+		padding: 70px 20px 0
+		
+		.remodal-title 
+			max-width 624px
+			display inline-block
+		
+		.b-form 
+			box-shadow none 
+			padding 0
+			
+			&__item 
+				max-width 400px
+				margin: 0 auto 20px
+			
+			&__note 
+				background-color #F3F6F9
+				padding 34px
+				margin 79px -20px 0
+			
+			&__text 
+				margin-bottom 26px
+	
+	@media screen and (max-width: 1024px) 
+		&-title 
+			font-size 32px
+		
+		&-close 
+			right 0
+			top 0
+			padding 10px
+		
+		&[data-remodal-id="request"]
+			padding 45px 15px	
+				
+.b-access 
+	margin-bottom 50px
+	display none
+	

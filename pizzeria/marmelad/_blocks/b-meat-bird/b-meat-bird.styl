@@ -1,0 +1,232 @@
+.p-card
+	padding-bottom 24px
+	border-bottom 1px solid #EBEBEB
+	&__content
+		display flex
+		
+	&__food-img
+		width 50%
+		position relative
+		
+	&__food-info
+		width 50%
+		margin-left 30px
+	&__title
+		display flex
+		align-items center 
+		flex-wrap wrap
+		padding 24px 0		
+		border-bottom 1px solid #EBEBEB
+		border-top 1px solid #EBEBEB
+		margin-bottom 24px
+		h1
+			margin 0
+			padding 0 5px 0 0 
+			
+	&__note
+		font-weight: 500;
+		font-size: 14px;
+		line-height: 1.57
+		padding-bottom 24px
+		border-bottom 1px solid #EBEBEB
+		display flex
+		flex-wrap wrap
+		
+
+		
+	&__item
+		display flex
+		margin-right 30px
+		align-items center
+		font-weight: 500;
+		font-size: 12px;
+		line-height: 19px;
+		display: flex;
+		align-items: center;
+		text-align: right;
+		margin-bottom 15px
+
+		color: #777777;
+
+		&-text
+			margin-left 5px
+			padding 4px 6px
+			text-align center
+			border 1px solid #EBEBEB
+			font-weight: 500;
+			font-size: 14px;
+			line-height: 22px;
+			display: flex;
+			align-items: center;
+			text-align: center;
+			color: #696969;
+			
+
+	&__component
+		border-top 1px solid #EBEBEB
+		display flex
+		padding 24px 0 20px 0	
+		.h1 
+			padding 0
+			margin 0
+			
+	.consist	
+		&__edit 
+			font-weight 500
+			font-size 12px
+			line-height 19px
+			display flex
+			align-items center
+			text-align center
+			color #000000
+			background #FFE527
+			border-radius 3px
+			padding 3px 12px 
+			&:hover 
+				background #EBD324
+			
+		&__container-text
+			padding-bottom 24px
+				
+		&__title
+			display flex
+			flex-wrap wrap 
+			align-items center
+			justify-content space-between
+			padding 16px 0 20px 0
+			border-top 1px solid #EBEBEB
+			margin 0
+		&__complect
+			font-weight 500
+			p	
+				margin 0 0 20px
+				&:nth-child(4n)
+					margin-bottom 0
+					padding-bottom 20px
+						
+		&__items 
+			display flex 
+			flex-wrap wrap 
+			
+		&__item 
+			width 47.4%
+			display flex 
+			min-height 70px
+			background #FFFFFF
+			border 1px solid #EBEBEB
+			padding-right 0
+			margin-bottom 10px
+			position relative
+			cursor pointer
+			&:nth-child(-2n+5)
+				margin-right 5.2%
+			
+			&-icon 
+				right 15px
+				top 50%
+				transform translateY(-50%)
+				position absolute
+			
+		&__item-text 
+			font-weight 500
+			font-size 14px
+			line-height 22px
+			display flex
+			align-items center
+			color #696969
+			flex 1
+			margin-right 27px
+			
+		&__item-img 
+			position relative
+			z-index 1
+			width 70px
+			display flex 
+			margin-right 20px
+			align-items center 
+			justify-content center
+			border-right 1px solid #F2F2F2
+
+				
+	.description
+		.h1
+			padding 14px 0 22px
+			margin 0
+			display flex
+	
+		&__items
+			font-weight: 500;
+			font-size: 14px;
+			line-height: 1.57
+			color: #696969;
+			
+		&__item-title
+			font-weight: 500;
+			font-size: 16px;
+			line-height: 1.5
+			color #333
+			margin-bottom 15px
+			
+		&__item-text
+			margin-bottom 20px	
+			
+	&__buy-btn
+		display flex
+		text-align center
+		margin-top 34px
+		button
+			margin 0
+			width 50%
+			border-radius 0
+		
+	&__price
+		font-weight: 500;
+		font-size: 24px;
+		line-height: 24px;			
+		letter-spacing: 0.05em;
+		padding 21px 10px
+		border 1px solid #EBEBEB
+		width 50%
+		
+
+					
+@media (max-width 1024px)
+
+	.p-card__item
+		margin-right 10px	
+		
+	.p-card__content
+		flex-wrap wrap 
+		justify-content center
+		
+	.p-card__food-img
+		width 100%
+		img
+			width 100%	
+			
+	.p-card__food-info
+		margin-left 0
+		width 100%		
+		
+@media (max-width 768px)
+
+		
+	.p-card .consist	
+		&__item 
+			width 100%
+			justify-content space-between
+			&:nth-child(-2n+5)
+				margin-right 0						
+
+@media (max-width 600px)
+
+	.p-card__note
+		flex-wrap wrap
+		
+		
+	.p-card__price
+		display flex
+		justify-content center
+		align-items center
+		padding 0
+		font-size 20px		

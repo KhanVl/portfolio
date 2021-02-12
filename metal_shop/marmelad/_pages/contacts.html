@@ -1,0 +1,79 @@
+= yaml =
+pageTitle: Contacts
+siteName: 'HARDWICK'
+bodyMods: ''
+bodyClasses: ''
+scrollFixClasses: ''
+contentClasses: 'site-width'
+asideLeft: false
+asideRight: false
+layout: !!map
+    header : true
+    footer : true
+    left : false
+    right : false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% set pageInClass = true %}
+{% set contentSiteWidthClass = true %}
+
+{% block beforeContentBlock %}
+{% endblock %}
+
+{% block contentBg %}
+<div class="content-bg"></div>
+{% endblock %}
+
+{% block main %}
+<div class="content-bg"></div>
+{% include 'paths.html' %}
+<h1>Контакты</h1>
+{% include 'contacts.html' %}
+<form block="form" class="type-2" action="#">
+    <div elem="content">        
+        <div elem="title">Оставить заявку</div>
+        <div elem="row">        	
+	        <div elem="container">	        	
+		        <div elem="items">
+		            <div elem="item">
+		                <div elem="item-title">Контактное лицо</div>
+		                <input type="text" placeholder="Имя и фамилия" required="true">
+		            </div>
+		            <div elem="item">
+		                <div elem="item-title">Телефон</div>
+		                <input type="tel" placeholder="+7 (___) __ __ __">
+		            </div>
+		            <div elem="item">
+		                <div elem="item-title">Email</div>
+		                <input type="text" placeholder="Ваш адрес электронной почты" required="true">
+		            </div>
+		        </div>
+		    </div>
+	        <div elem="container" class="textarea">
+	        	<div elem="item">
+	        		<div elem="item-title">Сообщение</div>
+					<textarea placeholder="Ваше сообщение"></textarea>        	
+	        	</div>
+	        </div>
+        </div>
+        <div elem="item" mods="checkbox">
+            <div class="checkbox">
+                <input type="checkbox" checked required="true">
+                <span></span>
+            </div>
+            <span>Согласен на <br><a href="#">обработку персональных данных</a></span>
+        </div>
+		<button class="button button--1">Отправить</button>
+    </div>
+    <div elem="content" mods="success">
+        <div elem="title">Спасибо</div>
+        <div elem="success-text">Мы свяжемся с вами в ближайшее время</div> 
+        <a href="#" class="button button--1 done">Хорошо</a>        
+    </div>
+</form>
+{% endblock %}
+
+{% block afterContentBlock %}
+{% endblock %}

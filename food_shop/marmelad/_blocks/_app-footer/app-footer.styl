@@ -1,0 +1,296 @@
+.app-footer
+	flex none 
+	background #1B1D13
+	
+	&__inner 
+		padding-top 93px
+		padding-bottom 32px
+	
+	&__top
+		display flex 
+		align-items flex-start
+		
+	&__logo 
+		width 286px		
+		padding-top 40px
+			
+	&__telephone 
+		display none 
+			
+	&__list 
+		list-style none 
+		margin 0
+		padding 0
+		display flex 
+		flex 1
+		flex-wrap wrap
+		li 
+			width 50%
+			padding-bottom 13px
+			letter-spacing 0.03em
+			a 
+				text-decoration none
+				color #EEF4D8
+				transition .4s ease all
+				font-size 14px
+				line-height 1.21
+				&:hover 
+					color #98B115
+	&__bottom 
+		display: flex 
+		justify-content space-between	
+	&__adress 
+		width 151px
+		display flex 
+		flex-direction column
+		font-size 14px
+		line-height 1.21
+		color #EEF4D8
+		padding-top 4px
+		
+	&__mail 
+		display inline-flex 
+		font-size 14px
+		line-height 1.21
+		color #EEF4D8
+		padding-top 21px
+		&:hover 
+			color #EEF4D8
+			text-decoration none
+			
+	&__icon 
+		display none 
+		
+	&__number 
+		padding-bottom 34px
+		padding-top 1px
+		img 
+			padding-right 7px
+		
+	&__tel
+		font-weight 600
+		font-size 15px
+		line-height 1.2
+		color #FFFFFF
+		text-decoration none
+		transition .4s ease all
+		padding-right 5px
+		&:hover 
+			color #E5546C
+		
+	&__button 
+		margin-bottom 22px		
+		
+	&__links 
+		width 300px
+		text-align right
+		a 
+			text-decoration none
+			
+			&:hover
+				.svg-icon 
+					fill #98B115 
+					
+		.svg-icon 
+			fill #828A5D
+			width 20px
+			transition .4s ease all
+			
+			&--vk 
+				width 29px
+		
+	&__social 
+		text-align center
+		padding-bottom 35px
+		padding-left 30px
+		font-size 0
+		line-height 0
+		margin-top 46px
+		
+		a 
+			margin: 0 2px
+			padding-left 20px
+		
+		        
+	&__rights 
+		font-weight 300
+		font-size 14px
+		line-height 17px
+		text-align right
+		color #828A5D
+		letter-spacing 0.03em
+		&:hover 
+			color #828A5D
+			text-decoration underline
+			
+	&__politic 
+		font-weight 300
+		font-size 14px
+		line-height 1.21
+		color #828A5D
+		text-decoration underline
+		letter-spacing 0.04em
+		&:hover 
+			color #828A5D
+
+	@media (max-width 1024px) and (min-width 481px) 
+	
+		&__top 
+			flex-wrap wrap 
+		
+		&__list 
+			flex 1
+			
+			li 
+				width 25%
+				padding-bottom 3px
+				min-width 100px
+		
+		&__logo 
+			padding 0
+			margin-right 0
+		
+		&__adress
+			width 100%
+			display block
+			text-align center
+		
+		&__number 
+			width 100%
+			text-align center
+			padding-bottom 20px
+			
+		&__links 
+			padding-top 20px
+			padding-bottom 20px
+			width 100%
+			justify-content center
+			text-align center
+		
+		&__social 
+			padding 0
+			margin 0
+			display inline-block
+			vertical-align middle
+		
+		&__bottom 
+			flex-direction column 
+			align-items center 
+			text-align center
+			
+			*
+				margin-bottom 10px
+		
+	&__button 
+		margin-bottom 0
+		vertical-align middle
+	
+	&__inner 
+		padding-top 60px
+	
+	&__logo 
+		width 240px
+		margin-right 47px	
+		
+
+			
+	@media (max-width 480px)
+		&__inner 
+			padding-top 30px
+			
+		&__top 
+			flex-direction column
+			position relative
+			
+		&__button
+			display none  
+			
+
+		&__logo 
+			padding-top 0
+			margin-top -9px
+			padding-bottom 24px
+			img 
+				
+				margin-bottom 0
+				max-width 138px
+				width 100%
+				
+		&__telephone 
+			display inline-flex 
+			background #98B115
+			border-radius 5px
+			padding 11px 
+			position absolute
+			right 0
+			top 0
+			
+
+		&__bottom 
+			flex-direction column
+			text-align center
+			align-items center
+			
+		&__politic 
+			padding-bottom 15px
+			font-size: 12px;
+			line-height: 1.17
+			
+		&__rights 
+			font-size: 12px
+			line-height: 1.17
+			
+		&__list 
+			padding-bottom 22px
+			
+			
+		&__adress 
+			display flex 
+			flex-direction row-reverse
+			justify-content flex-end
+			width 100%
+			padding-left 0
+			padding-top 0
+			padding-bottom 21px
+			font-size 12px
+			
+		&__mail 
+			padding-top 0
+			padding-right 42px
+			
+		&__icon 
+			display inline-flex 
+			align-items flex-start
+			padding-right 15px
+			width 32px
+			min-width 32px
+			
+		&__number 
+			padding-bottom 0
+			padding-top 0
+			text-align left
+			img 
+				padding-right 10px
+			a 
+				
+				font-size 12px
+				line-height 1.21
+				color #EEF4D8
+				
+		&__links 
+			display flex 
+			padding-bottom 35px
+			width 100%
+			
+		&__tel 
+			padding-right 28px
+			
+		&__social 
+			padding-bottom 0
+			padding-left 6px
+			margin-top 2px
+			a 
+				padding-left 10px
+			
+			svg 
+				display flex 

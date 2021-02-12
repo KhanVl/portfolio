@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="{{ app.lang }}">
+
+    <head>
+
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <meta name="theme-color" content="#c5e311">
+
+        <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE" />
+        <meta name="format-detection" content="telephone=no">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<link type="image/png" href="favicon.png" rel="icon">
+
+        <meta name="msapplication-tap-highlight" content="no">
+
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+
+        <meta name="MobileOptimized" content="320">
+        <meta name="HandheldFriendly" content="True">
+
+        <title>{{ pageTitle }} - {{ app.package.name | capitalize }} v{{ app.package.version }} / {{ git.branch }}</title>
+
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+        
+        <link rel="stylesheet" href="css/plugins.min.css">
+        <link rel="stylesheet" href="css/app.css">        
+
+        {% block inlineStyles %}{% endblock %}
+
+    </head>
+
+    <body block="app" class="{{ bodyClasses }}">
+
+		{{ inlineSvgSprite() }}
+        
+        {% include 'b-aside-menu.html' %}
+
+        <div elem="wrapper">
+
+            {% if layout.header %}
+            	{% include 'app-header.html' %}
+            {% endif %}
+
+            <div elem="content">
+
+                <main elem="main">
+                    {% block main %}{% endblock %}
+                </main><!-- app__main -->
+
+                {% if layout.left %}
+                <aside elem="aside" mods="left">
+                    {% block asideLeft %}{% endblock %}
+                </aside><!-- app__aside left -->
+                {% endif %}
+
+                {% if layout.right %}
+                <aside elem="aside" mods="right">
+                    {% block asideRight %}{% endblock %}
+                </aside><!-- app__aside right -->
+                {% endif %}
+
+            </div><!-- app__content -->
+
+            {% if layout.footer %}
+            	{% include 'app-footer.html' %}
+            {% endif %}
+
+        </div><!-- app__wrapper -->
+
+
+        <div class="remodal remodal-is-initialized remodal-is-closed" data-remodal-id="callback" data-remodal-options="hashTracking: false, closeOnOutsideClick: true" tabindex="-1">
+            <div class="remodal-title">
+                <div data-remodal-action="close" class="remodal-close">
+                    {{ _icon('close', { tag: 'span' }) }}
+                </div>
+            </div>    
+            <div class="remodal-content">
+                {% include 'callback-form.html' %}
+            </div>
+        </div><!-- callback -->
+
+        <div class="remodal remodal-is-initialized remodal-is-closed" data-remodal-id="video" data-remodal-options="hashTracking: false, closeOnOutsideClick: true" tabindex="-1">
+            <div class="remodal-title">
+                <div data-remodal-action="close" class="remodal-close">
+                    {{ _icon('close', { tag: 'span' }) }}
+                </div>
+            </div>    
+            <div class="remodal-content">
+                {% include 'video-block.html' %}
+            </div>
+        </div><!-- video -->
+
+        <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU"></script>
+        <script src="js/vendors/jquery-3.4.1.min.js"></script>
+        <script src="js/plugins.min.js"></script>
+        <script src="js/app.js"></script>
+
+    </body><!-- app -->
+</html>

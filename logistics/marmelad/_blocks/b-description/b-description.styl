@@ -1,0 +1,65 @@
+.b-description
+	flex none 
+	
+	&__inner 
+		padding-top 30px
+		padding-bottom 10px
+		display flex
+		justify-content space-between
+	
+	&__container 
+		width 100% 
+		max-width 521px 
+		margin-right 65px
+		 
+	
+	&__block 
+		flex 1 
+		
+		
+	&__title 
+		font-size 22px
+		line-height 26px
+		color #393939 
+		font-weight bold
+		padding-bottom 20px
+		
+	&__text 
+		font-size 15px
+		line-height 18px
+		color #393939
+		font-weight 500
+		
+		ul 
+			padding 0 
+			margin 20px 0 0 
+			list-style none 
+
+			
+	@media (max-width 1280px)
+
+		&__container 
+			max-width none 
+			width auto 
+			flex 1
+
+
+		&__inner
+			align-items center  
+
+	@media screen and (max-width: 1024px) 
+		
+		&__inner 
+			display block
+		
+		&__container 
+			margin-bottom 40px
+		
+		iframe 
+			height 480px
+	
+	@media screen and (max-width: 768px) 
+		
+		iframe 
+			height 360px
+			

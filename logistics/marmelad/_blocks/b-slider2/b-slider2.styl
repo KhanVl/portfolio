@@ -1,0 +1,141 @@
+.b-slider2
+	overflow hidden
+	position relative
+	z-index 1
+	padding 95px 0 78px
+	
+	&:before 
+		content ''
+		display block
+		position absolute 
+		top 0 
+		bottom 0
+		left 0
+		right 50%
+		background #0D5195 
+		z-index -1
+	
+	&__content 
+		display flex 
+		align-items center 
+	
+	&__info 
+		width 356px
+		margin-right 100px 
+	
+	&__part 
+		flex 1 
+		margin-right -430px
+		
+	&__title 
+		font-size 25px
+		line-height 30px
+		font-weight bold
+		color #E9E9E9
+		position relative
+		z-index 1
+		margin-bottom 27px
+		&:after 
+			content ''
+			width 48px
+			height 4px
+			display block
+			margin-top 18px
+			background #E9E9E9
+			
+
+	&__text 
+		font-size 16px
+		line-height 19px
+		color #E9E9E9
+		font-weight 500
+		padding-bottom 25px
+	
+	.owl-stage
+		display flex 
+	
+	.owl-item 
+		display flex
+	
+	&__item 
+		display flex 
+		background-size cover 
+		background-position 50% 50%
+		background-repeat no-repeat
+
+	.owl-nav 
+		position absolute 
+		left -12px 
+		top -60px
+		z-index 1 
+		display flex 
+		
+		&  > * 
+			width 36px 
+			height 36px 
+			display flex 
+			align-items center 
+			justify-content center 
+			outline none 
+			border none 
+			padding 0 
+			
+			&:hover 
+				svg 
+					fill #ff6e2d
+			
+
+		svg 
+			width 36px 
+			height 36px 
+			fill #fff 
+			transition .4s ease all 
+	
+	@media screen and (max-width: 1280px) 
+		padding 20px 0
+		
+		&__part 
+			margin-right -280px
+		
+		&__info 
+			margin-right 60px
+		
+		.owl-nav 
+			top -40px
+	
+	@media screen and (max-width: 1024px) 
+		padding 40px 0 80px
+		
+		&:before 
+			right 0
+			
+		&__content 
+			display block
+		
+		&__info 
+			width 100%
+			text-align center
+			max-width 480px 
+			margin 0 auto 40px
+		
+		&__title 
+			&:after 
+				margin 18px auto 0
+		
+		&__text 
+			line-height 1.5
+			font-size 18px
+		
+		&__part 
+			margin 0
+		
+		.owl-nav 
+			top 100% 
+			left 50%
+			margin-top 20px
+			transform translateX(-50%)
+	
+	@media screen and (max-width: 768px) 
+		
+		&__text 
+			font-size 14px

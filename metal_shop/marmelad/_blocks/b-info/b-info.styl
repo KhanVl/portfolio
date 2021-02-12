@@ -1,0 +1,81 @@
+.b-info
+	margin-bottom 62px
+	&__title
+		margin-bottom 64px
+	&__items
+		display flex	
+	&__item 
+		display flex
+		width 34%
+		margin-bottom 36px
+		padding-right 33px
+		// &:nth-child(2n)
+		// 	width 34%
+		&:nth-child(3n)
+			width 31%
+			padding-right 0
+		&-icon
+			width: 79px
+			min-width 79px
+			height 79px	
+			margin-right: 30px
+		&-container
+			padding-top 8px	
+		&-title 
+			font-size 20px		
+			margin-bottom: 12px
+			line-height 1.6
+			font-weight 600	
+		&-description 
+			line-height 1.6	
+			
+	@media (max-width $appTabletWidth)
+	
+		&__title 
+			margin-bottom: 30px
+		&__items 
+			display block
+		&__item 
+			width auto
+			padding-right 0
+			&:nth-child(3n)
+				width auto
+			&-title 
+				margin-bottom 7px
+				br
+					display none
+			&-icon 
+				margin-right 20px 
+				
+	@media (max-width 540px)
+		&__title 
+			margin-bottom 30px
+			br 
+				display none
+		&__item
+			margin-bottom 20px
+			&-icon
+				width: 59px
+				min-width: 59px
+				height 59px
+				margin-right 0
+				img 
+					margin-left -10px
+			&-title 
+				font-size 19px
+				
+	@media (max-width 420px)
+		margin-bottom 50px
+		text-align center
+		&__item 
+			display block
+			margin-bottom 25px
+			&-icon 
+				width 69px
+				height 69px
+				margin 0 auto 5px
+				img 
+					margin-left 0
+					margin-top 5px
+			&-container
+				padding-top 0		

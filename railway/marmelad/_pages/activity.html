@@ -1,0 +1,70 @@
+= yaml =
+pageTitle: Деятельность
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+
+
+<div block="b-list">
+	<div block="b-path">
+		<div elem="inner" class="site-width">
+			<a href="/index.html">Главная</a>
+			<span elem="separator"> I </span>
+			<span>Деятельность</span>
+		</div>
+	</div>
+	<h1 elem="title" class="site-title">Деятельность</h1>
+	<div elem="inner" class="site-width">
+		<div elem="inner-title">
+			<a href="#" elem="item" mods="title">Документы</a>
+		</div>
+		<div elem="items">
+			<a href="#" elem="item">
+				Организационная <br> и кадровая работа
+			</a>
+			<a href="#" elem="item">
+				Информационная работа
+			</a>
+			<a href="#" elem="item">
+				Финансовая работа
+			</a>
+			<a href="#" elem="item">
+				Социальная работа
+			</a>
+			<a href="#" elem="item">
+				Социально-экономическая работа
+			</a>
+			<a href="#" elem="item">
+				Техническая инспекция
+			</a>
+			<a href="#" elem="item">
+				Правовая инспекция труда
+			</a>
+			<a href="#" elem="item">
+				Совет молодежи
+			</a>
+			<a href="#" elem="item">
+				Делопроизводство
+			</a>
+			<a href="#" elem="item">
+				КПК "Центр"
+			</a>
+			<a href="#" elem="item">
+				Проект "ПРОФИНФО"
+			</a>
+			<a href="#" elem="item">
+				Профсоюзная газета<br> "Социальная защита на МЖД"
+			</a>
+		</div>	
+	</div>	
+</div>
+{% include 'b-partners.html' %}
+
+{% endblock %}

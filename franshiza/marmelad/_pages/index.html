@@ -1,0 +1,41 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: true
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block beforemain %}
+<div block="b-path">
+	<div elem="content" class="site-width">
+		<a href="#">Главная</a>
+		<div elem="separator"> / </div>
+		<a href="#">Каталог франшиз</a>
+		<div elem="separator"> / </div>
+		<a href="#"> Услуги бизнесу (В2В)</a>
+		<div elem="separator"> / </div>
+		<div elem="text" href="#"> Global Finance</div>
+	</div>
+</div>
+{% include 'b-banner.html' %}
+{% include 'b-stock.html' %}
+{% endblock %}
+
+{% block main %}
+{% include 'b-block1.html' %}
+{% include 'b-concept.html' %}
+{% include 'b-advantage.html' %}
+{% include 'b-weHAve.html' %}
+{% include 'b-briefing.html' %}
+{% include 'b-Condition.html' %}
+{% include 'b-slider.html' %}
+{% include 'b-reviews.html' %}
+{% include 'b-video.html' %}
+{% include 'b-combo.html' %}
+
+{% endblock %}

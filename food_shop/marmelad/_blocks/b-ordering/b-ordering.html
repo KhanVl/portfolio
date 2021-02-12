@@ -1,0 +1,106 @@
+<div block="b-ordering">
+		<h1>Оформление заказа</h1>
+	<div elem="inner">
+		<div elem="left">
+			<div elem="discription">Заполните простую форму ниже и наши менеджеры свяжутся с вами,ответят на любые вопросы и подготовят счёт на оплату</div>
+			<div elem="text">
+				<span>*</span> Поля, обязательные к заполнению
+			</div>
+			<a href="#" elem="account">У меня есть личный кабинет</a>
+			<form action="#">
+				<input type="text" placeholder="Введите имя *">
+				<input type="text" placeholder="Введите почту *">
+				<input type="text" placeholder="Введите телефон *">
+				<input type="text" placeholder="Введите  адрес доставки">
+			</form>
+			<div elem="img"><img src="img/map2.png"></div>
+			<div elem="text">Выберите интервал доставки</div>
+			<div elem="buttons">
+				<label class="b-label" elem="label"> <input type="radio" name="choise1"> <span elem="button" mods="small" class="button">9-13</span></label>
+				<label class="b-label" elem="label"> <input type="radio" name="choise1" checked=""> <span elem="button" mods="small" class="button">12-16</span></label>
+				<label class="b-label" elem="label"> <input type="radio" name="choise1"> <span elem="button" mods="small" class="button">16-20</span></label>
+			</div>
+			<textarea elem="comment" placeholder="Ваш комментарий"></textarea>
+		</div>
+		<div elem="right">
+			<h2>Ваш заказ</h2>
+			<div elem="container">
+				<div elem="product">3 товара весом 2.4 кг</div>
+				<a href="#" elem="account">Скрыть список</a>
+			</div>
+			<div elem="items">
+				<div elem="item">
+					<label class="b-checkbox">
+						<input type="checkbox" checked="">
+						<span class="b-checkbox__in"></span>
+					</label>
+					<div elem="picture"><img src="img/img6.png"></div>
+					<div elem="title">Помидоры черри</div>
+					<div elem="mass">1.1 кг</div>
+					<div elem="sum">
+						<div elem="rub">250 ₽</div>
+						<div elem="mass">0.1 кг за 14₽</div>
+					</div>	
+				</div>
+				<div elem="item">
+					<label class="b-checkbox">
+						<input type="checkbox" checked="">
+						<span class="b-checkbox__in"></span>
+					</label>
+					<div elem="picture"><img src="img/img7.png"></div>
+					<div elem="title">Томатный сок</div>
+					<div elem="mass">1 шт</div>
+					<div elem="sum">
+						<div elem="rub">100 ₽</div>
+						<div elem="mass">1 шт. за 100₽</div>
+					</div>	
+				</div>
+				<div elem="item">
+					<label class="b-checkbox">
+						<input type="checkbox" checked="">
+						<span class="b-checkbox__in"></span>
+					</label>
+					<div elem="picture"><img src="img/img8.png"></div>
+					<div elem="title">Вишня</div>
+					<div elem="mass">0.5 кг</div>
+					<div elem="sum">
+						<div elem="rub">174 ₽</div>
+						<div elem="mass">0.1 кг за 28₽</div>
+					</div>	
+				</div>
+			</div>
+			<div elem="total">
+				<div elem="total-item">
+					<div elem="pred-title">Товаров на сумму:</div>
+					<div elem="rub">524 ₽</div>
+				</div>	
+				<div elem="total-item">
+					<div elem="pred-title">Доставка</div>
+					<div elem="rub">100 ₽</div>
+				</div>	
+			<!-- 	<div elem="total-item">
+					<div elem="pred-title">Скидка:</div>
+					<div elem="rub" mods="red">0 ₽</div>
+				</div>	 -->
+			</div>	
+			<div elem="all">
+				<div elem="total-text">Итого:</div>	
+				<div elem="rub" mods="green">524 ₽ </div>
+			</div>
+			<h2>Способ доставки</h2>
+			<div elem="btn">
+				<label class="b-label" elem="label"> <input type="radio" name="delivery" checked=""> <span elem="button" mods="left" class="button">Доставка курьером</span></label>
+				<label class="b-label" elem="label"> <input type="radio" name="delivery"> <span elem="button" mods="right" class="button">Самовывоз из пунктов выдачи</span></label>
+			</div>
+			<h2>Оплата</h2>
+			<div elem="btn">
+				<label class="b-label" elem="label"> <input type="radio" name="pay" checked=""> <span elem="button" mods="left" class="button">Оплата <br>наличными</span></label>
+				<label class="b-label" elem="label"> <input type="radio" name="pay"> <span elem="button" mods="right" class="button">Банковской картой при <br>получении заказа</span></label>
+			</div>
+			<div elem="btns">
+				<a href="#" elem="button" class="btn" mods="default">Продолжить покупки</a>
+				<a href="#" class="btn" mods="order">Оформить заказ</a>
+			</div>
+		</div>
+	</div>	
+</div><!-- b-ordering -->

@@ -1,0 +1,55 @@
+= yaml =
+pageTitle: Order completed
+siteName: 'HARDWICK'
+bodyMods: ''
+bodyClasses: ''
+scrollFixClasses: ''
+contentClasses: 'site-width'
+asideLeft: false
+asideRight: false
+layout: !!map
+    header : true
+    footer : true
+    left : false
+    right : false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% set pageInClass = true %}
+{% set contentSiteWidthClass = true %}
+{% set pageClass = true %}
+{% set pageInClassName = 'cart' %}
+
+{% block beforeContentBlock %}
+{% endblock %}
+
+{% block contentBg %}
+{% endblock %}
+
+{% block main %}
+<div block="paths">
+	<a href="/">Главная</a> {{ _icon('arrow-right', { tag: 'span' }) }} <span>Заказ сформирован</span>
+</div><!-- paths -->
+
+<h1>Заказ сформирован</h1>
+<div block="order-completed">
+	<div elem="icon">		
+		<img src="img/fool-up.svg" alt="">
+	</div>
+	<div elem="container">
+		<p>Ваш заказ №6 от 27.03.2020 09:45 успешно создан.</p>
+		<p>Номер вашей оплаты  №511 849</p>
+		<p>
+			Вы можете следить за выполнением своего заказа в <a href="#">Персональном разделе сайта</a>.
+			<br>
+			Обратите внимание, что для входа в этот раздел вам необходимо будет ввести логин и пароль 
+			<br>
+			пользователя сайта.
+		</p>
+	</div>
+</div>
+{% endblock %}
+
+{% block afterContentBlock %}
+{% endblock %}

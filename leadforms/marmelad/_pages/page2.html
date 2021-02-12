@@ -1,0 +1,97 @@
+= yaml =
+pageTitle: Как это работает?
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+
+{% block beforeMain %}
+
+<div block="b-first" mods="partners">
+	<div elem="content" class="site-width">
+		<div block="b-path">
+			<a href="№">Главная</a>
+			{{ _icon('arrow-r') }}
+			Партнерам
+		</div><!-- b-path -->
+		<h1 elem="title">Партнерская программа LeadForms</h1>
+		<div elem="text">Пользуетесь сервисом? Рекомендуйте LeadForms и получайте 30% от всех оплат с каждого привлечённого клиента. Нет предела тому, сколько вы можете заработать.</div>
+		<a elem="button" href="#" class="btn">
+			Стать партнером
+			{{ _icon('arm') }}
+		</a>
+	</div>
+</div><!-- b-first -->
+<div class="b-first-partners">
+	<img src="img/partners_pic.png" alt="">
+</div>
+
+{% endblock %}
+
+
+
+
+{% block main %}
+
+	{% include 'b-info.html' %}	
+
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+
+
+
+<div block="b-work" mods="partners">
+	<div elem="content" class="site-width">
+		<div elem="part" mods="image">
+			<div elem="tab" data-type="first" class="is-active">
+				<div elem="image">
+					<img src="img/screen5.png" alt="">
+				</div>
+				<div elem="part-text">
+					После регистрации, в партнерском личном кабнете, добавляйте своих клиентов. Для закрепления за вами клиента, ему досаточно, просто перейти по ссылке, которая автоматически отправится на почту.
+				</div>
+			</div>
+			<div elem="tab" data-type="second">
+				<div elem="image">
+					<img src="img/screen6.png" alt="">
+				</div>
+				<div elem="part-text">
+					Ваши клиенты получат 10 контактов, когда зарегистрируются. Чем больше вы закрепляете за собой клиентов, тем больше вы получаете. Нет предела тому, сколько вы можете заработать.
+				</div>
+			</div>
+			<div elem="tab" data-type="third">
+				<div elem="image">
+					<img src="img/screen7.png" alt="">
+				</div>
+				<div elem="part-text">
+					Вы будете получать 30% комиссии с платежей каждого клиента пожизненно. Выводите деньги удобным для вас способом.
+				</div>
+			</div>
+		</div>	
+		<div elem="part" mods="info">
+			<h2 elem="title">
+				Пользуйтесь <span>ресурсами <br>сервиса</span>
+			</h2>
+			<div elem="part" mods="button">
+				<a elem="button" data-type="first" href="#" class="is-active">Готовая идея, продавайте проверенный продукт</a>
+				<a elem="button" data-type="second" href="#">Стань полноценным парнёром LeadForms</a>
+				<a elem="button" data-type="third" href="#">Стабильный доход</a>
+			</div>
+		</div>
+
+	</div>
+</div><!-- b-work -->
+{% include 'b-form.html' %}
+
+{% endblock %}

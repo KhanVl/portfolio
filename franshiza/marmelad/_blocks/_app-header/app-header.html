@@ -1,0 +1,139 @@
+<header block="app-header">
+	<div elem="top">
+		<div elem="content" class="site-width">
+			<ul elem="list">
+				<li>
+					<a href="#" class="active">Каталог франшиз</a>
+					<ul>
+						<li><a href="#">Все франшизы</a></li>
+						<li><a href="#">По категориям</a></li>
+						<li><a href="#">По алфавиту</a></li>
+						<li><a href="#">По городам</a></li>
+					</ul>
+				</li>
+
+				<li><a href="#">Франшизы со скидками</a></li>
+				<li><a href="#">Рейтинг франшиз</a></li>
+				<li>
+					<a href="#">Как купить франшизу</a>
+					<ul>
+						<li><a href="#">Подходит ли Вам франчайзинг</a></li>
+						<li><a href="#">5 шагов покупки франшизы</a></li>
+						<li><a href="#">Помощь эксперта (подобрать франшизу)</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="#">Новости</a>
+					<ul>
+						<li><a href="#">Новости отрасли</a></li>
+						<li><a href="#">Статьи</a></li>
+						<li><a href="#">Видео о франшизах</a></li>
+					</ul>
+				</li>
+				<li><a href="#">Кто мы</a></li>
+			</ul>
+			<div elem="part">
+				<a href="#">
+					{{ _icon('reg') }}
+					Войти в кабинет
+				</a>
+				<span></span>
+				<a href="#">
+					Зарегистрироваться
+				</a>
+			</div>
+		</div>
+	</div>	
+	<div elem="bottom">
+		<div elem="content" class="site-width">
+			<a elem="logo" href="#">
+				<img src="img/logo_header.svg" alt="">
+			</a>
+			<form elem="form" action="#">
+				<div elem="item">
+					<select name="search[id_category]" id="searchCategory">
+					<option selected="" value="">Все франшизы</option>
+					<option value="sto">АВТО</option>
+					<option value="vending">Вендинг</option>
+					<option value="zoouslugi">ЗОО: товары и услуги</option>
+					<option value="gotovyi_biznes">Идеи для малого бизнеса</option>
+					<option value="obwestvennoe_pitanie">Общественное питание</option>
+					<option value="produkty_pitaniya">Продуктовые франшизы</option>
+					<option value="proizvodstvo_remont_avto">Производство и строительство</option>
+					<option value="event">Развлечения и туризм</option>
+					<option value="reklama_smi">Реклама, СМИ, IT, Интернет</option>
+					<option value="u_doma">Сервис для населения</option>
+					<option value="specializirovannye_magaziny">Специализированные магазины</option>
+					<option value="sportivnye_tovary">Спорт: товары и услуги</option>
+					<option value="tovary_dlya_detei">Товары для детей</option>
+					<option value="tovary_dlya_doma">Товары для дома</option>
+					<option value="Roznichnaya_torgovlya_obuv_aksessuary">Торговля: обувь и аксессуары</option>
+					<option value="roznichnaya_torgovlya_odezhda">Торговля: одежда и белье</option>
+					<option value="uslugi_biznesu">Услуги бизнесу (B2B)</option>
+					<option value="salony_krasoty">Услуги: красота</option>
+					<option value="medicina">Услуги: медицина и здоровье</option>
+					<option value="obrazovanie">Услуги: образование и обучение</option>
+					<option value="fast_fud">Фаст-Фуд и Бургерные</option>
+					<option value="finansy">Финансовые услуги</option>
+					</select>
+				</div>
+				<div elem="item">
+					<select name="search[investion]" id="searchInvestion">
+			            <option selected="" value="">Любые инвестиции</option>
+			            <option value="<500000">до 500 000 р</option>
+			            <option value="500000-1000000">500 000 - 1 000 000 р</option>
+			            <option value="1000000-3000000">1 000 000 - 3 000 000 р</option>
+			            <option value="3000000-6000000">3 000 000 - 6 000 000 р</option>
+			            <option value="6000000-10000000">6 000 000 - 10 000 000 р</option>
+			            <option value=">10000000">более 10 000 000 р</option>
+			        </select>
+				</div>
+				<div elem="item">
+					<select name="search[region]" id="searchRegion">
+					<option selected="" value="">Все регионы</option>
+					<option value="5">Россия</option>
+					<option value="9">Казахстан</option>
+					<option value="11">Белоруссия</option>
+					<option value="3">Другие страны</option>
+					</select>
+				</div>
+				<button elem="button" class="btn" type="submit">Подобрать франшизу</button>
+			</form>
+		</div>
+	</div>	
+	<div elem="fixed" class="js-scroll">
+		<div elem="top">
+			<div elem="content" class="site-width">
+				<a elem="logo" href="#">
+					<img src="img/logo_header.svg" alt="">
+				</a>
+				<div elem="part">
+					<a href="#">
+						{{ _icon('reg') }}
+						Войти в кабинет
+					</a>
+					<span></span>
+					<a href="#">
+						Зарегистрироваться
+					</a>
+				</div>
+			</div>
+		</div>	
+		<div elem="bottom">
+			<div elem="content" class="site-width">
+				<div elem="pic">
+					<img src="img/f_pic.png" alt="">
+				</div>
+				<ul elem="menu">
+					<li><a class="js-navigation" href="#b-banner">О франшизе</a></li>
+					<li><a class="js-navigation" href="#b-Condition">Условия</a></li>
+					<li><a class="js-navigation" href="#b-reviews">Отзывы<span>178</span></a></li>
+					<li><a class="js-navigation" href="#b-video">Видео<span>7</span></a></li>
+					<li><a class="js-navigation" href="#b-combo">Новости<span>22</span></a></li>
+					<li><a class="js-navigation" href="#b-combo">Статьи<span>4</span></a></li>
+				</ul>
+				<a elem="button" class="btn" href="#">Узнать подробности франшизы прямо сейчас</a>
+			</div>
+		</div>
+	</div>
+</header><!-- b:app-header -->

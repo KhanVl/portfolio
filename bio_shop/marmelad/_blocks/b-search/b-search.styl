@@ -1,0 +1,190 @@
+.b-search
+	&__content
+		display flex
+		align-items center  
+		padding-top 40px
+		padding-bottom 25px
+	&__btn  
+		margin-right 45px
+		
+		.btn2 
+			min-width 250px
+			height 50px
+			background: rgb(236,85,29);
+			background: linear-gradient(0deg, rgba(236,85,29,1) 0%, rgba(238,122,49,1) 100%);
+			border-top 2px solid #f9c778
+			border-bottom 2px solid #ad2b09
+		
+	&__search
+		flex 1
+		margin-right 45px
+		form 
+			display flex
+			border 1px solid #009c3d
+			border-radius 35px
+			padding 3px 15px 3px 5px
+			align-items center
+			justify-content space-between
+			input
+				border none
+				width auto
+				padding 0
+				margin-left 10px
+				font-size 13px
+				height 100%
+				flex 1
+			
+			.svg-icon
+				width 20px
+				height 20px 
+			
+			button 
+				border none
+				outline none
+				background transparent
+				padding 0
+				font-size 0
+				line-height 0
+	
+	&__user
+		display flex
+		align-items center
+		margin-right 40px 
+		
+	&__item-icon
+		margin-right 30px
+		font-size 0
+		line-height 0
+		
+	&__text
+		display flex
+		align-items center
+		color #6d6e71
+		font-size 14px
+		font-weight 400
+		a
+			display inline-block
+			color #6d6e71
+			padding 2px
+			text-decoration underline
+			
+	&__tel
+		display flex
+		align-items center
+		margin-right 80px
+	&__numbers
+		font-size 14px
+		font-weight 700             
+		display flex
+		flex-direction column   
+		
+		a 
+			color #1c75bc   
+			text-decoration underline
+			&:hover 
+				text-decoration none
+		
+	&__item
+		display flex
+		align-items center
+		&:last-child 
+			margin-right 0
+		a
+			font-size 15px
+			font-weight 400
+			color #6d6e71
+			text-decoration underline
+			
+			&:hover 
+				text-decoration none
+			
+		.svg-icon
+			margin-right 15px   
+			width 19px
+			height 12px         
+					
+
+	@media (max-width 1024px)
+	
+		&__user
+			display none
+			
+		&__tel
+			display none
+			
+		&__langu
+			display flex
+			margin-left 20px
+			
+		&__item
+			margin-right 15px   
+		
+		&__search
+			max-width 344px
+			margin-right auto 
+			
+	@media (max-width 680px)
+	
+		&__content 
+			flex-wrap wrap 
+			justify-content space-between
+
+		&__btn
+			order -1
+			margin-bottom 20px  
+			margin-right 15px
+			
+			.btn2 
+				font-size 14px
+
+		&__user
+			display flex
+			order -1    
+			margin-bottom 20px  
+			margin-right 10px
+			
+		&__item-icon
+			margin-right 10px           
+		&__search
+			max-width 324px
+			width 100%
+			flex none
+			margin-right 0  
+			
+	@media (max-width 560px)
+		
+		&__content 
+			justify-content center
+	
+		&__btn
+			flex 1 0 auto
+			min-width 160px
+			.btn2
+				width 100%
+				min-width 1px
+				font-size 10px
+				padding 12px 5px
+				
+		&__item
+			margin-right 10px       
+				
+		&__search
+			min-width 200px
+			margin-bottom 10px
+			margin-right 3px
+			flex 1 0 auto
+			max-width none
+			width auto
+			form
+				input
+					font-size 11px
+					margin-left 0
+					
+				.svg-icon
+					width 15px  
+		
+		&__langu 
+			margin-left 0
+			margin-bottom 10px
+							
+

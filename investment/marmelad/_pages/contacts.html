@@ -1,0 +1,21 @@
+= yaml =
+pageTitle: Контакты
+href: contacts
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+
+	{% include 'b-contacts.html' %}
+	<div block="b-separator"></div>
+{% endblock %}

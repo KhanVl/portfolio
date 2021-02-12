@@ -1,0 +1,281 @@
+.app-header
+	padding 40px 0
+	position fixed
+	left 0
+	top 0
+	right 0
+	z-index 100
+	transition .4s ease all 
+	
+	&.is-fixed 
+		background: rgba(255, 255, 255, .9);
+		padding 10px 0
+
+		& + .b-fixed 
+			.b-fixed__close 	
+				top 5px
+	 
+	
+	&__content 
+		display flex
+		align-items center
+		justify-content space-between
+		position relative
+		
+	&__logo 
+		img 
+			width 100%
+		
+	&__open
+		position absolute
+		z-index 1
+		left 50%
+		top 50%
+		transform translate(-50%, -50%)
+		padding 16px 10px
+		transition .4s ease all
+		
+		&-in 
+			width 45px
+			
+			&:before, 
+			&:after 
+				content ''
+				display block
+				height 3px
+				background #C4B813
+				transition .4s ease all
+				
+			&:before
+				margin-bottom 10px
+		
+		&.is-opened 
+			opacity 0
+				
+		&:hover 
+			
+			.app-header
+				&__open-in
+					&:after 
+						transform translateX(15px)
+		
+	&__num 
+		display flex
+		flex-direction column
+		align-items flex-end
+		
+	&__tel 
+		font-family 'Roboto'
+		font-size 20px
+		font-weight 500
+		line-height 1.2
+		color #B8B8B8
+		span 
+			color #0494CF
+			
+		&:hover 
+			text-decoration none 
+			color #B8B8B8
+			
+	&__button 
+		font-size 14px
+		font-weight 500
+		line-height 17px
+		color #C4B813
+		&:hover 
+			color #C4B813
+			text-decoration underline
+			
+	&__container
+		opacity 0 
+		visibility hidden
+			
+	&__list 
+		&-menu
+			list-style none 
+			margin 0
+			padding 0
+			display flex
+
+			
+			
+
+	@media screen and (max-width: 768px)
+		&__num 
+			display none
+			
+		&__open 
+			position static
+			transform none
+
+.b-fixed 
+	position fixed 
+	left 0
+	top 0
+	right 0
+	bottom 0
+	z-index 100
+	visibility hidden
+	opacity 0
+	overflow hidden
+	transition .4s ease all
+			
+		
+	&.is-opened 
+		opacity 1
+		visibility visible 
+	
+	&__content 
+		position absolute 
+		left 0 
+		top 0 
+		right 0 
+		bottom 0 
+		overflow-y auto
+		padding-top 18vh
+		padding-bottom 8vh
+		
+		
+	&__shadow 
+		position absolute
+		left 0
+		top 0
+		bottom 0
+		right 0
+		background: rgba(0, 0, 0, 0.5);
+		z-index -1
+		backdrop-filter: blur(4 px)
+		
+	&__close 
+		position absolute 
+		left 50%
+		transform translateX(-50%)
+		top 36px
+		width 60px
+		height 60px 
+		display flex 
+		align-items center 
+		justify-content center 
+		z-index 2
+		transition .4s ease all
+		
+		.svg-icon 
+			fill #fff
+			width 34px
+			height 34px
+			
+
+		
+	&__list 
+		margin-bottom 4vh
+		&-menu 
+			margin 0
+			li 
+				transition .4s ease all
+				border-top 1px solid #909090
+
+
+				a 
+					padding 3.7vh 0 
+					display flex
+					font-size 4.2vh
+					line-height 1.2
+					color #ffffff 
+					font-weight 300
+					transition .4s ease all
+					
+						
+					.svg-icon
+						transition .4s ease all
+						width 158px
+						min-width 158px
+						margin-left 10px
+						fill #838688
+					
+					&:hover 
+						text-decoration none
+						background: #0494CF;
+						
+						.svg-icon 
+							fill #fff	
+
+						
+	.site-width 
+		display flex
+		justify-content space-between
+		align-items center
+						
+	&__block 
+		display flex
+		justify-content space-between
+		align-items center
+		&-text 
+			font-size 16px
+			line-height 19px
+			color #E0E0E0
+		
+	&__num 
+		display flex  
+		flex-direction column 
+		align-items flex-end
+		a 
+			&:hover 
+				color #fff 
+			
+	&__tel 
+		font-size 25px
+		line-height 29px
+		font-weight 400
+		color #fff 
+		padding-bottom 9px
+		span 
+			color #B8B8B8
+			
+	&__button 
+		font-size 15px
+		line-height 18px
+		font-weight 500
+		color #fff 
+		
+
+	@media screen and (max-width: 768px)
+		
+		&__content 
+			padding-top 120px
+			
+		&__list 
+			&-menu li a
+				.svg-icon
+					width 24px
+					min-width 24px
+					overflow hidden
+					display flex 
+					justify-content flex-end
+					&__link 
+						width 158px
+						min-width 158px
+
+
+		&__tel 
+			font-size 18px
+			
+		&__block 
+			flex-direction column
+			&-text 
+				padding-bottom 20px
+		
+		&__close 
+			left auto 
+			right 19px
+			transform none 
+		
+		&__num 
+			align-items center
+			text-align center
+			
+	
+						
+					
+			
+		
+					

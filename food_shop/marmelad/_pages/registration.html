@@ -1,0 +1,27 @@
+= yaml =
+pageTitle: Оформление заказа
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="#">Корзина</a>
+		<div elem="separator"> > </div>
+		<a href="#">Оформление заказа</a>
+	</div>
+{% include 'b-registration.html' %}
+
+{% endblock %}

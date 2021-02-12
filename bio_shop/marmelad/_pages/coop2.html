@@ -1,0 +1,90 @@
+= yaml =
+pageTitle: coop2
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+<div block="b-path"><a href="/static/">Главная</a> — Карьера</div><!-- /b-path -->
+<div block="b-topMenu">
+	<nav elem="inner">
+		 <ul>
+		 	<li><a href="/static/coop1.html">Сотрудничество</a></li>
+		 	<li><a href="/static/coop3.html">Дистрибьюторам</a></li>
+		 	<li><a class="active" href="/static/coop2.html">Карьера</a></li>
+		 </ul> 
+	</nav><!-- <= inner --> 
+</div><!-- b-topMenu -->
+
+<div block="topSlider">
+	<div elem="inner" >
+		<div elem="slider">
+			<div elem="item" style="background: url(img/slider3.jpg);">
+				<div elem="info">
+					<div elem="text">Станьте нашим сотрудником</div><!-- <= text -->
+				</div><!-- <= info -->
+			</div><!-- <= item -->
+		</div><!-- <= slider -->
+	</div><!-- <= inner -->
+</div><!-- topSlider -->
+
+<div block="manufacture">
+	<div elem="inner">
+		<div elem="content">
+			<div elem="text">
+				<h1>сотрудничество</h1>
+				<div elem="anonce">
+					<p>
+						Если вы хотите работать в  компаний «Агробиопром», отправьте свое резюме по электронной почте: job@agrobioprom.ru
+						В резюме необходимо указать развернутое описание опыта работы с указанием достижений на каждом из них, координаты для связи (тел., e-mail), а также должность, на которую вы претендуете. <br>
+						В будущих коллегах мы ценим: <br>
+						• Профессионализм и результативность. <br>
+						• Инициативность и ответственность. <br>
+						• Наличие активной жизненной позиции. <br>
+						• Наличие желания расти и развиваться вместе с компанией. <br>
+						Вы также можете отправить нам сообщение через нижеприведенную форму.
+					</p>
+				</div><!-- <= anonce -->
+			</div><!-- <= text -->
+			<div elem="items">
+				<div class="h1">Отдел кадров</div>
+				<div block="b-info">
+					<div elem="content" >
+						<div elem="items" >
+							<div elem="item" mods="full">
+								<div elem="image" >
+									<img src="img/hands.png" alt="">
+								</div>
+								<div elem="text">
+									<P><b><span>Контактное лицо ФИО</span></b></P>
+									<p>должность</p>
+									<P><b><span>Тел.:</span> <a href="tel:+74951234567">+7 (495) 123-45-67</a></b></P>
+									<P><b><span>E-mail:</span> <a href="mailto:primer@agrobioprom.ru">primer@agrobioprom.ru</a></b></P>
+									<p>Понедельник — Пятница</p>
+									<p>с 10 — 18</p>
+								</div>
+							</div>
+						</div>	
+					</div>
+				</div><!-- b-info -->
+			</div><!-- <= items -->
+		</div><!-- <= content -->
+	</div><!-- <= inner -->
+</div><!-- manufacture -->
+{% include 'p-form.html' %}
+
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

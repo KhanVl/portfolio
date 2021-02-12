@@ -1,0 +1,76 @@
+.b-news2
+	flex none 
+	
+	&__inner 
+		padding-bottom 40px
+	
+	&__items 
+		display flex
+		flex-wrap wrap 
+		margin-left -2.5%
+		padding-bottom 30px
+		
+	&__item 
+		width 22.5%
+		margin-left 2.5%
+		padding-bottom 25px
+		text-decoration none 
+		
+		&:hover 
+			text-decoration none
+		
+	&__img 
+		padding-bottom 22px
+		
+		img 
+			width 100%
+		
+	&__title 
+		font-size 18px
+		line-height 21px
+		color #1C1C1C
+		font-weight bold
+		transition .4s ease all 
+		padding-bottom 6px
+		&:hover 
+			text-decoration none
+			color #FF6E2D
+			
+	&__data 
+		font-size 12px
+		line-height 14px
+		color #FF6E2D
+		font-weight 500
+		padding-bottom 8px
+		
+	&__text 
+		font-size 16px
+		line-height 19px
+		color #1C1C1C
+		font-weight 500
+		max-width 277px 
+		width 100%
+		
+	@media (max-width 1280px)
+	
+
+			
+		&__item 
+			text-align center
+			width 30.33%
+			
+		&__text 
+			margin 0 auto 
+			
+	@media (max-width 768px)
+		
+		&__img 
+			padding-bottom 10px
+		
+		&__item 
+			width 47.5%
+			padding-bottom 40px
+			
+	@media (max-width 480px)
+		&__item 
+			width 97.5%

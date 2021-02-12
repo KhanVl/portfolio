@@ -1,0 +1,47 @@
+.b-links 
+	display flex
+	flex-wrap wrap 
+	justify-content space-between 
+	padding-bottom 100px
+	
+	&__item 
+		width 48%
+		display flex 
+		flex-direction column 
+		margin-bottom 64px
+		
+		&-title 
+			font-weight: 600;
+			font-size: 18px;
+			line-height: 24px;
+			color: #6B809F;
+			margin-bottom 32px
+		
+		a 
+			display inline-block 
+			margin-bottom 24px
+			font-size: 14px;
+			line-height: 16px;
+			color: #4CC724;
+			text-decoration none
+			
+			.svg-icon 
+				width 12px
+				height 8px
+				margin-left 8px
+	
+	@media screen and (max-width: 768px) 
+		max-width 480px
+		margin 0 auto 
+		padding-bottom 20px
+		
+		&__item 
+			width 100%
+			margin-bottom 40px
+			
+			a 
+				margin-bottom 10px
+			
+			&-title 
+				margin-bottom 15px
+

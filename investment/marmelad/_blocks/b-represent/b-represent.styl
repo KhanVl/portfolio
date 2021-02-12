@@ -1,0 +1,197 @@
+.b-represent
+	background-color #00111B
+	position relative
+	z-index 1
+	color #fff
+	padding: 50px 0
+	font-size 18px
+	
+	&__content
+		display: flex 
+		justify-content flex-end 
+		align-items center 
+		
+		&:before 
+			content ''
+			height 800px
+			display inline-block
+		
+	&__inner 
+		width 510px
+	
+	&__image 
+		position absolute
+		top 0
+		bottom 0
+		left 0
+		right 50%
+		margin-right 330px
+		background-color #850986
+		
+		&-block 
+			position absolute
+			right 0
+			top 50%
+			transform translate(50%, -50%)
+			width 290px
+			height 578px
+			background  url(../img/phone2.png) 0 0 no-repeat
+			display: flex 
+			padding-left 75px
+			padding-bottom 40px
+			align-items center
+	
+	&__title 
+		font-size: 48px;
+		line-height: 130%;
+		margin-bottom 32px
+	
+	&__text 
+		padding-bottom 16px
+	
+	&__list 
+		margin-bottom 40px
+	
+	&__item 
+		position relative
+		padding-bottom 24px
+		padding-left 90px
+		
+		img 
+			position absolute
+			left 0
+			top 2px
+			max-width 45px
+		
+		strong 
+			display block
+			font-weight: bold;
+			font-size: 24px;
+			line-height: 1
+			color: #FA1A8E;
+	
+	&--borrower
+		.b-represent
+			&__image 
+				&-block 
+					background-image: url(../img/phone.png)
+		
+	@media screen and (max-width: 1280px) 
+		
+		&__image 
+			margin-right 400px	
+	
+	@media screen and (max-width: 1024px) 
+		padding: 60px 0 0
+		overflow hidden
+		&__content 
+			display block
+			
+			&:before 
+				content none 
+		
+		&__image 
+			position static
+			margin 0
+			padding: 60px 0
+			box-shadow 400px 0 0 #850986, -400px 0 0 #850986
+			
+			&-block 
+				position static
+				transform none
+		
+		&__inner 
+			width auto
+			padding-bottom 60px
+			
+		
+		&__image 
+			&-block 
+				height auto
+				width auto
+				background none  !important
+				padding 0
+				display block 
+				
+	
+	@media screen and (max-width: 768px) 
+		font-size 16px
+		
+		&__title 
+			font-size 32px
+			margin-bottom 20px
+		
+		&__item 
+			padding-left 40px
+			padding-top 4px
+			strong 
+				font-size 18px
+
+			
+				
+	
+		
+.i-graph
+	width 400px
+	color #000
+	background-color #fff
+	padding: 40px 
+	position relative
+	flex 1 0 auto
+	border-radius: 3px;
+	
+	&__image 
+		text-align center
+		margin 0 auto 20px
+		width 190px	
+	&__name
+		font-weight: bold;
+		font-size: 24px;
+		line-height: 130%;
+		margin-bottom 15px
+	
+	&__item 
+		display: flex 
+		padding: 8px 0
+		justify-content space-between
+		
+		& + & 
+			border-top 1px solid #E5E5E5
+	
+	&__title 
+		color #850986
+	
+	&__text 
+		&--purple 
+			color #850986
+	
+	&__separator 
+		height 5px
+		background: linear-gradient(90deg, #1C3543 0%, #850986 100%);
+		border-radius: 20px;
+		margin 5px 0
+	
+	&--borrower
+		box-shadow: 0px 25px 25px rgba(0, 0, 0, 0.15);
+		&:before 
+			content ''
+			display block
+			position absolute
+			left 0
+			right 0
+			top 0
+			bottom 0
+			background: #FFFFFF;
+			box-shadow: 0px 25px 25px rgba(0, 0, 0, 0.15);
+			border-radius: 3px;
+			z-index -1
+			transform translate(-30px, 30px)
+			
+		.i-graph
+			&__item 
+				border none
+		
+	@media screen and (max-width: 1024px) 
+		width auto
+	@media screen and (max-width: 768px) 
+		padding 20px

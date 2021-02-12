@@ -1,0 +1,29 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path" class="notPage">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		Результаты поиска
+	</div>
+	<div class="text">
+		Простите, по Вашему запросу товаров сейчас нет.
+	</div>
+	<a href="#" class="not-link">На главную</a>
+{% include 'b-recomendet.html' %}
+
+{% endblock %}

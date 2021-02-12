@@ -1,0 +1,274 @@
+.b-companysNews
+    flex none
+    position relative
+    padding-top 25px
+    
+    &__title 
+        display flex 
+        justify-content space-between
+        align-items center 
+        margin-bottom 40px
+        
+        a 
+            display inline-block
+            color: #ec6d1d;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 15px;
+            text-transform: uppercase;
+            border 1px solid #ED772C
+            border-radius 14px
+            padding 6px 10px
+            text-decoration none
+            transition .4s ease all
+            white-space nowrap
+            &:hover 
+                text-decoration none
+                color #fff
+                background-color #ED772C
+
+    &__items
+        display flex
+        justify-content space-between
+        flex-wrap wrap
+        
+        &:after 
+            content ''
+            display block
+        @media (max-width:480px)
+            justify-content center
+    
+    &__items:not(.b-companysNews__items--slider):not(.b-companysNews__items--slider2):after, 
+    &__item
+        flex 0 0 31% 
+        padding-bottom 40px
+        @media (max-width:1024px)
+            flex 0 0 48%
+        @media (max-width:640px)
+            flex 0 0 100%
+        
+    &__item
+        &-url
+            &:hover
+                text-decoration none
+        &-img
+            margin-bottom 26px
+            img 
+                width 100%
+        &-text
+            border 1px solid #dbdcdd    
+            padding 27px 23px
+            transition background-color .5s, color .5s
+        &-date
+            color: #231f20;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 30px;
+            margin-bottom 18px
+        &-title
+            color: #231f20;
+            font-family: $font2
+            font-size: 28px;
+            font-weight: 600;
+            line-height: 36px;
+            text-transform: uppercase;
+            letter-spacing: 2.1px;
+            margin-bottom 27px
+            @media (max-width:1024px)
+                font-size 26px
+                line-height 1.3
+                margin-bottom 20px
+        &-anonce
+            color: #231f20;
+            font-size: 17px;
+            font-weight: 400;
+            line-height: 24px;
+            margin-bottom 30px
+            @media (max-width:1024px)
+                font-size 15px
+        &-link
+            display flex
+            justify-content center
+            span
+                color: #a7a9ac;
+                font-family: $font2
+                font-size: 12px;
+                font-weight: 600;
+                line-height: 1;
+                text-transform: uppercase;
+                letter-spacing: 0.9px;
+                padding 7px 20px
+                border-radius 14px
+                border 1px solid #d3d4d6
+                transition background-color .5s, color .5s
+        &:hover
+            .b-companysNews__item-text
+                background #009c3d
+            .b-companysNews__item-date,
+            .b-companysNews__item-title,
+            .b-companysNews__item-anonce
+                color #fff
+            .b-companysNews__item-link span
+                color #231f20
+                background #ffde17
+                border 1px solid #ffde17
+    
+    &__controls
+        padding 0
+        margin 0
+        list-style none
+        li
+            border none 
+            outline none
+            background transparent
+            width 50px
+            height 50px
+            position absolute
+            font-size 0
+            top 58%
+            cursor pointer
+            
+            &:before, &:after 
+                content ''
+                display block
+                position absolute
+                left 50%
+                top 50%
+                width 20px
+                height 1px
+                background-color #6E6E6F
+                margin-left -10px
+            
+            &:before 
+                transform rotate(45deg)
+                margin-top -7px
+            
+            &:after 
+                margin-top 7px
+                transform rotate(-45deg)
+            
+            &.prev
+                left -50px
+                transform rotate(180deg)
+            
+
+            &.next
+                right -50px
+                
+                
+    &--slider,
+    &--slider2
+        .b-companysNews__item
+            display flex !important
+            width 100%
+            flex none
+            
+            &-url 
+                width 100%
+                display flex
+                flex-direction column
+            
+            &-text 
+                flex 1
+                display flex 
+                flex-direction column
+            
+            &-link 
+                margin-top auto
+
+    
+    @media screen and (max-width: 1024px)
+        &__item-text
+            background #009c3d
+            box-shadow 0 10px 20px rgba(0,0,0,.2)
+        &__item-date,
+        &__item-title,
+        &__item-anonce
+            color #fff
+        &__item-link span
+            color #231f20
+            background #ffde17
+            border 1px solid #ffde17
+    
+        &__title 
+            flex-direction column
+            align-items flex-start
+            
+            a 
+                margin-top 40px
+                
+        &__title 
+            a
+                background-color #ED772C
+                color #fff
+        
+
+    @media screen and (max-width: 768px)
+        &__title 
+            margin-bottom 30px
+            a
+                margin-top 30px
+            
+        &__item-url
+            max-width 380px
+            margin: 0 auto;
+            
+        &__controls
+            li
+                top 58%
+                
+                &.prev
+                    left -20px
+                
+
+                &.next
+                    right -20px
+    
+    @media screen and (max-width: 560px) 
+        margin-left -20px
+        margin-right -20px
+        
+        &__item 
+            padding-left 20px
+            padding-right 20px
+        
+        &__title 
+            padding-left 20px
+            padding-right 20px
+    
+        &__title 
+            position relative
+        &__controls
+            li
+                z-index 4
+                top auto
+                bottom -10px
+                &.prev
+                    left auto
+                    right 60px
+
+                &.next
+                    right 0
+        
+
+
+
+.b-pagination
+    &__items
+        display flex
+        justify-content center
+    &__item
+        color: #009c3d;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1;
+        padding 4px 7px
+        border 1px solid #009c3d
+        margin 0 4px
+        cursor pointer
+        transition background-color .5s, color .5s
+        &.active,
+        &:hover
+            background #009c3d
+            color #fff
+            

@@ -1,0 +1,150 @@
+.b-combo 
+	
+	&__header,
+	&__block 
+		display: flex 
+
+
+
+	
+	&__item 
+		height 251px
+		padding: 23px 20px 26px 29px
+		display: flex 
+		flex-direction column 
+		border-bottom 1px solid rgba(#B3B3B3,.4)
+	
+	&__block 
+		background: #FFFFFF;
+		box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.05);
+		border-radius: 10px;
+		
+		.b-combo 
+			
+			&__article 
+				z-index 1
+				background: #333333;
+				border-radius: 0 10px 10px 0
+				
+				&:before 
+					content ''
+					display block
+					position absolute
+					left 0
+					top 0
+					right 0
+					bottom 0
+					z-index -1
+					background: linear-gradient(180deg, rgba(225, 91, 16, 0) 0%, #E15B10 100%);
+					opacity: 0.4;
+				
+
+	&__title 
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		font-size: 24px;
+		line-height: 28px;
+		color #DD5508
+		margin-bottom 18px
+	
+	&__slider 
+		display: flex 
+		
+		&-item 
+			display: flex !important
+			flex-wrap wrap
+	
+	&__link 
+		font-family: Roboto;
+		font-size: 24px;
+		line-height: 32px;
+		letter-spacing: -1px;
+
+	&__name 
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 18px;
+		line-height: 21px;
+		color #DD5508
+		margin-bottom 10px
+	
+	&__text 
+		font-family: PT Sans;
+		font-size: 15px;
+		line-height: 19px;
+		color: #000000;
+		
+
+	&__date 
+		font-size: 13px;
+		line-height: 17px;
+		color: #292929;
+		opacity: 0.6;	
+		margin-top auto
+	
+	&__thumbnails
+		padding: 0 30px 
+		height 68px
+		display: flex 
+		flex-wrap wrap 
+		align-items center
+		margin 0
+		list-style none
+		
+		li 
+			margin: 0 3px 
+			width: 14px;
+			height: 14px;
+			opacity: 0.25;
+			border: 1px solid #E25C11;
+			border-radius 100%
+			transition .4s ease all
+			cursor pointer
+			
+			&.tns-nav-active, &:hover 
+				background-color #E25C11
+				opacity 1
+				
+
+	&__news 
+		flex 1 
+	
+		.b-combo 
+			&__item 
+				width 50%
+				text-decoration none
+				border-left 1px solid rgba(#B3B3B3,.4)
+				
+				&:nth-child(odd)
+					border-left none
+				
+				
+				&:hover 
+					text-decoration none
+	&__article 
+		width 283px
+		position relative
+		
+
+		.b-combo 
+			&__item 
+				width 100%
+				text-decoration underline
+				color #fff
+				
+				&:hover 
+					text-decoration none
+					color #fff
+			
+			&__thumbnails
+				justify-content center
+				li 
+					border-color #fff
+					
+					&.tns-nav-active, &:hover 
+						background-color #FFF
+	
+	.tns-controls
+		display none

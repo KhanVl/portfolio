@@ -1,0 +1,228 @@
+html,
+body
+	margin 0
+	padding 0
+
+html
+	min-height 100%
+	min-height 100vh
+
+.app
+	display flex
+	flex-direction column
+	height 100%
+	height 100vh
+	background-color #fff
+	font-weight: 500;
+	font-size: 14px;
+	line-height: 1.7;
+	color: #6B809F;
+	
+	img 
+		max-width 100%	
+
+	&__wrapper
+		display flex
+		flex-direction column
+		height 100%
+		height 100vh
+
+	&__content
+		display flex
+		flex 1 0 auto
+		padding 70px 0 30px
+
+	&__main
+		flex 1
+
+.site-width 
+	width 100%
+	max-width 1246px
+	margin 0 auto 
+	padding-left 15px
+	padding-right 15px  
+
+
+.btn 
+	display inline-flex
+	align-items center
+	justify-content center
+	text-decoration none
+	border none 
+	outline none 
+	padding 20px 95px 20px 70px 
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 1.5
+	color: #FFFFFF;
+	transition .4s ease all 
+	border-radius: 6px;
+	position relative
+
+
+	@media screen and (max-width: 1024px) 
+		padding 15px 80px 15px 25px
+	
+.btn 
+	background: #4CC724;
+	box-shadow: 0px 12px 36px rgba(76, 199, 36, 0.56);
+	
+	&:before 
+		content ''
+		display block
+		position absolute
+		right 63px
+		top 0
+		bottom 0
+		border-left 1px solid rgba(255, 255, 255, 0.24);
+	
+	.svg-icon 
+		width 12px
+		height 12px
+		fill #fff 
+		position absolute
+		right 26px
+		top 50%
+		transform translateY(-50%)
+	
+	&:hover 
+		box-shadow: 0px 0 12px rgba(76, 199, 36, 0.56);
+
+		
+
+.b-lk 
+	display inline-flex
+	align-items center
+	text-decoration none
+	font-weight: 600;
+	font-size: 13px;
+	line-height: 16px;
+	transition .4s ease all
+	
+	.svg-icon 
+		margin-left 10px
+		width 12px
+		height 14px
+		clip-rule evenodd
+		fill-rule evenodd
+
+
+input,
+select, 
+textarea 
+	height 38px
+	border none 
+	outline none 
+	border-bottom: 1px solid #DAE4EE;
+	padding 0
+	font-weight: 500;
+	font-size: 18px;
+	line-height: 16px;
+	color: #9FAFBD;
+	font-family: 'Montserrat', sans-serif
+	background transparent
+	width 100%
+	transition .4s ease all
+	
+	&:hover 
+		border-bottom-color #6b809f
+	
+textarea 
+	height auto	
+	
+.b-check 
+	display inline-flex 
+	align-items flex-start 
+	position relative
+	
+	
+	input 
+		position absolute
+		opacity 0
+		width auto !important	
+		
+		&:checked 
+			& ~ .b-check__block 
+				background-color #4CC724
+				&:before 
+					content ''
+					display block
+					position absolute
+					width: 5px;
+					height: 7px;
+					border-right: 2px solid #FFFFFF;
+					border-bottom: 2px solid #FFFFFF;
+					left 50%
+					top 50%
+					transform rotate(40deg) translate(-100%, -30%)
+			
+			& ~ .b-check__text 
+				color: #4CC724
+			
+	
+	&__block 
+		margin-right 16px
+		width: 16px;
+		height: 16px;
+		position relative
+		background: #fff;
+		box-shadow inset 0 0 0 1px #4CC724
+		border-radius: 3px;
+		transition .4s ease all
+	
+	&__text 
+		font-size: 14px;
+		line-height: 16px;
+		flex 1 
+		transition .4s ease all
+
+
+label 
+	cursor pointer
+	
+
+h2,
+h3,
+h4,
+h5,
+h6
+	font-weight: 600;
+	line-height: 1.2
+	
+	span 
+		color #4bc524
+
+h2
+	font-size: 48px;
+	margin 0 0 48px 
+	
+
+h3
+	font-size: 36px;
+	margin 0 0 24px 
+	
+h4 
+	font-size 24px
+
+h5 
+	font-size 22px
+	
+h6 
+	font-size 18px
+
+	
+@media screen and (max-width: 1024px) 
+	h2 
+		font-size 32px
+		
+	h3
+		font-size 24px
+		
+	h4 
+		font-size 20px
+
+	h5 
+		font-size 18px
+		
+	h6 
+		font-size 16px

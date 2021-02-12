@@ -1,0 +1,154 @@
+.app-footer
+	flex none 
+	background-color #1c1c1c
+	
+	&__inner 
+		padding-top 53px !important
+		padding-bottom 63px !important
+		
+	&__content 
+		display flex
+		justify-content space-between
+		
+	&__logo 
+		padding-bottom 40px
+	
+	&__politics 
+		font-size 13px
+		line-height 15px
+		color #fff 
+		text-decoration underline
+		&:hover 
+			text-decoration none
+			color #fff 
+			
+	&__left-list 
+		ul 
+			list-style none 
+			padding 0
+			margin 0
+			li 
+				a 
+					font-size 16px
+					line-height 19px
+					color #fff 
+					font-weight 600
+					transition .4s ease all 
+					&:hover 
+						text-decoration none
+						color #FF6E2D	
+					
+			li + li 
+				padding-top 20px
+				
+	&__center 
+		display flex
+		
+	&__title 
+		font-size 16px
+		line-height 19px
+		color #fff 
+		font-weight 600
+		
+	&__center-left 
+		margin-right 60px
+	
+	&__center-right 
+		padding-top 2px
+		
+	&__title 
+		padding-bottom 15px
+		
+	&__right-list 
+		ul 
+			list-style none 
+			margin 0
+			padding 0
+			max-width 307px 
+			width 100%
+			li 
+				a 
+					font-size 14px
+					line-height 16px
+					color #fff 
+					font-weight 500
+					transition .4s ease all 
+					&:hover 
+						text-decoration none
+						color #FF6E2D
+						
+			li + li 
+				padding-top 15px
+				
+	&__tel 
+		display flex
+		padding-bottom 16px
+		
+	&__icon 
+		display flex
+		align-items flex-start
+		padding-top 2px
+		padding-right 10px
+		
+		
+	&__right-text 
+		font-size 15px
+		line-height 18px
+		color #8A8A8A
+		letter-spacing 0.15px
+		padding-bottom 3px
+		
+	&__num 
+		font-size 16px
+		line-height 19px
+		color #fff 
+		letter-spacing 0.16px 
+		a 
+			font-size 16px
+			line-height 19px
+			color #fff 
+			letter-spacing 0.16px 
+			transition .4s ease all 
+			&:hover 
+				text-decoration none
+				color #FF6E2D
+				
+	&__mail 
+		display flex
+		padding-bottom 7px
+		a 
+			font-size 15px
+			line-height 18px
+			letter-spacing 0.15px 
+			color #fff 
+			transition .4s ease all 
+			&:hover 
+				text-decoration none
+				color #FF6E2D
+				
+	&__adress 
+		display flex
+		
+	&__block-text 
+		max-width 292px 
+		width 100%
+		font-size 15px
+		line-height 19px
+		color #fff 
+		letter-spacing 0.15px 
+		
+
+	@media (max-width 1024px)
+		&__center 
+			display none		
+			
+		&__content 
+			flex-direction column 	
+			justify-content center
+			align-items center
+			
+		&__left 
+			margin-bottom 30px
+			
+		&__block-text 
+			font-size 14px

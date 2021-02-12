@@ -1,0 +1,44 @@
+= yaml =
+pageTitle: Проекты
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block beforeMain %}
+<div block="b-first">
+	<div elem="inner">
+		<div elem="content" class="site-width">
+			<div elem="info">
+				<div block="b-path">
+					<a href="#">Главная</a>
+					<span elem="separator"> > </span>
+					<span>Проекты</span>
+				</div>
+				<h1 elem="title">Проекты</h1>
+			
+			</div>
+		</div>
+	</div>
+</div>
+
+{% endblock %}
+
+	
+{% block main %}
+
+
+
+
+
+
+{% include 'b-projects2.html' %}
+
+
+
+{% endblock %}

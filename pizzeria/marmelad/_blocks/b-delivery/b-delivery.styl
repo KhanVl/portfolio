@@ -1,0 +1,53 @@
+.b-delivery
+	padding-top 10px
+	padding-bottom 30px
+
+	&__items
+		display flex
+		flex-wrap wrap	
+		justify-content center
+		flex-wrap wrap
+		
+	&__item	
+		text-align center
+		width 25%
+		padding 0 20px
+			
+	&__item-img
+		margin-bottom 41px	
+		height 61px
+		justify-content center
+		display flex
+		align-items center
+		
+	&__item-text
+		font-weight: 500;
+		font-size: 16px;
+		line-height: 1.5
+		margin 0
+		
+	@media (max-width 1024px)
+	
+		&__item
+			padding 0 5%
+			
+		&__item-img
+			margin-bottom 21px
+			
+		&__item-text
+			font-size 14px
+			
+	@media (max-width 768px)
+	
+		&__item-img
+			margin-bottom 10px
+			
+		&__item
+			width 50%	
+			margin-bottom 50px	
+			
+	@media (max-width 435px)
+	
+		&__item
+			width 100%		
+							

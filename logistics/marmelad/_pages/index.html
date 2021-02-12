@@ -1,0 +1,45 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+header: main
+= yaml =
+
+{% extends 'app.html' %}
+
+
+
+{% block beforeMain %}
+	
+{% include 'b-banner.html' %}
+
+{% endblock %}
+
+
+
+
+
+{% block main %}
+
+{% include 'b-items.html' %}
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+
+{% include 'b-slider2.html' %}
+
+{% include 'b-info.html' %}
+{% include 'b-confidence.html' %}
+{% include 'b-projects.html' %}
+
+{% include 'b-news.html' %}
+
+{% endblock %}

@@ -1,0 +1,82 @@
+.b-filling
+	position relative
+	z-index 1
+	
+	img 
+		border-radius: 10px;
+		
+		& + img
+			margin-left 30px
+	
+	p 
+		margin 38px 0
+
+	&__text 
+		max-width 1010px
+		padding-bottom 34px
+	
+	&__footer 
+		display flex
+		align-items center
+		justify-content space-between
+		flex-wrap wrap 
+		padding-top 30px
+		border-top 1px solid rgba(107, 128, 159, 0.16);
+	
+	&__link
+		align-items flex-end
+		align-items center
+		text-decoration none
+		font-weight: 500;
+		font-size: 14px;
+		line-height: 16px;
+		color: #4CC724;
+		
+		.svg-icon 
+			width 12px
+			height 7px
+			margin-left 8px
+	
+	&__soc 
+		margin-right 30px
+		display inline-flex
+		align-items center
+		
+		a 
+			margin-right 8px
+			display inline-flex
+	
+	&__image 
+		text-align center 
+		font-size 0
+		line-height 0
+		padding-bottom 30px
+		margin-top -270px
+	
+
+	@media screen and (max-width: 1280px)
+		
+		&__text 
+			img 
+				margin-bottom 40px
+				width 100%
+				
+				& + img 
+					margin-left 0
+
+
+	@media screen and (max-width: 768px) 
+		
+		&__image 
+			margin -170px -15px 0
+			padding-bottom 0
+			
+			img 
+				border-radius 0
+		
+		&__footer 
+			flex-direction column 
+			
+		&__soc 
+			margin-right 0
+			margin-bottom 30px

@@ -1,0 +1,53 @@
+.b-pagination
+	display flex 
+	flex-wrap wrap 
+	justify-content center 
+	padding-top 30px
+
+	&__item 
+		min-width 46px
+		height 46px
+		padding 10px
+		display flex 
+		align-items center 
+		justify-content center 
+		background: #FFFFFF;
+		border: 1px solid #E4E4E4;
+		border-radius: 3px;
+		transition .4s ease all 
+		font-family: Roboto;
+		font-weight: 500;
+		font-size: 18px;
+		line-height: 150%;
+		color: #0494CF;
+		margin 10px 
+		
+		&:hover,
+		&.active 
+			background: #0494CF;
+			border-color #0494CF;
+			color #fff 
+	
+	&__more 
+		display flex 
+		align-items flex-end 
+		margin 10px 
+		height 46px 
+		font-family: Roboto;
+		font-weight: 500;
+		font-size: 18px;
+		line-height: 1
+		color: #7A7A7A;
+	
+	@media screen and (max-width: 1024px) 
+		
+		&__item, 
+		&__more 
+			margin 5px 
+			height 32px
+			 
+		&__item
+			font-size 12px 
+			min-width 32px
+			padding 5px 
+		

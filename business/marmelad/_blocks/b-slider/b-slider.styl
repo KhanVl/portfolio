@@ -1,0 +1,215 @@
+.b-slider
+	overflow hidden
+	margin 150px 0 
+	&__info 
+		margin-bottom 50px 
+		
+	&__img 
+		margin-right 45px
+		flex 1 0 auto 
+		border-radius 3px
+		float left 
+		img 
+			width 100%
+		
+	&__title 
+		font-size 40px
+		line-height 1.05
+		color #1C1C1C
+		padding-bottom 50px
+		
+	&__text 
+		font-size 15px
+		line-height 1.9
+		color #1C1C1C
+		p 
+			margin-bottom 16px
+			&:last-child 
+				margin-bottom 0
+				
+	&__item 
+		border 1px solid #E4E4E4
+		box-sizing border-box
+		border-radius 5px
+		padding 20px 34px 40px 20px 
+		display flex
+		min-height 282px
+		max-width 433px
+		&-title 
+			font-size 18px
+			line-height 27px
+			color #1C1C1C
+			font-weight 600
+			padding-bottom 11px
+			
+		&-text 
+			font-size 15px
+			line-height 22px
+			color #1C1C1C
+		
+	&__icon 
+		margin-right 11px
+		flex 1 0 auto 
+		
+	&__slider 
+		position relative
+		margin-right -200px 
+		padding-left 116px
+		
+	.owl-item 
+		opacity 0.5
+		transition .4s ease all
+		
+		&.active 
+			opacity 1
+			
+			@media screen and (min-width: 1481px)
+				& + .active + .active + .active
+					opacity 0.5
+			
+			@media screen and (min-width: 905px) and (max-width: 1480px)
+				& + .active + .active 
+					opacity 0.5
+					
+			@media screen and (min-width: 500px) and (max-width: 900px)
+				& + .active
+					opacity 0.5
+					
+
+								
+	.owl-nav 
+		position absolute
+		left -116px
+		top 0
+		width 100%
+		display flex
+		align-items flex-start
+		flex-direction column
+		max-width 116px 
+		transition .4s ease all
+		
+		
+	.owl-next,
+	.owl-prev 
+		width 86px
+		height 86px
+		background #E4E4E4 !important
+		transition .4s ease all
+		outline none 
+		display flex
+		align-items center
+		justify-content center
+		svg 
+			width 30px
+			height 30px
+			fill #7A7A7A
+			transition .4s ease all
+			
+		&:hover 
+			background #0494CF !important
+			svg 
+				fill #fff
+			
+		
+	.owl-next
+		border-radius 5px 5px 0 0 
+		
+		
+	.owl-prev 
+		border-radius 0 0 5px 5px 
+		order 1
+		
+				
+
+	@media screen and (max-width: 1480px)
+		&__slider 
+			padding-left 0
+			margin-right 0
+			
+		.owl-nav 
+			max-width 172px
+			flex-direction row 
+			bottom 0
+			top inherit
+			left 50%
+			transform translateX(-50%)
+			
+		&__items 
+			padding-bottom 100px
+			
+		&__item 
+			padding 20px
+			
+		.owl-prev 
+			order -1 
+			border-radius 5px 0 0 5px  
+			
+		.owl-next 
+			border-radius 0 5px 5px 0 
+			
+	@media screen and (max-width: 1280px)
+		margin 50px 0 
+
+		&__title 
+			font-size 28px
+			line-height 1.2
+			padding-bottom 20px
+			
+		&__text 
+			font-size 14px 
+			line-height 1.3
+			padding-bottom 20px
+			
+	@media screen and (max-width: 1024px)
+		margin 50px 0 
+
+		&__img 
+			float none 
+			margin-right 0
+			margin-bottom 20px
+			
+		.owl-nav
+			justify-content center 
+			& > button 
+				width 44px
+				height 44px
+				svg 
+					width 15px
+					height 15px
+			
+			
+	@media screen and (max-width: 480px)
+		&__info 
+			margin-bottom 80px
+
+			
+		.owl-item 
+			min-height 265px 
+			width 290px
+			
+		&__items 
+			padding-bottom 60px
+			
+
+		&__item 
+			flex-direction column
+			&-title 
+				font-size 16px
+				line-height 1.2
+			&-text 
+				font-size 14px
+				line-height 1.3
+			
+		&__icon 
+			width 55px
+			height 55px 
+			flex none 
+			display flex
+			margin-bottom 20px 
+		
+			
+				
+
+		
+
+	

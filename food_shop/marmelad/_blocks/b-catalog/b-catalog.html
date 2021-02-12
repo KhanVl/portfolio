@@ -1,0 +1,71 @@
+<div block="b-catalog">
+	<div elem="inner">
+		<div elem="column">
+			<div block="b-filter">
+				
+				<div elem="content">
+					<div elem="title">
+						<img src="img/arrow-down.svg">
+						Доставка
+					</div>
+					<div elem="item">
+						<label block="b-checkbox">
+							<input type="checkbox" name="test">
+							<div elem="block"></div>
+							Любые даты
+						</label>
+						<label block="b-checkbox">
+							<input type="checkbox" name="test">
+							<div elem="block"></div>
+							Завтра
+						</label>
+						<label block="b-checkbox">
+							<input type="checkbox" name="test">
+							<div elem="block"></div>
+							Послезавтра
+						</label>
+						<label block="b-checkbox">
+							<input type="checkbox" name="test">
+							<div elem="block"></div>
+							Самовывоз
+						</label>
+					</div>
+				</div>
+				<div elem="content">
+					<div elem="title">
+						<img src="img/arrow-down.svg">
+						Акции
+					</div>
+					<div elem="item">
+						<label block="b-checkbox">
+							<input type="checkbox" name="test">
+							<div elem="block"></div>
+							Новинки
+						</label>
+						<label block="b-checkbox">
+							<input type="checkbox" name="test">
+							<div elem="block"></div>
+							Выбор покупателей
+						</label>
+						<label block="b-checkbox">
+							<input type="checkbox" name="test">
+							<div elem="block"></div>
+							Товары со скидкой
+						</label>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div elem="btn-filter">
+			<a href="#" class="btn-1" data-close="Открыть фильтры" data-open="Закрыть фильтр"></a>
+		</div>
+		<div elem="content">
+			<div elem="items">
+				{% include 'p-item.html' %}
+			</div>
+			<div elem="btn">
+				<a href="#" class="extra--1">Показать ещё товары</a>
+			</div>
+		</div>
+	</div>
+</div><!-- b-vegetables -->

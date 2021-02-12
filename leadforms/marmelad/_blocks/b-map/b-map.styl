@@ -1,0 +1,644 @@
+.b-map 
+	background #F1F3F6 url(../img/map.png) 50% 100% no-repeat 
+	border-radius: 0px 0px 0px 144px
+	text-align center
+	position relative
+	
+	&-wrapper 
+		flex none 
+		overflow hidden
+	
+	&.is-visible
+		.b-map__user 
+			transform translate(0)
+			opacity 1
+
+	&__user
+		z-index 1
+		position absolute
+		transition 1s ease transform
+		opacity 0
+		
+		&--1 
+			
+			transform translate(-200%, -670%)
+			
+		&--2
+			transform translate(-1000%, 0)
+						
+		&--3
+			transform translate(-500%, 1000%)
+			
+		&--4
+			transform translate(1000%, 0)
+			
+		&--5
+			transform translate(800%, 0)
+			
+		&--6
+			transform translate(500%, 1000%)
+			
+		&--7
+			transform translate(500%, 200%)
+			
+		&--8
+			transform translate(900%, -50%)
+			
+		&--9
+			transform translate(500%, 150%)
+			
+		
+		&-icon 
+			position relative
+			display flex
+			align-items center
+			justify-content center
+			z-index 1
+		
+		&-name 
+			font-size: 16px
+			line-height: 24px
+			color: #6B809F
+			margin-bottom 8px
+		
+		&-text 
+			font-size: 13px
+			line-height: 16px
+			color: rgba(107, 128, 159, 0.64)
+			margin-bottom 42px
+		
+
+		
+		&-hide 
+			position absolute
+			left 0
+			top 0
+			right 0
+			bottom 0
+			background-repeat no-repeat
+			background-size cover
+			background-position 50% 50%
+			border-radius 100%
+			opacity 0
+			transition .4s ease all
+			z-index 1
+			
+			&--visible
+				opacity 1
+		
+		&-visible 
+			padding 6px
+			border-radius 50%
+			display flex
+			align-items center
+			justify-content center
+			position relative			
+
+			.b-map__cyrcle
+				background transparent 
+				box-shadow none
+				
+			
+			.b-map__bar, .b-map__fill
+				border-color transparent
+				
+			img 
+				width 32px
+				border-radius 50%
+
+
+		
+		&-percent 
+			margin-bottom 4px
+			font-weight: 800
+			font-size: 36px
+			line-height: 40px
+			color: #6B809F
+		
+		&-chance 
+			font-size: 12px
+			line-height: 12px
+			color: rgba(107, 128, 159, 0.72)
+			max-width 90px
+			display inline-block
+
+
+		&-block 
+			text-align: center
+			position absolute
+			transform translateX(-50%)
+			left 50%
+			top 50%
+			width 320px
+			background: #FFFFFF
+			box-shadow: 0px 16px 32px rgba(107, 128, 159, 0.16)
+			border-radius: 6px
+			padding 52px 45px 42px
+			pointer-events none 
+			opacity 0
+			transition .4s ease all
+		
+
+		
+		&:hover 
+			z-index 10
+			.b-map
+				&__user 
+					&-hide 
+						opacity 1
+					
+					&-block 
+						opacity 1
+	
+	&__cyrcle
+		margin 0 auto 
+		font-size: 174px;
+		width: 1em;
+		height: 1em;
+		border-radius: 50%;
+		background-color: #F1F3F6;
+		box-shadow inset 0 0 0 7px #F1F3F6, inset 0 0 0 14px #fff
+		transform: scale(-1, 1);
+		
+		
+		&-in 
+			position: absolute;
+			transform: scale(-1, 1);
+			width: 100%;
+			z-index: 1;
+			left: 0;
+			top: 0;
+			right 0
+			bottom 0
+			display: flex;
+			text-align: center;
+			align-items center
+			justify-content center
+			flex-direction column
+			transition-property: all;
+			transition-duration: 0.2s;
+			transition-timing-function: ease-out;
+		
+
+		*,*:before,*:after 
+			-webkit-box-sizing: content-box;
+			-moz-box-sizing: content-box;
+			box-sizing: content-box;
+
+	&__slice 
+		position: absolute;
+		width: 1em;
+		height: 1em;
+		clip: rect(0em, 1em, 1em, 0.5em);
+
+	&__bar,
+	&__fill
+		position: absolute;
+		border: 0.04em solid #F1F3F6;
+		width: 0.92em;
+		height: 0.92em;
+		clip: rect(0em, 0.5em, 1em, 0em);
+		border-radius: 50%;
+		transform: rotate(0deg);
+	
+	
+	&__block 
+		margin 0 auto 
+		max-width 800px
+		padding 358px 0 164px 
+		
+		& > * 
+			position relative
+			z-index 1
+		
+	&__title 
+		margin 0 auto 40px 
+		font-weight: 600
+		font-size: 36px
+		line-height: 48px
+		color: #6B809F  
+		max-width 680px
+	
+	&__text 
+		margin-bottom 80px
+		font-size: 18px
+		line-height: 32px
+		color: rgba(107, 128, 159, 0.72)
+		position relative
+		z-index 1
+	
+	&__button 
+		margin-bottom 24px
+		
+	
+	&__note 
+		font-size: 13px
+		line-height: 16px
+		color: rgba(107, 128, 159, 0.64)
+	
+
+	
+	@media screen and (max-width: 1280px) 
+		&.is-visible
+			.b-map__user 
+				opacity .5
+				&:hover 
+					opacity 1
+
+	
+	@media screen and (max-width: 1024px)
+		z-index 1
+		.b-map__user 
+			opacity 0.1 !important
+			pointer-events none
+			z-index -1
+
+		&__block    
+			padding 140px 0 
+
+
+.b-laptop
+	flex none 
+	max-width 1008px
+	position relative
+	margin -84px auto 0 
+	width 100%
+	font-size 0
+	line-height 0
+	
+	@media screen and (max-width: 1024px) 
+		z-index 2
+	
+	&__block 
+		background url(../img/screen.jpg) 50% 50% no-repeat 
+		background-size cover
+		display flex
+		align-items center
+		justify-content center
+		position absolute
+		left 12.3%
+		right 12.3%
+		top 6.66%
+		bottom 9%
+		
+
+
+[data-percent="1"] .bar 
+	transform: rotate(3.6deg);
+
+[data-percent="2"] .bar 
+	transform: rotate(7.2deg);
+
+[data-percent="3"] .bar 
+	transform: rotate(10.8deg);
+
+[data-percent="4"] .bar 
+	transform: rotate(14.4deg);
+
+[data-percent="5"] .bar 
+	transform: rotate(18deg);
+
+[data-percent="6"] .bar 
+	transform: rotate(21.6deg);
+
+[data-percent="7"] .bar 
+	transform: rotate(25.2deg);
+
+[data-percent="8"] .bar 
+	transform: rotate(28.8deg);
+
+[data-percent="9"] .bar 
+	transform: rotate(32.4deg);
+
+[data-percent="10"] .bar 
+	transform: rotate(36deg);
+
+[data-percent="11"] .bar 
+	transform: rotate(39.6deg);
+
+[data-percent="12"] .bar 
+	transform: rotate(43.2deg);
+
+[data-percent="13"] .bar 
+	transform: rotate(46.8deg);
+
+[data-percent="14"] .bar 
+	transform: rotate(50.4deg);
+
+[data-percent="15"] .bar 
+	transform: rotate(54deg);
+
+[data-percent="16"] .bar 
+	transform: rotate(57.6deg);
+
+[data-percent="17"] .bar 
+	transform: rotate(61.2deg);
+
+[data-percent="18"] .bar 
+	transform: rotate(64.8deg);
+
+[data-percent="19"] .bar 
+	transform: rotate(68.4deg);
+
+[data-percent="20"] .bar 
+	transform: rotate(72deg);
+
+[data-percent="21"] .bar 
+	transform: rotate(75.6deg);
+
+[data-percent="22"] .bar 
+	transform: rotate(79.2deg);
+
+[data-percent="23"] .bar 
+	transform: rotate(82.8deg);
+
+[data-percent="24"] .bar 
+	transform: rotate(86.4deg);
+
+[data-percent="25"] .bar 
+	transform: rotate(90deg);
+
+[data-percent="26"] .bar 
+	transform: rotate(93.6deg);
+
+[data-percent="27"] .bar 
+	transform: rotate(97.2deg);
+
+[data-percent="28"] .bar 
+	transform: rotate(100.8deg);
+
+[data-percent="29"] .bar 
+	transform: rotate(104.4deg);
+
+[data-percent="30"] .bar 
+	transform: rotate(108deg);
+
+[data-percent="31"] .bar 
+	transform: rotate(111.6deg);
+
+[data-percent="32"] .bar 
+	transform: rotate(115.2deg);
+
+[data-percent="33"] .bar 
+	transform: rotate(118.8deg);
+
+[data-percent="34"] .bar 
+	transform: rotate(122.4deg);
+
+[data-percent="35"] .bar 
+	transform: rotate(126deg);
+
+[data-percent="36"] .bar 
+	transform: rotate(129.6deg);
+
+[data-percent="37"] .bar 
+	transform: rotate(133.2deg);
+
+[data-percent="38"] .bar 
+	transform: rotate(136.8deg);
+
+[data-percent="39"] .bar 
+	transform: rotate(140.4deg);
+
+[data-percent="40"] .bar 
+	transform: rotate(353deg);
+
+[data-percent="41"] .bar 
+	transform: rotate(147.6deg);
+
+[data-percent="42"] .bar 
+	transform: rotate(151.2deg);
+
+[data-percent="43"] .bar 
+	transform: rotate(154.8deg);
+
+[data-percent="44"] .bar 
+	transform: rotate(158.4deg);
+
+[data-percent="45"] .bar 
+	transform: rotate(162deg);
+
+[data-percent="46"] .bar 
+	transform: rotate(165.6deg);
+
+[data-percent="47"] .bar 
+	transform: rotate(169.2deg);
+
+[data-percent="48"] .bar 
+	transform: rotate(172.8deg);
+
+[data-percent="49"] .bar 
+	transform: rotate(176.4deg);
+
+[data-percent="50"] .bar 
+	transform: rotate(180deg);
+
+[data-percent="51"] .bar 
+	transform: rotate(183.6deg);
+
+[data-percent="52"] .bar 
+	transform: rotate(187.2deg);
+
+[data-percent="53"] .bar 
+	transform: rotate(190.8deg);
+
+[data-percent="54"] .bar 
+	transform: rotate(194.4deg);
+
+[data-percent="55"] .bar 
+	transform: rotate(198deg);
+
+[data-percent="56"] .bar 
+	transform: rotate(201.6deg);
+
+[data-percent="57"] .bar 
+	transform: rotate(205.2deg);
+
+[data-percent="58"] .bar 
+	transform: rotate(208.8deg);
+
+[data-percent="59"] .bar 
+	transform: rotate(212.4deg);
+
+[data-percent="60"] .bar 
+	transform: rotate(216deg);
+
+[data-percent="61"] .bar 
+	transform: rotate(219.6deg);
+
+[data-percent="62"] .bar 
+	transform: rotate(223.2deg);
+
+[data-percent="63"] .bar 
+	transform: rotate(226.8deg);
+
+[data-percent="64"] .bar 
+	transform: rotate(230.4deg);
+
+[data-percent="65"] .bar 
+	transform: rotate(234deg);
+
+[data-percent="66"] .bar 
+	transform: rotate(237.6deg);
+
+[data-percent="67"] .bar 
+	transform: rotate(241.2deg);
+
+[data-percent="68"] .bar 
+	transform: rotate(244.8deg);
+
+[data-percent="69"] .bar 
+	transform: rotate(248.4deg);
+
+[data-percent="70"] .bar 
+	transform: rotate(252deg);
+
+[data-percent="71"] .bar 
+	transform: rotate(255.6deg);
+
+[data-percent="72"] .bar 
+	transform: rotate(259.2deg);
+
+[data-percent="73"] .bar 
+	transform: rotate(262.8deg);
+
+[data-percent="74"] .bar 
+	transform: rotate(266.4deg);
+
+[data-percent="75"] .bar 
+	transform: rotate(270deg);
+
+[data-percent="76"] .bar 
+	transform: rotate(273.6deg);
+
+[data-percent="77"] .bar 
+	transform: rotate(277.2deg);
+
+[data-percent="78"] .bar 
+	transform: rotate(280.8deg);
+
+[data-percent="79"] .bar 
+	transform: rotate(284.4deg);
+
+[data-percent="80"] .bar 
+	transform: rotate(288deg);
+
+[data-percent="81"] .bar 
+	transform: rotate(291.6deg);
+
+[data-percent="82"] .bar 
+	transform: rotate(295.2deg);
+
+[data-percent="83"] .bar 
+	transform: rotate(298.8deg);
+
+[data-percent="84"] .bar 
+	transform: rotate(302.4deg);
+
+[data-percent="85"] .bar 
+	transform: rotate(306deg);
+
+[data-percent="86"] .bar 
+	transform: rotate(309.6deg);
+
+[data-percent="87"] .bar 
+	transform: rotate(313.2deg);
+
+[data-percent="88"] .bar 
+	transform: rotate(316.8deg);
+
+[data-percent="89"] .bar 
+	transform: rotate(320.4deg);
+
+[data-percent="90"] .bar 
+	transform: rotate(324deg);
+
+[data-percent="91"] .bar 
+	transform: rotate(327.6deg);
+
+[data-percent="92"] .bar 
+	transform: rotate(331.2deg);
+
+[data-percent="93"] .bar 
+	transform: rotate(334.8deg);
+
+[data-percent="94"] .bar 
+	transform: rotate(338.4deg);
+
+[data-percent="95"] .bar 
+	transform: rotate(342deg);
+
+[data-percent="96"] .bar 
+	transform: rotate(345.6deg);
+
+[data-percent="97"] .bar 
+	transform: rotate(349.2deg);
+
+[data-percent="98"] .bar 
+	transform: rotate(352.8deg);
+
+[data-percent="99"] .bar 
+	transform: rotate(356.4deg);
+
+[data-percent="100"] .bar 
+	transform: rotate(360deg);
+
+
+
+
+
+
+[data-percent="51"],
+[data-percent="52"],
+[data-percent="53"],
+[data-percent="54"],
+[data-percent="55"],
+[data-percent="56"],
+[data-percent="57"],
+[data-percent="58"],
+[data-percent="59"],
+[data-percent="60"],
+[data-percent="61"],
+[data-percent="62"],
+[data-percent="63"],
+[data-percent="64"],
+[data-percent="65"],
+[data-percent="66"],
+[data-percent="67"],
+[data-percent="68"],
+[data-percent="69"],
+[data-percent="70"],
+[data-percent="71"],
+[data-percent="72"],
+[data-percent="73"],
+[data-percent="74"],
+[data-percent="75"],
+[data-percent="76"],
+[data-percent="77"],
+[data-percent="78"],
+[data-percent="79"],
+[data-percent="80"],
+[data-percent="81"],
+[data-percent="82"],
+[data-percent="83"],
+[data-percent="84"],
+[data-percent="85"],
+[data-percent="86"],
+[data-percent="87"],
+[data-percent="88"],
+[data-percent="89"],
+[data-percent="90"],
+[data-percent="91"],
+[data-percent="92"],
+[data-percent="93"],
+[data-percent="94"],
+[data-percent="95"],
+[data-percent="96"],
+[data-percent="97"],
+[data-percent="98"],
+[data-percent="99"],
+[data-percent="100"] 
+	.fill
+		transform: rotate(180deg);
+	.slice 
+		clip: rect(auto, auto, auto, auto);

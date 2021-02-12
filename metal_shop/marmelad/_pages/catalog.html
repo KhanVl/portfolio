@@ -1,0 +1,44 @@
+= yaml =
+pageTitle: Catalog
+siteName: 'HARDWICK'
+bodyMods: ''
+bodyClasses: ''
+scrollFixClasses: ''
+contentClasses: 'site-width'
+asideLeft: false
+asideRight: false
+layout: !!map
+    header : true
+    footer : true
+    left : false
+    right : false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% set pageInClass = true %}
+{% set contentSiteWidthClass = true %}
+
+{% block beforeContentBlock %}
+{% endblock %}
+
+{% block contentBg %}
+
+{% endblock %}
+
+{% block main %}
+<div block="paths">
+	<a href="/">Главная</a> {{ _icon('arrow-right', { tag: 'span' }) }} <span>Крепеж</span>
+</div><!-- paths -->
+
+<div class="d-t-box">
+	<h1>Крепеж</h1>
+	<a href="#" class="b-download"><span class="svg-icon"><img src="img/download-icon.svg" alt=""></span>Скачать прайс-лист</a>
+</div>
+
+{% include 'catalog.html' %}
+
+{% endblock %}
+
+{% block afterContentBlock %}
+{% endblock %}

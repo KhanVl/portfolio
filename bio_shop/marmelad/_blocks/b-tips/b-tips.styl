@@ -1,0 +1,112 @@
+.b-tips
+	padding 80px 0
+	
+	&__content 
+		display flex 
+		justify-content space-between 
+		flex-wrap wrap
+	
+	&__part 
+		width 48%
+		margin-bottom 100px
+	
+	&__title 
+		line-height: 1.5
+		margin-bottom 50px
+	
+	&__item 
+		display flex 
+		background-color #009C3D
+		
+			
+	
+	&__image 
+		flex 1 
+		min-height 326px
+		display flex 
+		align-items center 
+		justify-content center 
+		padding 30px 10px
+		background-color #E66D1D
+		img 
+			max-height 100%
+	
+	&__list 
+		width 305px
+		padding 5px
+		display flex 
+		flex-direction column 
+		justify-content center 
+		align-items center 
+	
+	&__link 
+		display inline-flex 
+		font-size: 28px;
+		font-weight: 700;
+		line-height: 1.29
+		text-transform: uppercase;
+		color: white;
+		transition .4s ease all 
+		padding 6px 18px
+		border-radius 22px
+		margin-bottom 10px
+		text-align center
+		
+		&:hover 
+			color: #e66d1d; 
+			box-shadow inset 0 0 0 1px #e66d1d		
+			background-color #fff
+			text-decoration none
+		
+	
+	&__more 
+		width: 169px;
+		height: 41px;
+		display inline-flex 
+		align-items center 
+		justify-content center 
+		font-size: 14px;
+		font-weight: 700;
+		line-height: 1;
+		text-decoration: underline;
+		text-transform: uppercase;
+		background-color #FFDE17
+		border-radius 18px
+		color: #231f20;
+		
+
+		&:hover 
+			text-decoration none
+	
+	@media screen and (max-width: 1280px) 
+		padding 35px 0
+		&__part 
+			width 100%
+			margin-bottom 40px
+		
+		&__list 
+			width 50%
+		
+		br 
+			display none
+
+		&__title 
+			margin-bottom 35px
+		
+	@media screen and (max-width: 768px) 
+		
+		&__link 
+			font-size 21px
+	
+	@media screen and (max-width: 560px) 
+		
+		&__item 
+			display block
+		
+		&__list 
+			width 100%
+			padding 30px 10px
+		
+		&__image 
+			min-height 200px
+			

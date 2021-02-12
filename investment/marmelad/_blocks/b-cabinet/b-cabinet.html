@@ -1,0 +1,123 @@
+<div block="b-cabinet">
+	<div elem="header" >
+		<div elem="content" class="site-width">
+			<div class="b-crumbs">
+				<a href="/">Главная</a>
+				<span></span>
+				Кабинет
+			</div>
+			<h1 elem="title">Личный кабинет</h1>
+		</div>
+	</div>
+	<div elem="tabs" class="b-tabs">
+		<ul elem="list" class="site-width">
+			<li><a href="#cabinet1">Инвестор</a></li>
+			<li><a href="#cabinet2">Заёмщик</a></li>
+		</ul>
+		<div elem="block">
+			<div elem="content" class="site-width">
+				<div elem="item" id="cabinet1">
+					<form action="#" block="c-form" name="investor">
+						<div elem="title">
+							Инвестируй <br>в действующий бизнес
+						</div>
+						<div elem="inner">
+							<div elem="list">
+								<div elem="item">
+									<img src="img/form1.svg" alt="">
+									<input required="" type="text" name="name"  placeholder="ФИО">
+								</div>
+								<div elem="item">
+									<input required="" type="text" name="city" placeholder="Город">
+								</div>
+								<div elem="item">
+									<input required="" type="tel" name="phone" placeholder="Телефон">
+								</div>
+								<div elem="item">
+									<input required="" type="email" name="email" placeholder="E-mail">
+								</div>
+								<div elem="item" class="b-index" data-text="₽">
+									<img src="img/form2.svg" alt="">
+									<input required="" type="number" name="amount" placeholder="Сумма">
+								</div>
+							</div>
+							<input type="hidden" name="type" name="investor">
+							<button elem="button" type="submit" class="btn btn--purple">Инвестировать</button>
+							<div elem="note">Оставляя заявку, вы даёте согласие на <a href="#" target="_blank">обработку персональных данных</a></div>
+						</div>
+					</form>
+					<form action="" block="b-verification">
+						<div elem="image">
+							<img src="img/verification.svg" alt="">
+						</div>
+						<div elem="title">
+							Для верификации <br>
+							введите код из смс
+						</div>
+						<div elem="block">
+							<div elem="item"><input type="text" placeholder="Код из смс"></div>
+							<div elem="text">Отправить код еще раз</div>
+						</div>
+						<button elem="button" type="submit" class="btn btn--purple">Подтвердить</button>
+					</form>
+					<div block="b-success">
+						<div elem="image"><img src="img/success.svg" alt=""></div>
+						<div elem="title">Вы успешно <br>зарегистрированы</div>
+						<div elem="text">Мы свяжемся с вами в ближайшее время</div>
+					</div>
+				</div>
+				<div elem="item" id="cabinet2">
+					<form action="#" block="c-form" name="borrower">
+						<div elem="text">Одобрение до 15 минут</div>
+						<div elem="title">
+							Возьми займ на бизнес <br>до 1 000 000 ₽
+						</div>
+						<div elem="inner">
+							<div elem="list">
+								<div elem="item">
+									<img src="img/form3.svg" alt="">
+									<input required="" type="text" name="name" placeholder="ФИО руководителя">
+								</div>
+								<div elem="item">
+									<input required="" type="tel" name="phone" placeholder="Телефон">
+								</div>
+								<div elem="item">
+									<input required="" type="email" name="email" placeholder="E-mail">
+								</div>
+								<div elem="item">
+									<input required="" type="text"  name="inn" placeholder="ИНН организации">
+								</div>
+								<div elem="item" class="b-index" data-text="₽">
+									<img src="img/form2.svg" alt="">
+									<input required="" type="number" name="amount"  placeholder="Сумма займа">
+								</div>
+							</div>
+							<input type="hidden" name="type" name="borrower">
+							<button elem="button" type="submit" class="btn btn--purple">Отправить на рассмотрение</button>
+							<div elem="note">Оставляя заявку, вы даёте согласие на <a href="#" target="_blank">обработку персональных данных</a></div>
+						</div>
+					</form>
+					<form action="" block="b-verification">
+						<div elem="image">
+							<img src="img/verification.svg" alt="">
+						</div>
+						<div elem="title">
+							Для верификации <br>
+							введите код из смс
+						</div>
+						<div elem="block">
+							<div elem="item"><input type="text" placeholder="Код из смс"></div>
+							<div elem="text">Отправить код еще раз</div>
+						</div>
+						<button elem="button" type="submit" class="btn btn--purple">Подтвердить</button>
+					</form>
+					<div block="b-success">
+						<div elem="image"><img src="img/success.svg" alt=""></div>
+						<div elem="title">Вы успешно <br>зарегистрированы</div>
+						<div elem="text">Мы свяжемся с вами в ближайшее время</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

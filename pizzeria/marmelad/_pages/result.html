@@ -1,0 +1,29 @@
+true= yaml =
+pageTitle: Результаты поиска
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+
+<h1>результаты поиска</h1>
+<div block="b-path">
+	<a href="#">Главная</a>
+	<div class="b-path__separator">• </div>
+	результаты поиска
+</div>
+
+{% include 'b-result.html' %}
+
+
+{% endblock %}

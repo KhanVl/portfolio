@@ -1,0 +1,61 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+
+	{% include 'b-slider.html' %}
+	{% include 'b-info.html' %}
+	{% include 'b-text.html' %}
+	{% include 'b-mans.html' %}
+	<div block="b-info">
+		<div elem="inner" class="site-width">
+			<div elem="items">
+				<div elem="item">
+					<div elem="title">Более 320</div>
+					<div elem="text">Проектов<br>для инвестирования</div>
+				</div>
+				<div elem="item">
+					<div elem="title">21,1 %</div>
+					<div elem="text">Средневзвешенная<br>доходность инвестора</div>
+				</div>
+				<div elem="item">
+					<div elem="title">0,69 %</div>
+					<div elem="text">Дефолтность<br>партнера</div>
+				</div>
+				<div elem="item">
+					<div elem="title">Более 160</div>
+					<div elem="text">Активных<br>инвесторов</div>
+				</div>
+			</div>
+		</div>
+	</div><!-- b-info -->
+	{% include 'b-calc.html' %}
+	{% include 'b-grap.html' %}
+	{% include 'b-reviews.html' %}
+	{% include 'b-say.html' %}
+	{% include 'i-block.html' %}
+	{% include 'b-accordion.html' %}
+
+
+	{% include 'm-working.html' %}
+	{% include 'b-work.html' %}
+	{% include 'b-request.html' %}
+	{% include 'b-tables.html' %}
+
+
+
+
+{% endblock %}

@@ -1,0 +1,256 @@
+.b-result
+	flex none
+	border-radius: 0px 0px 0px 144px;
+	position relative
+	overflow hidden
+
+	
+	&__item 
+		padding 136px 0 200px
+		background-repeat no-repeat
+		background-size cover
+		background-position 50% 50%
+	
+	&__content 
+		display flex
+		justify-content space-between
+	
+	&__part 
+		width 48%
+		
+		&--info 
+			max-width 490px
+		
+		&--controls 
+			max-width 592px
+			display flex 
+			flex-direction column 
+	
+	&__title 
+		margin-bottom 48px
+		color #fff
+	
+	&__text 
+		margin-bottom 139px
+		font-weight: 500;
+		font-size: 14px;
+		line-height: 171%
+		color: rgba(255, 255, 255, 0.72);
+	
+	&__button 
+		margin-bottom 44px
+	
+	&__link 
+		display flex
+		align-items center
+		font-size: 14px;
+		line-height: 114%
+		color: #4CC724;
+		text-decoration none
+		
+		.svg-icon 
+			width 24px
+			height 20px
+			margin-right 15px
+
+	&__header 
+		margin-bottom 158px
+	
+	&__logo 
+		display flex
+		align-items center
+		
+		&-icon 
+			margin-right 32px
+			width 72px
+			height 72px
+			display flex
+			align-items center
+			justify-content center
+		
+		&-content 
+			flex 1 
+		
+		&-text 
+			font-size: 24px;
+			line-height: 1
+			color: #FFFFFF;
+			margin-bottom 8px
+		
+		&-link
+			font-size: 16px;
+			line-height: 150%
+			text-decoration: underline;
+			color: #4CC724;
+			
+			&:hover 
+				text-decoration none
+	
+	&__block 
+		display flex
+		align-items flex-end
+		border-bottom: 1px solid rgba(255, 255, 255, 0.24);
+		justify-content center
+		height 350px
+		
+		&-item 
+			width 40%
+			margin 0 20px
+			max-width 184px
+			border-radius 4px 4px 0 0
+			position relative
+			
+			&--was 
+				background: #6B809F;
+			
+			&--became
+				background: #4CC724;
+		
+		&-note 
+			height 76px
+			font-weight: 600;
+			font-size: 12px;
+			line-height: 16px;
+			text-align: center;
+			letter-spacing: 0.25em;
+			text-transform: uppercase;
+			color: rgba(255, 255, 255, 0.72);
+			display flex
+			align-items center
+			justify-content center
+		
+		&-text 
+			position absolute
+			left 0
+			right 0
+			bottom 100%
+			margin-bottom 24px
+			text-align center
+			font-size: 13px;
+			line-height: 16px;
+			color: rgba(255, 255, 255, 0.64);
+		
+		&-count
+			font-size: 24px;
+			line-height: 24px;
+			text-align: center;
+			color: #FFFFFF;
+			margin-bottom 4px
+		
+		&-percent
+			height 0
+			overflow hidden
+			display flex
+			position relative
+			text-align center
+			justify-content center
+			align-items center
+			font-weight: 800;
+			font-size: 30px;
+			line-height: 1
+			color: #FFFFFF;
+			z-index 1
+			transition 1s ease-in-out all
+			transition-delay: 1.1s;
+			border-bottom: 1px dashed rgba(144, 255, 0, 0.56);
+			
+			.svg-icon 
+				width 60px
+				height 67px
+				position absolute
+				left 50%
+				top 50%
+				fill: rgba(144, 255, 0, 0.45);
+				transform translate(-50%, -50%)
+				z-index -1
+			
+			&.is-active 
+				height 273px
+	
+	.tns-controls
+		display flex
+		position absolute
+		z-index 5
+		left 50%
+		top 144px
+		margin-left 480px
+		
+		> * 
+			width: 56px;
+			height: 56px;
+			border: 1px solid rgba(255, 255, 255, 0.36);
+			border-radius: 50px;
+			display flex
+			align-items center
+			justify-content center
+			margin-right 16px
+			background-color transparent
+			
+
+
+
+	@media screen and (max-width: 1280px) 
+		.tns-controls
+			margin-left 0
+			left 20px	
+			top 20px
+	
+	@media screen and (max-width: 1024px) 
+		border-radius: 0px 0px 0px 40px;
+		
+		&__item 
+			padding 100px 0 60px
+		
+		&__text 
+			margin-bottom 60px
+		
+		&__part 
+			&--info 
+				max-width 380px
+		
+		&__logo 
+			&-text 
+				font-size 16px
+		
+		&__block 
+			height 278px
+			margin-top auto
+			
+			&-item 
+				margin 0 2%	
+				max-width none 
+				width 45%
+			
+			&-text 
+				margin-bottom 10px
+			
+			&-percent
+				font-size 24px
+				
+				&.is-active
+					height 200px	
+		
+		&__header 
+			margin-bottom 108px
+	
+	@media screen and (max-width: 768px) 
+		
+		&__content 
+			display block
+		
+		&__part 
+			width 100%
+			max-width none
+			
+			& + & 
+				padding-top 60px
+		
+		&__title 
+			max-width 420px
+		
+		&__block 
+			&-item 
+				max-width 180px
+		
+		&__header 
+			margin-bottom 60px

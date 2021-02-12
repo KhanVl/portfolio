@@ -1,0 +1,72 @@
+.b-documents
+	padding-bottom 40px
+	
+	&__content 
+		padding-top 70px
+	
+	&__title 
+		font-size 28px
+		line-height 1.4
+		font-weight bold
+		text-align center
+		color #1A1A1A
+		margin 0 0 42px
+		
+	&__predtitle 
+		margin-bottom 90px
+	
+	&__item
+		display flex
+		align-items center
+		justify-content space-between
+		background #FFFFFF
+		border-radius 9px 
+		padding 31.5px 46px 31.5px 36px
+		border 3px solid #fff 
+		transition .4s ease all
+		margin-bottom 10px
+		&:hover 
+			border 3px solid #3485FF
+		
+	&__block
+		 display flex
+		 align-items center
+		 
+	&__text 
+		font-size 18px
+		line-height 1.3 
+		color #515151
+		margin-left 12px
+		
+	&__img 
+		svg 
+			width 27px
+			height 31px
+			fill #3485FF
+			
+	&__pdf 
+		svg 
+			width 27px
+			height 31px
+			fill #B43838
+			
+	&__download 
+		svg 
+			width 30px
+			height 31px
+			fill #4DCC66
+			
+	@media screen and (max-width: 768px)
+		&__item 
+			padding 17.5px 15px
+			
+
+	@media screen and (max-width: 480px)
+		&__text 
+			font-size 16px 
+			margin-left 5px
+			
+		&__title 
+			font-size 22px
+			line-height 1.2
+			padding-bottom 30px

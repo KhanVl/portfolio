@@ -1,0 +1,51 @@
+= yaml =
+pageTitle: Личный кабинет
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="/cabinet.html">Личный кабинет</a>
+		<div elem="separator"> > </div>
+		<a href="#"> Мои заказы</a>
+	</div>
+
+	<div block="b-personal">
+		<h1 block="b-orders-title">
+			Мои заказы
+			<a href="#">Мои отзывы</a>
+		</h1>
+		<div elem="inner">
+			<div elem="left">
+				{% include 'b-orders.html' %}
+			</div>
+			<div elem="column" mods="top">
+				<a href="#" elem="item">
+					<span elem="img" href="#">{{ _icon('png1') }}</span>
+					<span href="#" elem="text">Личная информация</span>
+				</a>
+				<a href="#" elem="item">
+					<span elem="img" href="#">{{ _icon('png3') }}</span>
+					<span href="#" elem="text">Избранное</span>
+				</a>
+				<a href="#" elem="item">
+					<span elem="img" href="#">{{ _icon('png4') }}</span>
+					<span href="#" elem="text">Корзина</span>
+				</a>
+			</div>
+		</div>
+	</div>
+{% endblock %}

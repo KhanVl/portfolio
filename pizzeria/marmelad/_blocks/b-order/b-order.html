@@ -1,0 +1,232 @@
+<div block="b-order" class="site-width">
+	<div elem="part" mods="info">
+		<div block="c-cart">
+			<div elem="title">вы заказали</div>
+			<div elem="item">
+				<div elem="header">
+					<div elem="item-title">Пармеджано <span>/ 500 гр, 22 см</span></div>
+					<div block="b-amount">
+						<a elem="button" mods="minus" href="#"></a>
+						<div elem="number">1</div>
+						<a elem="button" mods="plus" href="#"></a>
+					</div>
+					<div elem="price" >500 ₽</div>	
+				</div>
+				<div elem="part" mods="param">
+					<div elem="part-left">
+						<div elem="param">+ Шампиноны</div>
+					</div>
+					<div elem="part-right">
+						<div block="b-amount" mods="light">
+							<a elem="button" mods="minus" href="#"></a>
+							<div elem="number">1</div>
+							<a elem="button" mods="plus" href="#"></a>
+						</div>	
+						<div elem="add">69 ₽</div>
+					</div>
+				</div>	
+			</div>	
+			<div elem="item">
+				<div elem="header">
+					<div elem="item-title">С говядиной и халапенью <span>/ 500 гр, 22 см</span></div>
+					<div block="b-amount">
+						<a elem="button" mods="minus" href="#"></a>
+						<div elem="number">1</div>
+						<a elem="button" mods="plus" href="#"></a>
+					</div>	
+					<div elem="price" >500 ₽</div>	
+				</div>		
+			</div>	
+			<div elem="summ">
+				сумма заказа – <span elem="summ-price">1 500</span> ₽
+			</div>
+			<div elem="footer">
+				<div elem="bonus-title" >У вас 350 активных бонусов</div>
+				<div elem="code">
+					<a href="#extendedCode">Есть промокод?</a>
+				</div>
+				<div elem="bonus" >
+					<a href="#" elem="bonus-trigger">Использовать бонусы</a>
+					<div elem="bonus-in" >
+						<div elem="bonus-block" >
+							<input type="number" min="0" value="0">
+							<button type="submit" class="btn" elem="bonus-button">использовать</button>
+							<a elem="bonus-trigger" mods='close' href="#" >{{ _icon('shape') }}</a>
+						</div>
+					</div>
+				</div>	
+			</div>
+			<div elem="item">
+				<div elem="header">
+					<div elem="item-title">
+						<img src="img/cutlery.svg" alt="">
+						Столовые приборы
+					</div>
+					<div block="b-amount">
+						<a elem="button" mods="minus" href="#"></a>
+						<div elem="number">0</div>
+						<a elem="button" mods="plus" href="#"></a>
+					</div>	
+				</div>	
+			</div>	
+		</div>	
+	</div>
+	<div elem="part" mods="form">
+		<form elem="form" action="#">
+			<div elem="form-header" >
+				<div elem="item-wrap" mods="receiving">
+					<div elem="title" >1. способ получения</div>
+					<label block="b-radio" >
+						<input type="radio" checked="" name="receiving" data-id="#delivery">
+						<div elem="block" ></div>
+						Доставка
+					</label>
+					<label block="b-radio" >
+						<input type="radio"  name="receiving" data-id="#pickup">
+						<div elem="block" ></div>
+						Самовывоз
+					</label>
+				</div>
+			</div>
+
+			<div elem="content"  id="delivery">
+				<div elem="item-wrap" >
+					<div elem="title" >2. адрес</div>
+					<div elem="item" ><input type="text" placeholder="Улица"></div>
+					<div elem="item" mods="3"><input type="text" placeholder="Дом"></div>
+					<div elem="item" mods="3"><input type="text" placeholder="Корп./стр."></div>
+					<div elem="item" mods="3"><input type="text" placeholder="Кв./офис"></div>
+					<div elem="item" mods="3"><input type="text" placeholder="Подъезд"></div>
+					<div elem="item" mods="3"><input type="text" placeholder="Этаж"></div>
+					<div elem="item" mods="3"><input type="text" placeholder="Домофон"></div>
+					<div elem="item" >
+						<textarea placeholder="Примечания к адресу" cols="30" rows="3"></textarea>
+					</div>
+				</div>	
+				<div elem="item-wrap" >
+					<div elem="title" >3. номер телефона</div>
+					<div elem="item" >
+						<input type="text" placeholder="+7 (000) 000-00-00">
+					</div>
+				</div>	
+				<div elem="item-wrap" >
+					<div elem="title" >4. способ оплаты</div>
+					<label block="b-radio" >
+						<input type="radio" name="payment">
+						<div elem="block" ></div>
+						Онлайн оплата на сайте
+					</label>
+					<label block="b-radio" >
+						<input type="radio"  name="payment">
+						<div elem="block" ></div>
+						Оплата курьеру по карте
+					</label>
+					<label block="b-radio" >
+						<input type="radio"  name="payment">
+						<div elem="block" ></div>
+						Оплата наличными
+					</label>
+				</div>	
+				<div elem="item-wrap" >
+					<div elem="title" >5. дополнительная информация</div>
+					<div elem="item" >
+						<textarea placeholder="Оставьте комментарий" cols="30" rows="3"></textarea>
+					</div>
+				</div>	
+			</div>	
+
+			<div elem="content" style="display: none;" id="pickup">
+				<div elem="item-wrap" >
+					<div elem="title" >2. пункт самовывоза</div>
+					<label block="b-radio" >
+						<input type="radio" name="pickup">
+						<div elem="block" ></div>
+						2-я Красноармейская улица
+					</label>
+					<label block="b-radio" >
+						<input type="radio"  name="pickup">
+						<div elem="block" ></div>
+						Проспект Просвещения, 99
+					</label>
+					<label block="b-radio" >
+						<input type="radio"  name="pickup">
+						<div elem="block" ></div>
+						Проспект Испытателей, 30
+					</label>
+					<label block="b-radio" >
+						<input type="radio"  name="pickup">
+						<div elem="block" ></div>
+						Проспект Девятого Января, 9к1
+					</label>
+				</div>
+				<div elem="item-wrap" >
+					<div elem="title" >3. датА и время доставки</div>
+					<div elem="item" mods="2">
+						<div elem="item-icon" >
+							<img src="img/calendar.svg" alt="">
+						</div>
+						<input type="text" placeholder="01 января">
+					</div>
+					<div elem="item" mods="2">
+						<select name="">
+							<option>12:00</option>
+							<option>13:00</option>
+							<option>14:00</option>
+							<option>15:00</option>
+							<option>16:00</option>
+						</select>
+					</div>
+				</div>	
+				<div elem="item-wrap" >
+					<div elem="title" >4. номер телефона</div>
+					<div elem="item" >
+						<input type="text" placeholder="+7 (000) 000-00-00">
+					</div>
+				</div>	
+				<div elem="item-wrap" >
+					<div elem="title" >5. способ оплаты</div>
+					<label block="b-radio" >
+						<input type="radio" name="payment">
+						<div elem="block" ></div>
+						Онлайн оплата на сайте
+					</label>
+					<label block="b-radio" >
+						<input type="radio"  name="payment">
+						<div elem="block" ></div>
+						Оплата курьеру по карте
+					</label>
+					<label block="b-radio" >
+						<input type="radio"  name="payment">
+						<div elem="block" ></div>
+						Оплата наличными
+					</label>
+				</div>	
+				<div elem="item-wrap" >
+					<div elem="title" >6. дополнительная информация</div>
+					<div elem="item" >
+						<textarea placeholder="Оставьте комментарий" cols="30" rows="3"></textarea>
+					</div>
+				</div>	
+			</div>
+
+			<div elem="form-footer" >
+				<button elem="button" class="btn3" type="submit">оплатить</button>
+				<div elem="note" >
+					Нажимая кнопку «Оплатить», я подтверждаю, <br>
+					что данные заказа верны, а также даю согласие <br>
+					с <a href="#">Политикой обработки персональных данных «Лаки-Лаки»</a>.
+				</div>
+			</div>	
+		</form>
+	</div>
+</div><!-- b-order -->
+
+<div class="remodal" data-remodal-id="extendedCode" data-remodal-options="hashTracking: true, closeOnOutsideClick: true">
+    <div data-remodal-action="close" class="remodal-close">{{ _icon('shape') }}</div>
+    <div class="remodal-title">введите промокод</div>
+    <div class="remodal-content">
+    	<form action="#">
+    		<input type="text" placeholder="Ваш промокод">
+    	</form>
+    </div>
+</div>

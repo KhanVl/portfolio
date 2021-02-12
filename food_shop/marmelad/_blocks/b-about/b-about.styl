@@ -1,0 +1,74 @@
+.aboutPage
+	margin-bottom 36px
+
+.b-about
+	font-size: 14px;
+	line-height: 1.5
+	color: #857F71;
+	&__content
+		margin-bottom 56px
+		
+		&:after 
+			content ''
+			display block
+			clear both
+		
+		
+	&__items
+		display flex
+		justify-content space-around
+		flex-wrap wrap 
+		
+	&__item	
+		text-align center
+		width 20.9%
+		padding-bottom 30px
+		
+	&__item-img
+		margin-bottom 9px	
+		
+	&__img
+		float right
+		margin 0 0 0 26px
+		img
+			border-radius 5px	
+		
+	p	
+		margin 0 0 17px
+		
+		&:last-child
+			margin 0	
+	a	
+		color #98B115
+		text-decoration underline
+		&:hover
+			text-decoration note
+			color #7E9411
+
+		
+	&__note	
+		font-weight: 500;
+		font-size: 15px;
+		line-height: 1.2
+		color: #857F71;
+		
+	@media (max-width 1024px)
+	
+		&__img
+			max-width 55%
+
+	@media (max-width 640px)
+		&__img 
+			float none
+			margin 0 0 28px
+			max-width none
+			img 
+				width 100%
+				
+		&__items
+			display block
+		
+		&__item 
+			width 100%
+			max-width 220px
+			margin 0 auto 

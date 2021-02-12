@@ -1,0 +1,353 @@
+html,
+body
+  margin 0
+  padding 0
+  font-size 15px
+  color #000000 
+  font-family 'Lato' , sans-serif;
+  background: #FBFBFB;
+
+html
+  min-height 100%
+  min-height 100vh
+
+.app
+  display flex
+  flex-direction column
+  height 100%
+  height 100vh
+  padding-top 135px
+  font-size: 15px;
+  line-height: 160%;
+  color: #1C1C1C;
+  
+  img 
+    max-width 100%
+    
+
+  &--office 
+    .app-header 
+      background: rgba(255, 255, 255, 0.13);
+      
+      &.is-fixed 
+        background: rgba(255, 255, 255, .9);
+  
+  &.home 
+    .app-footer
+      
+      &__container 
+        position relative
+        z-index 1
+
+          
+        &:after 
+          content ''
+          position absolute
+          z-index -1
+          height 100%
+          background #FBFBFB
+          left 416px
+          right 0
+          top 0
+          bottom 0
+          
+  
+
+  &__wrapper
+    display flex
+    flex-direction column
+    height 100%
+    height 100vh
+
+  &__content
+    flex 1 0 auto
+
+  &__main
+    flex 1
+    padding-top 50px
+    margin-bottom 150px
+    
+    @media screen and (max-width: 1024px) 
+      margin-bottom 50px
+      padding-top 0
+
+    p 
+      margin 0 0 50px  
+      
+    ul 
+      margin 0 0 50px
+      
+      
+ul 
+  list-style none 
+  padding 0 
+  margin 0
+
+.site-width 
+  max-width 1615px 
+  width 100%
+  margin-left auto
+  margin-right auto
+  padding-left 15px
+  padding-right 15px
+  
+ 
+
+h1 
+  font-size 48px
+  
+h2 
+  font-size 40px
+  
+h3 
+  font-size 30px
+  
+h4 
+  font-size 23px
+  
+@media screen and (max-width: 1024px)   
+
+  h1 
+    font-size 32px
+    
+  h2 
+    font-size 28px
+    
+  h3 
+    font-size 24px
+    
+  h4 
+    font-size 20px
+    
+
+a 
+  &:hover  
+    text-decoration none
+    
+.btn-1, 
+.btn-2,
+.btn-3
+  display inline-flex
+  justify-content center
+  align-items center
+  text-align center
+  font-size 18px
+  line-height 1.1
+  font-weight 500
+  border-radius 3px
+  text-decoration none 
+  border none 
+  transition .4s ease all
+  outline none  !important
+  border none 
+  
+  
+.btn-1,
+.btn-3 
+  color #ffffff 
+  font-weight 500
+  height 67px
+  padding 5px 38px
+  min-width 175px 
+  
+
+  
+
+ .btn-1 
+  background #0494CF
+  box-shadow 0px 8px 29px rgba(4, 148, 207, 0.2)
+  
+  &:hover 
+    color #ffffff
+    background #00ADF4
+  
+.btn-2 
+  padding 23px 62px 
+  color: #0494CF;
+  border: 1px solid #0494CF;
+  
+  &:hover 
+    color #fff
+    background: #00ADF4;
+    border-color #0494CF;
+    box-shadow: 0px 8px 29px rgba(4, 148, 207, 0.2);
+    
+.btn-3 
+  background: #E0E0E0;
+  color: #7A7A7A;
+  
+  &:hover 
+    background: #00ADF4;
+    color #fff
+  
+
+@media screen and (max-width: 1024px) 
+  
+  .btn-1
+    height 54px 
+
+.remodal 
+  border-radius 3px 
+  padding 60px 35px 35px
+  
+  .b-filter 
+    margin-bottom 0
+    
+  @media screen and (max-width: 640px) 
+    padding 40px 20px 20px
+    
+
+
+.remodal-close 
+  width 50px
+  height 50px
+  left auto 
+  right 0 
+  display none 
+  align-items center 
+  justify-content center 
+  text-align center 
+  background rgba(255,255,255,.5)
+  color #4094cf
+  z-index 2
+  
+  &:before 
+    width auto 
+    height auto 
+    position static
+    line-height 1
+    font-size 60px
+    
+.remodal-wrapper
+  padding 30px
+
+    
+  
+  @media screen and (max-width: 768px) 
+    padding 10px
+
+.remodal-title 
+   text-align center 
+   font-size 40px 
+   margin-bottom 40px
+   
+   @media screen and (max-width: 1024px) 
+    font-size 32px 
+
+[data-remodal-id="popup"]
+  max-width 1583px
+  padding 85px
+  text-align left
+  border-radius: 3px;
+
+
+  .b-form 
+    margin 0
+  
+  @media screen and (max-width: 1280px) 
+    max-width 768px
+    .b-form 
+      &__img 
+        display none 
+    
+      &__info 
+        width 100%
+      
+      &__button 
+          max-width 100%
+        .btn-1 
+          max-width 100%
+
+  @media screen and (max-width: 768px) 
+    padding 20px
+      
+
+@media screen and (max-width: 768px) 
+  .remodal-close 
+    display flex 
+
+
+.jq-selectbox__select {
+  padding: 0 20px 30px 0;
+  border-bottom 1px solid #C4C4C4;
+  font-size: 16px;
+  line-height: 19px;
+  color: #7A7A7A;
+  cursor pointer
+}
+
+.jq-selectbox__trigger-arrow 
+  &:before,
+  &:after 
+    content ''
+    display block 
+    position absolute 
+    right 0
+    top 9px
+    width 10px
+    height 2px
+    border-radius 2px 
+    background: #7A7A7A;
+    transition .4s ease all 
+  
+  &:before 
+    transform rotate(45deg)
+    margin-right 6px
+    
+
+  &:after 
+    transform rotate(-45deg)
+
+
+.jq-selectbox.opened
+  .jq-selectbox__trigger-arrow 
+    &:before 
+      transform rotate(-45deg)
+
+    &:after 
+      transform rotate(45deg)
+
+.jq-selectbox.disabled .jq-selectbox__select {
+  border-color: #CCC;
+  background: #F5F5F5;
+  box-shadow: none;
+  color: #888;
+}
+.jq-selectbox__select-text {
+  display: block;
+  width: 100%;
+}
+
+
+
+.jq-selectbox__dropdown {
+  width: auto !important
+  position absolute 
+  left 0 
+  right 0 
+  padding 10px 0
+  margin: -3px 0 0;
+  background: #FFFFFF;
+  border: 1px solid #F0F0F0;
+  box-sizing: border-box;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.04);
+  border-radius: 3px;
+}
+
+.jq-selectbox li {
+  padding: 10px 
+  font-size: 16px;
+  line-height: 19px;
+  color: #7A7A7A;
+  transition .4s ease all
+  cursor pointer
+}
+.jq-selectbox li.selected,
+.jq-selectbox li:hover {
+  color: #0494CF;
+}
+
+
+.b-white
+  background #fff
+  padding 1px 0

@@ -1,0 +1,31 @@
+= yaml =
+pageTitle: Магазины
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="#">Магазины</a>
+	</div>
+	<h1>
+		Магазины
+	</h1>
+	<h2>Наши адреса:</h2>
+	
+
+	{% include 'b-shops.html' %}
+
+{% endblock %}

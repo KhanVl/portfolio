@@ -1,0 +1,39 @@
+.b-note 
+	padding-bottom 60px
+	margin-bottom 60px
+	border-bottom 1px solid #E0E0E0
+	
+	&__content 
+		
+		&:after 
+			content ''
+			display block 
+			clear both
+		
+	
+	&__image 
+		display block
+		float right
+		width 47.85%
+		margin-left 33px 
+		margin-bottom 20px
+		background: #FFFFFF;
+		border: 1px solid #E4E4E4;
+		box-sizing: border-box;
+		border-radius: 3px;
+		padding 48px 
+		text-align center 
+	
+
+	@media screen and (max-width: 1024px) 
+		padding-bottom 10px
+	
+		&__image 
+			padding 10px
+	
+	@media screen and (max-width: 480px) 
+		
+		&__image 
+			float none
+			width 100%
+			margin-left 0

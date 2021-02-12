@@ -1,0 +1,101 @@
+<div block="b-calc">
+	<div elem="content" class="site-width">
+		<div elem="part" >
+			<div elem="part-inner">
+				<div elem="title">Калькулятор <br>инвестора и заемщика</div>
+				<div elem="tabs">
+					<ul elem="list">
+						<li><a href="#tab1">Калькулятор инвестора</a></li>
+						<li><a href="#tab2">Калькулятор заемщика</a></li>
+					</ul>
+					<div elem="tab" id="tab1">
+				
+						<div block="s-calc">
+							<div elem="items">
+								<div elem="item">
+									<div elem="title">Сумма инвестиций</div>
+									<div elem="part" mods="left">
+										<div class="range1 js-invest-summ" elem="range" data-min="1000" data-max="1000000"></div>
+									</div>
+									<div elem="part" mods="right">
+										<div elem="sum" class="b-index i-invest" data-text="₽">19 000 </div>
+										<div elem="sum-title">Процентный доход</div>
+									</div>
+								</div>
+								<div elem="item">
+									<div elem="title">Срок месяцев</div>
+									<div elem="part" mods="left">
+										<div class="range2 js-invest-time" elem="range" data-min="1" data-max="24"></div>
+									</div>
+									<div elem="part" mods="right">
+										<div elem="sum" class="b-index i-losses" data-text="₽">3 000 </div>
+										<div elem="sum-title">Ожидаемые потери</div>
+									</div>
+								</div>
+								<div elem="item">
+									<div elem="title"></div>
+									<div elem="part" mods="left">
+										<label block="b-radio">
+											<input type="radio" name="calc1" checked="" id="balance">
+											<span elem="block"></span>
+											Сбалансированная стратегия (заёмщики с рейтингом А, В, С)
+										</label>
+										<label block="b-radio">
+											<input type="radio" name="calc1" id="conservative">
+											<span elem="block"></span>
+											Консервативная стратегия (заёмщики с рейтингом А, В)
+										</label>
+									</div>
+									<div elem="part" mods="right">
+										<div elem="sum" class="b-index i-restrained" data-text="₽">2 470 </div>
+										<div elem="sum-title">НДФЛ удержанный</div>
+									</div>
+								</div>
+							</div>
+							<div elem="info">
+								<div elem="info-header">
+									<div elem="big" class="b-index" data-text="%">18,7 </div>
+									<div elem="separator"></div>
+									<div elem="small" class="b-index" data-text="₽">187 050 </div>
+								</div>
+								<a elem="button" href="#" class="btn btn--white">Начать инвестирование</a>
+							</div>
+						</div>
+					
+					</div>
+					<div elem="tab" id="tab2">
+						<div block="s-calc" mods="z">
+							<div elem="items">
+								<div elem="item">
+									<div elem="title">Сумма займа</div>
+									<div elem="part" mods="left">
+										<div class="range3 js-borrower-summ" elem="range" data-min="1" data-max="5"></div>
+									</div>
+								</div>
+								<div elem="item">
+									<div elem="title">Срок займа</div>
+									<div elem="part" mods="left">
+										<div class="range4 js-borrower-time" elem="range" data-min="3" data-max="9"></div>
+									</div>
+								</div>
+							</div>
+							<div elem="info">
+								<div elem="info-header">
+									<div elem="middle"><span class="b-index b-monthly" data-text="₽">9 583 </span> <div elem="middle-text">Ежемесячный платеж</div></div>
+									<div elem="separator"></div>
+									<div elem="middle"><span class="b-index b-rate" data-text="%">15</span> <div elem="middle-text">Ставка</div></div>
+									<div elem="separator"></div>
+									<div elem="middle"><span class="b-index b-overpayment" data-text="₽">15 000 </span> <div elem="middle-text">Сумма переплаты</div></div>
+								</div>
+								<a elem="button" href="#" class="btn btn--white">Получить финансирование</a>
+								<div elem="text">Предварительный расчет для ставки 15%. Итоговая ставка будет назначена <br>после рассмотрения заявки</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div elem="image" style="background-image: url(img/pic3.gif);">
+		</div>
+	</div>
+</div>

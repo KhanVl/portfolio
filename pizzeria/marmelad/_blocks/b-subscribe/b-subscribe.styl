@@ -1,0 +1,113 @@
+.b-subscribe
+	flex none 
+	background #F5F5F5
+	padding-top 30px
+	
+	
+	&__title 
+		font-weight 600
+		font-size 16px
+		line-height 24px
+		text-align center
+		letter-spacing 0.05em
+		text-transform uppercase
+		color #000000
+		padding-bottom 30px
+		
+	.list 
+		padding-bottom 45px
+		
+	form 
+		width 290px
+		margin 0 auto 20px
+		border 1px solid #CFCFCF
+		border-radius 5px
+		display flex 
+		
+	input 
+		border none 
+		outline none 
+		flex 1
+		padding 0 18px
+		background none 
+		font-weight: 500;
+		font-size: 14px;
+		line-height: 14px;
+	&__button 
+		padding 0
+		height 50px
+		width 50px
+		border-radius 0 5px 5px 0
+		
+	&__text
+		font-weight 500
+		font-size 12px
+		line-height 1.58
+		color #848484
+		text-align center
+		padding-bottom 60px
+		max-width 570px
+		width 100%
+		margin 0 auto 
+		
+	span
+		text-decoration underline
+	
+	.b-social
+		margin-bottom 60px
+
+
+	&--light
+		margin-bottom 0
+		background-color transparent
+		
+
+		.b-subscribe__title
+			color inherit 
+			text-align: left 
+			font-size 14px
+			text-transform inherit 
+			padding-bottom 20px
+			line-height 1
+			
+		.b-subscribe__text 
+			text-align: left 
+			padding-bottom 30px
+			
+		
+		input
+			color: #777777
+			
+		::-webkit-input-placeholder
+			color : #777
+		:-moz-placeholder
+			color : #777
+		/* FF 4-18 */
+		::-moz-placeholder
+			color : #777
+		/* FF 19+ */
+		:-ms-input-placeholder
+			color : #777
+		
+		form 
+			border-color #777
+			margin 0 0 15px 
+			width auto
+		
+		.b-social
+			margin 0
+			&__list 
+				padding 0
+				justify-content flex-start
+	
+	@media screen and (max-width: 1024px) 
+	
+		&--light
+			.b-subscribe__title,				
+			.b-subscribe__text 
+				text-align center
+			
+			.b-social
+				&__list
+					justify-content center 
+				

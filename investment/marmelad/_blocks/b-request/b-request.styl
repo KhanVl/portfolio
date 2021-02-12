@@ -1,0 +1,98 @@
+.b-request
+	flex none
+	background-color #fff
+	&__inner
+		background linear-gradient(0deg, #00111B, #00111B), linear-gradient(0deg, #252D39, #252D39), #43536A;
+		color #fff
+		font-family 'ProximaNova'
+		font-style normal
+		font-weight normal
+		padding-top 88px
+		
+	&__title
+		margin 0 auto
+		max-width 840px
+		font-size 48px
+		line-height 1.29
+		text-align center
+		margin-bottom 48px
+		
+	&__form
+		display flex
+		flex-wrap wrap 
+		justify-content space-around
+		margin 0 auto
+		max-width 840px
+		padding-bottom 81px
+	
+	&__item 
+		width 47.6%
+		margin-bottom 48px
+		
+		
+	input
+		font-size 16px
+		color  #000000
+		width 100%
+		height 50px
+		padding 5px 30px
+		border 1px solid #AECCDD
+		
+	button
+		font-size 18px
+		color #fff
+		background-color #850986
+		border 1px solid #850986
+		height 66px
+		width 29.53%
+		border-radius 10px
+		
+	&__consent
+		font-size 16px
+		color: #5C5C5C
+		background linear-gradient(0deg, #04060A, #04060A), #43536A;
+		padding 34px 20px 37px 20px
+		text-align center
+		
+		span 
+			text-decoration underline
+			
+
+
+	@media( max-width 1024px)
+		.site-width
+			max-width none
+			padding 0
+			
+		&__inner 
+			padding-top 60px
+		&__title
+			padding-top 60px
+		&__button
+			padding-bottom 50px
+			
+	@media( max-width 768px)
+		&__inner
+			padding-top 0
+		&__title
+			font-size 33px
+		&__item
+			width 100%
+			margin-bottom 30px
+			
+		&__title,
+		&__form
+			padding-left 20px
+			padding-right 20px 
+			max-width 480px
+			margin-left auto
+			margin-right auto
+		button
+			width 100%
+			
+	@media( max-width 480px)
+		&__form
+			padding-bottom 50px
+	
+
+				

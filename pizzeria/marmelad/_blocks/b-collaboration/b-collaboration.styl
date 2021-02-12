@@ -1,0 +1,84 @@
+.b-collaboration
+	flex none 
+	padding-bottom 59px
+	padding-top 100px
+	
+
+	&__title
+		font-weight 600
+		font-size 16px
+		line-height 1.5
+		text-align center
+		letter-spacing 0.05em
+		text-transform uppercase
+		padding-bottom 40px
+		
+	&__items 
+		display flex 
+		justify-content center
+		padding-bottom 41px
+		
+	&__item 
+		display flex 
+		margin-right 25px
+		margin-left 12px
+		
+		&-icon 
+			width 32px
+			margin-right 14px
+			
+		&-text 
+			max-width 427px
+			width 100%
+			padding-top 2px
+			font-weight 500
+			font-size 16px
+			line-height 1.5
+			color #000000
+			
+	&__description 
+		font-weight 500
+		font-size 16px
+		line-height 24px
+		text-align center
+		color #000000
+		padding-bottom 38px
+		
+	&__button 
+		border 1px solid #EBEBEB
+		box-sizing border-box
+		border-radius 35px
+		display flex 
+		margin 0 auto
+		justify-content center
+		width 110px
+		padding 8px 17px
+		transition .4s ease all
+		a 
+			color #000
+			font-weight 500
+			font-size 12px
+			line-height 1
+			text-align center
+		&:hover 
+			background #EBEBEB
+			
+
+	@media (max-width 1024px)
+		&__item 
+			width 100%
+			display flex 
+			justify-content center
+			padding-bottom 25px
+			margin-left 0
+			margin-right 0
+
+		&__item-text 
+			font-size 14px
+			
+		&__items 
+			flex-direction column
+			
+
+
+			

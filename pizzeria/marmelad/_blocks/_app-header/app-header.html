@@ -1,0 +1,169 @@
+<header block="app-header">
+    <a elem="button" href="#" mods="menu" class="btn js-column" data-type="menu">
+    	{{ _icon('menu') }}
+    	МЕНЮ
+    </a>
+    <a elem="logo" href="#">
+    	<img src="img/logo.svg" alt="">
+    </a>
+    <div elem="content">
+    	<div elem="phone">
+    		{{ _icon('phone') }}
+    		<a href="tel:+78126550077">+7 (812) 655-00-77</a>
+    		БЕСПЛАТНАЯ ДОСТАВКА*
+    	</div>
+    	<div elem="time">
+    		{{ _icon('time') }}
+    		9:00-00:00 <br>
+			9:00-2:00 (ПТ-СБ)
+    	</div>
+    	<nav elem="menu">
+    		<ul>
+    			<li><a href="#">Каталог</a></li>
+    			<li><a href="#">Акции</a></li>
+    			<li><a href="#">Доставка</a></li>
+    			<li><a href="#">О нас</a></li>
+    			<li><a href="#">Контакты</a></li>
+    		</ul>
+    	</nav>
+    	<a elem="button-search" href="#" class="is-search">
+    		<img src="img/search.svg" alt="">
+    	</a>
+    	<form elem="form" action="#">
+    		<input type="text" placeholder="введите запрос">
+    		<button elem="form-button" type="submit">
+    			<img src="img/search.svg" alt="">
+    		</button>
+    		<a elem="form-button" href="#" class="is-search">
+    			{{ _icon('close') }}
+    		</a>
+    	</form>
+    </div>	
+    <a elem="cabinet" href="#">
+    	Войти
+    	{{ _icon('user') }}
+    </a>
+    <a elem="button" href="#" mods="cart" class="btn js-column" data-type="cart">
+    	КОРЗИНА
+    	{{ _icon('cart') }}
+    	{{ _icon('menu') }}
+    </a>
+</header><!-- b:app-header -->
+<nav block="b-column" mods="menu">
+	<div elem="header">
+		<a elem="button" href="#" class="btn js-column" data-type="menu">
+			{{ _icon('close') }}
+			МЕНЮ
+		</a>
+		<a elem="logo" href="#">
+			<img src="img/logo.svg" alt="">
+		</a>
+	</div>
+	<div elem="content">
+		<!-- меню сайта вставляется через js -->
+		<ul>
+			<li><a href="#">Пицца и фокачча</a></li>
+			<li><a href="#">Комбо-наборы</a></li>
+			<li><a href="#">Суши и роллы</a></li>
+			<li><a href="#">Горячие блюда</a></li>
+			<li><a href="#">Салаты</a></li>
+			<li><a href="#">Десерты</a></li>
+			<li><a href="#">Напитки</a></li>
+		</ul>
+	</div>
+</nav>	
+
+<nav block="b-column" mods="cart">
+	<div elem="header">
+		<a elem="cabinet" href="#">
+			Войти
+	    	{{ _icon('user') }}
+		</a>
+		<a elem="button" href="#" class="btn js-column" data-type="cart">
+			КОРЗИНА
+			{{ _icon('close') }}
+		</a>
+	</div>
+	<div elem="content">
+		<div block="c-cart">
+			<div elem="title">ваш заказ</div>
+			<div elem="item">
+				<div elem="header">
+					<div elem="item-title">Пармеджано</div>
+					<div block="b-amount">
+						<a elem="button" mods="minus" href="#"></a>
+						<div elem="number">1</div>
+						<a elem="button" mods="plus" href="#"></a>
+					</div>	
+				</div>
+				<div elem="part" mods="param">
+					<div elem="part-left">
+						<div elem="param">+ Шампиноны</div>
+					</div>
+					<div elem="part-right">
+						<div elem="add">69 ₽</div>
+						<div block="b-amount" mods="light">
+							<a elem="button" mods="minus" href="#"></a>
+							<div elem="number">1</div>
+							<a elem="button" mods="plus" href="#"></a>
+						</div>	
+					</div>
+				</div>		
+				<div elem="part">
+					<div elem="part-left">
+						500 гр, 22 см
+					</div>
+					<div elem="part-right">
+						315 ₽
+					</div>
+				</div>	
+				<div elem="edit">
+					<a href="#" clasS="btn2">Редактировать блюдо</a>
+				</div>		
+			</div>	
+			<div elem="item">
+				<div elem="header">
+					<div elem="item-title">С говядиной и халапенью</div>
+					<div block="b-amount">
+						<a elem="button" mods="minus" href="#"></a>
+						<div elem="number">1</div>
+						<a elem="button" mods="plus" href="#"></a>
+					</div>	
+				</div>
+				<div elem="part">
+					<div elem="part-left">
+						500 гр, 22 см
+					</div>
+					<div elem="part-right">
+						315 ₽
+					</div>
+				</div>	
+				<div elem="edit">
+					<a href="#" clasS="btn2">Редактировать блюдо</a>
+				</div>		
+			</div>	
+			<div elem="item">
+				<div elem="header">
+					<div elem="item-title">
+						<img src="img/cutlery.svg" alt="">
+						Столовые приборы
+					</div>
+					<div block="b-amount">
+						<a elem="button" mods="minus" href="#"></a>
+						<div elem="number">0</div>
+						<a elem="button" mods="plus" href="#"></a>
+					</div>	
+				</div>	
+			</div>	
+			<div elem="summ">
+				сумма заказа – <span elem="summ-price">1 500</span> ₽
+			</div>
+			<div elem="footer">
+				<div elem="code">
+					<a href="#extendedCode">Есть промокод?</a>
+				</div>
+				<a elem="button" class="btn3" href="#">ОФОРМИТЬ заказ</a>
+			</div>
+		</div>	
+	</div>
+</nav>	

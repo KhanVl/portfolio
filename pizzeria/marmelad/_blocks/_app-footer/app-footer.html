@@ -1,0 +1,67 @@
+<footer block="app-footer">
+	<div elem="content" class="site-width">
+		<div elem="contacts" >
+			<div elem="contacts-text">Бесплатная доставка <br>во все районы СПБ</div>
+			<div elem="links">
+				<a href="tel:+78126550077" elem="phone">+7 (812) 655-00-77</a>
+				<a href="#">заказать звонок</a>
+			</div>
+			<div elem="time">
+				{{ _icon('time') }}
+				9:00-00:00 <br>
+				9:00-2:00 (ПТ-СБ)
+			</div>
+		</div>
+		<nav elem="list">
+			<ul>
+				<li><a href="#">Каталог</a></li>
+				<li><a href="#">Акции</a></li>
+				<li><a href="#">Доставка</a></li>
+				<li><a href="#">О нас</a></li>
+				<li><a href="#">Работа в ЛАКИ ЛАКИ</a></li>
+				<li><a href="#">Отзывы</a></li>
+				<li><a href="#">Блог</a></li>
+				<li><a href="#">Партнерам</a></li>
+				<li><a href="#">Контакты</a></li>
+			</ul>
+		</nav>
+		<div elem="social">
+			{% set footer = true %}
+			{% include 'b-subscribe.html' %}
+		</div>
+		<div elem="part">
+			<div elem="part-title">Способы оплаты</div>
+			<div elem="payment">
+				<div elem="part-image">
+					<img src="img/pay1.svg" alt="">
+				</div>
+				<div elem="part-image">
+					<img src="img/pay2.svg" alt="">
+				</div>
+			</div>
+			<div elem="part-title">Способы оплаты</div>
+			<div elem="part-list">
+				<div elem="part-item">
+					<div elem="part-image">
+						<img src="img/qr.svg" alt="">
+					</div>
+					<div elem="part-text">Get it on <br>Google Play</div>
+				</div>
+				<div elem="part-item">
+					<div elem="part-image">
+						<img src="img/qr.svg" alt="">
+					</div>
+					<div elem="part-text">Download <br>on the App Store</div>
+				</div>
+			</div>
+			<div elem="part-list">
+				<div elem="part-item">
+					<div elem="part-text">© 2019, ИП Келль С.Н., <br>ИНН 780150903026</div>
+				</div>
+				<div elem="part-item">
+					<div elem="part-text">Дизайн сайта – Prohorov.net <br>Разработка – <a href="https://dolinger-web.ru/" target="_blank">Dolinger.web</a></div>
+				</div>
+			</div>
+		</div>	
+	</div>
+</footer><!-- b:app-footer -->

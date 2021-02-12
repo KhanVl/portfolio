@@ -1,0 +1,78 @@
+.b-slider
+	position relative
+	background: #333333;
+	box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.05);
+	border-radius: 10px;
+	z-index 1
+	padding 30px 30px 20px
+	margin-bottom 30px
+	margin-top 50px
+	
+	&:before 
+		content ''
+		display block
+		position absolute
+		left 0
+		top 0
+		right 0
+		bottom 0
+		z-index -1
+		background: linear-gradient(180deg, rgba(225, 91, 16, 0) 0%, #E15B10 100%);
+		opacity: 0.4;
+		border-radius: 10px;
+	
+	.tns-controls
+		display none
+	
+	&__thumbnails
+		display: flex 
+		flex-wrap wrap
+		padding 20px 0 0
+		margin 0 -20px 0 0
+		list-style none
+		
+		li 
+			width 69px
+			height 69px
+			margin-bottom 10px	
+			margin-right 10px
+			border-radius 5px 
+			background-size cover
+			background-position: 50% 50%
+			cursor pointer
+			background-repeat no-repeat
+			transition .4s ease all
+			
+			&.tns-nav-active
+				opacity: 0.5;
+	
+	&__block 
+		display: flex 
+		
+		&-item
+			display flex !important
+			align-items center 
+			justify-content center 
+			font-size 0
+			background-size cover
+			background-position: 50% 0
+			background-repeat no-repeat
+			position relative
+			border-radius 5px
+			z-index 1
+			
+			&:before 
+				content ''
+				display block
+				position absolute
+				left 0
+				top 0
+				right 0
+				bottom 0
+				z-index -1
+				background: inherit
+				border-radius 5px
+				filter: blur(45px);
+			
+			img 
+				max-height 100%

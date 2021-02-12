@@ -1,0 +1,31 @@
+<div block="b-first" id="first">
+	<div elem="content" class="site-width">
+		<h1 elem="title">
+			Верните деньги <span>за лечение</span>
+		</h1>
+		<div elem="items">
+			<div elem="item">
+				{{ _icon('ok') }}
+				Если Вам отказали
+				в бесплатном лечении
+				в поликлинике.
+			</div>
+			<div elem="item">
+				{{ _icon('ok') }}
+				Если Вам пришлось
+				заплатить за медицинские
+				услуги.
+			</div>
+		</div>	
+		<div elem="form">
+			{% include 'b-form.html' %}
+		</div>
+		<div elem="bottom">
+			<a href="#" elem="button">
+				{{ _icon('scroll') }}
+				УЗНАТЬ ПОДРОБНЕЕ
+			</a>
+		</div>
+		<div elem="bg"></div>
+	</div>
+</div><!-- b-first -->

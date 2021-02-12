@@ -1,0 +1,330 @@
+.app-footer
+	flex none
+	padding 120px 0 0
+	
+	
+	&__middle
+		margin-top 36px
+	
+	&__map
+		position relative	
+	
+	&__map-block-wrap
+		height 800px
+		
+	&__map-popup-wrap
+		pointer-events none
+		position absolute
+		top 50%
+		left 50%
+		transform translate(-50%,-50%)
+		
+	&__map-popup
+		pointer-events auto
+		width 472px
+		margin-left auto
+		background-color #000
+		padding 60px 55px 75px 60px
+		color #fff
+		
+	&__map-popup-title
+		font-size 20px
+		line-height 1.5
+		font-weight 700
+		
+	&__map-popup-text
+		margin-top 8px
+		font-weight 600
+		font-size 16px
+		line-height 1.6
+		
+	&__map-popup-mid
+		margin-top 24px
+		display flex
+		
+	&__map-popup-mid-layout
+		flex 1 1 auto
+		
+		&--button
+			flex 0 0 184px
+			padding-top 20px
+			
+	&__map-popup-phones
+		margin-top 8px
+		
+		a
+			font-size 16px
+			line-height 1.6
+			font-weight 600
+			color #fff
+			text-decoration none
+			display block
+			
+	&__map-popup-bot
+		margin-top 24px
+		
+	&__map-popup-email
+		margin-top 10px
+		a
+			font-size 16px
+			line-height 1.6
+			font-weight 600
+			color #fff
+			text-decoration none
+			display block
+			
+	&__bottom
+		background-color #000
+		padding 52px 0 75px
+		
+	&__bottom-inner
+		max-width 1350px
+		display: flex 
+		
+	&__part 
+		
+		&-top 
+			display: flex 
+			justify-content space-between
+			align-items center
+			margin-bottom 60px
+		
+		a 
+			color #fff
+			text-decoration none
+			
+			&:hover 
+				text-decoration underline
+		
+		&--left 
+			flex 1
+		&--right 
+			width 600px
+			border-left 1px solid #1F1F1F
+			padding-left 125px
+			margin-left 125px
+			display: flex 
+			flex-direction column 
+	
+	&__list 
+		padding 0
+		margin auto -50px auto 0
+		list-style none
+		line-height 1
+		
+		li 
+			width 48%
+			margin: 16px 0
+			display inline-block
+			vertical-align top
+			
+
+		a 
+			font-weight: 800
+			font-size: 16px
+	
+	&__contacts 		
+		flex 1
+		a 
+			display flex 
+			align-items center 
+			margin 8px 0
+			font-size: 18px
+			
+		.svg-icon 
+			width 18px
+			height 18px
+			margin-right 16px
+			
+			
+		
+	&__bottom-top
+		display flex
+		align-items center
+		justify-content space-between
+		
+	&__logo
+		text-decoration none
+		flex 0 0 216px
+		width 216px
+		font-size 0
+		
+		a
+			text-decoration none
+			display block
+		
+			svg
+				max-width 100%
+				
+	&__socials
+		display flex
+		margin-right 60px
+		
+	&__socials-item
+		font-size 0
+		flex 0 0 32px
+		margin-right 32px
+		text-decoration none
+		
+		img
+			max-width 100%
+		
+		&:last-child
+			margin-right 0
+			
+	&__bottom-privacy
+		margin-top 64px
+		
+	&__privacy
+		font-size 14px
+		color #fafafa
+		line-height 1.6
+		font-weight 600
+		
+		p:first-child 
+			margin-top 0
+		
+	&__bottom-links
+		display flex
+		align-items flex-end
+		
+	&__bottom-links-layout
+		margin-top 60px	
+		margin-left auto		
+		margin-right 40px
+
+
+
+	&__privacy-links
+		display flex
+		a
+			font-size 14px
+			font-weight 700
+			line-height 1.6
+			color #fff
+			margin-right 75px
+			display block
+			text-decoration none
+			
+			&:last-child
+				margin-right 0
+			
+			&:hover 
+				text-decoration underline
+			
+	&__web-copy
+		font-size 0
+		
+		a
+			display block
+			text-decoration none
+			
+			img
+				max-width 100%
+
+@media all and (max-width: 1366px)
+	.app-footer
+		
+		&__map-popup-wrap
+			
+			&.container
+				max-width 100%
+		
+		&__map-block-wrap
+			height 600px
+			
+		&__privacy-links
+			a
+				margin-right 20px
+	
+	.app-footer
+		&__bottom-inner
+			display block
+		
+		&__part 
+			width 100%
+			
+			&--right 
+				padding 60px 0 0
+				margin 0
+				border none 
+				justify-content space-between
+				flex-direction row 
+				align-items center 
+			
+			&-top 
+				flex 1
+				margin 0
+				
+				&:after 
+					content ''
+					display block
+		
+		&__contacts
+			flex none
+				
+				
+		&__list 
+			display none
+		
+
+	.app-footer__bottom-links-layout
+		margin 0
+	
+	.app-footer__socials
+		margin 0
+		
+@media all and (max-width: 750px)
+	.app-footer
+		
+		&__map-popup-wrap
+			display none
+			
+		&__map-block-wrap
+			height 400px
+			
+		&__socials
+			margin-right 0
+			
+		&__privacy-links
+			flex-direction column
+			
+			a
+				margin 0 0 10px 0
+		
+		&__part 
+			&--right,
+			&-top 
+				padding 0
+				flex-direction column
+				
+				> * 
+					margin-top 20px				
+		
+@media all and (max-width: 600px)
+	.app-footer
+		padding 60px 0 0
+		
+		&__bottom
+			padding 20px 0 40px
+		
+		&__logo
+			flex 0 0 150px
+			
+		&__bottom-links
+			flex-direction column
+			align-items center
+			text-align center
+			
+		&__bottom-links-layout
+			flex 1 1 auto
+
+@media all and (max-width: 480px)
+	.app-footer
+		
+		&__logo
+			flex 0 0 130px
+		
+		&__socials-item
+			margin-right 10px
+			flex 0 0 35px

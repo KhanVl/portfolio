@@ -1,0 +1,92 @@
+= yaml =
+pageTitle: coop1
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+<div block="b-path"><a href="/static/">Главная</a> — Сотрудничество</div><!-- /b-path -->
+<div block="b-topMenu">
+	<nav elem="inner">
+		 <ul>
+		 	<li><a class="active"href="/static/coop1.html">Сотрудничество</a></li>
+		 	<li><a href="/static/coop3.html">Дистрибьюторам</a></li>
+		 	<li><a href="/static/coop2.html">Карьера</a></li>
+		 </ul> 
+	</nav><!-- <= inner --> 
+</div><!-- b-topMenu -->
+
+<div block="topSlider">
+	<div elem="inner" >
+		<div elem="slider">
+			<div elem="item" style="background: url(img/slider2.jpg);">
+				<div elem="info">
+					<div elem="text">профессионализм и ответственность к своему делу</div><!-- <= text -->
+				</div><!-- <= info -->
+			</div><!-- <= item -->
+		</div><!-- <= slider -->
+	</div><!-- <= inner -->
+</div><!-- topSlider -->
+
+<div block="manufacture">
+	<div elem="inner">
+		<div elem="content">
+			<div elem="text">
+				<h1>сотрудничество</h1>
+				<div elem="anonce">
+					<p>Компания «Агробиопром» предлагает торговым ветеринарным компаниям сотрудничество на взаимовыгодных условиях.Ищете надёжного партнера? Приглашаем вас к сотрудничеству!</p>
+				</div><!-- <= anonce -->
+				<div block="b-info">
+					<div elem="content" >
+						<div elem="items" >
+							<div elem="item" mods="full">
+								<div elem="image" >
+									<img src="img/hands.png" alt="">
+								</div>
+								<div elem="text">
+									<P><span>Контактное лицо ФИО</span></P>
+									<P><span>Тел.:</span> <a href="tel:+74951234567">+7 (495) 123-45-67</a></P>
+									<P><span>E-mail:</span> <a href="mailto:primer@agrobioprom.ru">primer@agrobioprom.ru</a></P>
+								</div>
+							</div>
+						</div>	
+					</div>
+				</div><!-- b-info -->
+			</div><!-- <= text -->
+			<div elem="items">
+				<div class="h1">МЫ ПРЕДЛАЕМ</div>
+				<div elem="items-block" >
+					<div elem="item">
+						<div elem="item-img"><img src="img/coop1.png" alt=""></div><!-- <= item-img -->
+						<div elem="item-title">Высокое качество производимой продукции</div><!-- <= item-title -->
+					</div><!-- <= item -->
+					<div elem="item">
+						<div elem="item-img"><img src="img/coop2.png" alt=""></div><!-- <= item-img -->
+						<div elem="item-title">Эффективные востребованные препараты</div><!-- <= item-title -->
+					</div><!-- <= item -->
+					<div elem="item">
+						<div elem="item-img"><img src="img/coop3.png" alt=""></div><!-- <= item-img -->
+						<div elem="item-title">Персональные коммерческие условия</div><!-- <= item-title -->
+					</div><!-- <= item -->
+				</div>
+			</div><!-- <= items -->
+		</div><!-- <= content -->
+	</div><!-- <= inner -->
+</div><!-- manufacture -->
+	
+
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

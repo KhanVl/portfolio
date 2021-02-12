@@ -1,0 +1,40 @@
+{% if footer == true %}
+<div block="b-subscribe" mods="light">
+	<div elem="inner">
+		<div elem="title">Подпишитесь на рассылку</div>
+		<form action="#" elem="form">
+			<input type="text" placeholder="E-mail">
+			<button elem="button" class="btn btn--1" type="submit"><img src="img/arrow.svg"></button>
+		</form>
+		<div elem="text">Подписываясь на рассылку, вы соглашаетесь <br>
+		<span>с Политикой обработки персональных данных «ЛАКИ ЛАКИ»</span></div>
+		<div block="b-social">
+			<div elem="list">
+				<a href="#"><img src="img/vk.svg"></a>
+				<a href="#"><img src="img/fb.svg"></a>
+				<a href="#"><img src="img/inst.svg"></a>
+			</div>
+		</div>
+	</div>
+</div><!-- b-subscribe -->
+{% else %}
+<div block="b-subscribe">
+	<div elem="inner" class="site-width">
+		<div block="b-social">
+			<div elem="title">хотите всегда быть в курсе <br> наших акций и новостей?</div>
+			<div elem="list">
+				<a href="#"><img src="img/vk.svg"></a>
+				<a href="#"><img src="img/fb.svg"></a>
+				<a href="#"><img src="img/inst.svg"></a>
+			</div>
+		</div>
+		<div elem="title">Подпишитесь на рассылку</div>
+		<form action="#" elem="form">
+			<input type="text" placeholder="E-mail">
+			<button elem="button" class="btn btn--1" type="submit"><img src="img/arrow.svg"></button>
+		</form>
+		<div elem="text">Подписываясь на рассылку, вы соглашаетесь <br>
+		<span>с Политикой обработки персональных данных «ЛАКИ ЛАКИ»</span></div>
+	</div>
+</div><!-- b-subscribe -->
+{% endif  %}

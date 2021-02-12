@@ -1,0 +1,144 @@
+.app-footer
+    flex none
+    background: rgb(0,91,57);
+    background: linear-gradient(0deg, rgba(0,91,57,1) 0%, rgba(0,154,68,1) 100%);
+    padding 50px 0 59px
+    position relative
+    z-index 1
+    
+    &:before 
+        content ''
+        display block
+        position absolute
+        left 0
+        top 0
+        right 0
+        bottom 0
+        z-index -1
+        background: url(../img/footbg.png) 50% 0 repeat-x
+    
+    &__logo
+        display inline-block
+        margin-bottom 31px
+        img 
+            max-width 400px
+    &__info
+        display:flex;
+        justify-content space-between
+    &__address
+        margin-bottom: 14px;
+    &__workTime
+        margin-bottom 17px
+    &__address,
+    &__workTime
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.4;
+        span 
+            color: #91cb63;
+    &__phones
+        display:flex;
+        flex-direction: column;
+        align-items flex-start
+    &__phone
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 22px;
+        text-decoration: underline;
+        display inline-block
+        letter-spacing: 0.6px;
+        &:hover
+            color #fff
+            text-decoration none
+    &__copyright
+        margin-top 5px
+        color: #b1dd6b;
+        font-size: 10px;
+        font-weight: 400;
+        line-height: 24px;
+    &__botMenu
+        flex: 1 0 auto;
+        margin-left 126px
+        ul
+            list-style-type none
+            padding 0
+            margin 0
+            display:flex;
+            justify-content space-between
+            li
+                padding-left 10px
+                a
+                    color: #ffffff;
+                    font-size: 14px;
+                    font-weight: 700;
+                    text-transform: uppercase;
+                    line-height 1.2
+                    white-space nowrap
+                ul
+                    display:flex;
+                    flex-direction: column;
+                    margin-top 7px
+                    li
+                        padding 3px 0
+                        a
+                            color: #9ad065;
+                            font-size: 14px;
+                            font-weight: 400;
+                            line-height: 1.2;
+                            text-transform none
+    
+    @media screen and (max-width: 1024px) 
+        &__botMenu 
+            flex 1 
+            margin 0 -40px 0 0
+        
+        &__contacts 
+            width 48.4%
+    
+    @media screen and (max-width: 940px) 
+        text-align center
+        padding:  30px 0 25px
+        
+        &__info 
+            flex-direction column 
+            align-items center 
+        
+        &__botMenu
+            order -1 
+            width 100%
+            text-align: left
+            margin 0 0 20px
+        
+        &__contacts 
+            width 100%
+            display: flex 
+            flex-direction column 
+            align-items center 
+        
+        &__phones 
+            order -1 
+            width 100%
+            justify-content center 
+            flex-direction row
+            flex-wrap wrap 
+            
+            a 
+                margin: 0 5px 10px
+        
+        &__copyright
+            margin-top 0
+            line-height 1.2   
+    
+    @media screen and (max-width: 560px) 
+    
+        &__botMenu
+            max-width 360px
+            text-align center
+            > ul 
+                flex-wrap wrap
+                
+                > li 
+                    width 50%
+                    padding 0

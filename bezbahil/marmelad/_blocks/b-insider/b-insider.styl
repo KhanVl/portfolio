@@ -1,0 +1,193 @@
+.b-insider
+	padding 111px 0 0
+	position relative
+	overflow hidden
+	z-index 1
+	
+	&:before,
+	&:after  
+		content ''
+		display block
+		position absolute
+		z-index -1
+		pointer-events none
+		
+	&:before 
+		background url(../img/pic_left_2.svg) 0 0 no-repeat 
+		width: 774px;
+		height: 711px;
+		left -611px
+		top 123px
+		
+	&:after 
+		background url(../img/uk_2.svg) 0 0 no-repeat 
+		width: 159px;
+		height: 239px;
+		right 28px
+		top 82px
+	
+	&__header 
+		display flex
+		justify-content space-between
+		align-items center
+	
+	&__title 
+		flex 1 
+		margin 0 
+		line-height 1
+	
+
+	&__item 
+		background-color: white;
+		width 400px
+		border-radius: 10px;
+		box-shadow: inset 0 0 0 1px #dce7fd, 3.3px 47.9px 92px rgba(17, 17, 17, 0.09);
+		display flex 
+		flex-direction column 
+		
+		&-wrap 
+			display inline-flex !important
+			opacity 0
+			padding-right 50px
+			transition .4s ease opacity
+			
+			&.tns-slide-active
+				opacity 1
+
+		&-image 
+			height: 245px;
+			background-color: #e1e1e1;
+			border-radius: 10px;
+			background-repeat 50%
+			background-size cover
+			background-repeat no-repeat
+			
+			img 
+				opacity 0
+			
+		
+		&-content 
+			padding 54px 40px 
+		
+		&-title 
+			color: black;
+			font-size: 16px;
+			font-weight: 700;
+			line-height: 22px;
+			margin-bottom 22px
+		
+		&-text 
+			color: #515151;
+			font-size: 14px;
+			line-height: 20px;
+		
+	&__inner
+		margin-right -550px
+	
+	&__slider 
+		display inline-flex
+		padding 60px 0 140px
+		
+		&:not(.tns-slider)
+			flex-wrap wrap
+	
+	.tns-ovh
+		overflow inherit
+		
+
+	&,
+	&__inner
+		opacity 0
+		transition 1s ease all
+		transform translateX(-100px)
+		
+	&__inner
+		transition-delay: .3s;
+	
+		
+
+
+	&.is-visible
+		opacity 1
+		transform translate(0)
+		.b-insider
+			&__inner
+				opacity 1
+				transform translate(0)
+	
+
+	@media screen and (max-width: 1280px) 
+		padding-top 100px
+		
+		&:after 
+			top 33px
+			right -52px
+		
+		&__slider 
+			padding-bottom 92px
+		
+		&__item 
+			width: 345px;
+			&-wrap 
+				padding-right 30px
+			
+			&-image 
+				height 210px
+			
+			&-content 
+				padding 45px 28px
+		
+		&__header 
+			margin-bottom -10px
+			align-items flex-end
+	
+	@media screen and (max-width: 640px) 
+		padding-top 45px
+		
+		&:before, 
+		&:after 
+			content none 
+		
+		&__slider 
+			padding-bottom 130px
+		
+		&__button 
+			position absolute
+			z-index 1
+			bottom 50px
+			left 50%
+			transform translateX(-50%)
+		
+		&__header 
+			margin-bottom -30px
+		
+		&__item 
+			width 320px
+			
+			&-wrap 
+				padding-right 15px
+			
+			&-image 
+				height 195px
+			
+			&-title 
+				font-size: 14px;
+				line-height: 20px;
+				margin-bottom 15px
+			
+			&-text 
+				font-size: 12px;
+
+	@media screen and (max-width: 360px) 
+		
+		&__item 
+			width 260px
+			
+			&-wrap 
+				padding-right 10px
+			
+			&-image 
+				height 160px
+			
+			&-content 
+				padding 35px 20px

@@ -1,0 +1,98 @@
+.b-items 
+	flex none 
+	padding 40px 0
+	
+
+			
+	&__items 
+		display flex
+		flex-wrap wrap 
+		margin-left -2%
+		
+	&__item 
+		display flex
+		align-items center
+		justify-content flex-end
+		flex-direction column 
+		margin-bottom 30px
+		width 31.33%
+		margin-left 2%
+		background-size cover 
+		background-position 50% 50%
+		background-repeat no-repeat
+		position relative 
+		z-index 1 
+		transition .4s ease all 
+		&:after 
+			content ''
+			position absolute
+			background linear-gradient(0deg, rgba(0,0,0,1) 0%, rgba(255,255,255,0) 100%)
+			width 100%
+			height 100%
+			top 0
+			left 0
+			z-index 1
+		&:hover 
+			box-shadow:
+				1px 1px #6D6D6D,
+				2px 2px #6D6D6D,
+				3px 3px #6D6D6D,
+				4px 4px #6D6D6D,
+				5px 5px #6D6D6D,
+				6px 6px #6D6D6D,
+				7px 7px #6D6D6D;
+			transform: translate(-7px, -7px);
+		
+	&__text 
+		font-size 20px 
+		line-height 24px
+		color #fff 
+		font-weight bold
+		padding-top 10px
+		max-width 297px 
+		width 100%
+		text-align center
+
+	&__image 
+		width 100%
+		opacity 0 
+		
+	&__block
+		position absolute
+		left 10px
+		right 10px
+		bottom 36px
+		z-index 2
+		display flex
+		align-items center
+		flex-direction column 
+		
+	@media screen and (max-width: 1024px) 
+		&__text 
+			font-size 14px
+			line-height 1.4
+		
+			
+	@media (max-width 768px)
+
+		&__item 
+			width 48%
+			margin-bottom 20px
+			
+		&__block 
+			padding-top 165px
+			
+		&__bg-img 
+			width 310px
+			
+			
+		&__inner 
+			padding-top 25px
+			
+		&__title 
+			margin-bottom 0
+	
+	@media screen and (max-width: 480px) 
+		&__item 
+			width 98%	
+			

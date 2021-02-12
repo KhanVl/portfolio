@@ -1,0 +1,204 @@
+.app-footer
+	flex none
+	background-color #d9e9ff
+	
+
+	&__part 
+		&--top 
+			padding 75px 0 
+		
+		&--bottom 
+			padding 17px 0 
+			border-top 1px solid #fff
+			
+			.app-footer 
+				&__content 
+					align-items center
+			
+	
+	&__content 
+		display flex
+		justify-content space-between
+		position relative
+		@media screen and (max-width 1280px) 
+			max-width 768px
+		
+		@media screen and (max-width 640px) 
+			max-width 375px
+
+	
+	&__activity 
+		width 34.65%
+		font-size: 12px;
+		line-height: 18px;
+		padding-right 8.47%
+	
+	&__list 
+		flex 1 
+		
+		ul 
+			padding 0
+			margin 0
+			list-style none 
+			display flex
+			flex-wrap wrap 
+			
+			li 
+				margin-bottom 18px
+				
+				@media screen and (min-width: 1281px) 
+				
+					&:nth-child(3n+1)
+						width 38.33%
+					
+					&:nth-child(3n+2)
+						width 33.33%
+					
+					&:nth-child(3n)
+						width 27.33%
+			
+			a 
+				font-size: 14px;
+				font-weight: 700;
+				line-height: 1;
+				text-transform: uppercase;
+				transition .4s ease all
+				color: #515151;
+				
+				&:hover 
+					color: #134469;
+					text-decoration: underline;
+	
+	&__soc 
+		display flex 
+		justify-content flex-end
+		align-items center 
+		padding-right 5px
+		min-width 14.3%
+		
+		a 
+			display inline-flex
+			align-items center
+			justify-content center
+			margin-left 17px
+			width: 35px;
+			height: 35px;
+			border-radius 35px
+			background-color: #134469;
+			transition .4s ease all
+			
+			&:hover 
+				background-color: #00abd8;
+			
+			.svg-icon 
+				width: 17px;
+				height: 17px;
+				fill: white;
+	
+	&__copyright 
+		margin-right 7.7%
+		
+	&__agree,
+	&__personal
+		flex 1 		
+		text-align center
+	
+	&__logo 
+		margin-right 2.93%
+	&__in 
+		flex 1 
+		display flex 
+		justify-content space-between
+		color: #515151;
+		font-size: 12px;
+		line-height: 18px;
+		
+		a 
+			color inherit 
+			transition .4s ease all
+			
+			&:hover 
+				color: #00abd8
+				text-decoration: underline;
+		
+	@media screen and (max-width: 1280px) 
+		
+		&__part 
+			&--top 
+				padding 48px 0 30px
+				.app-footer 
+					&__content 
+						display block
+			
+			&--bottom 
+				padding 40px 0 27px
+				.app-footer 
+					&__content
+						align-items flex-start		
+		&__activity 
+			width 100%
+			padding 0 0 40px 
+		
+		&__list 
+			ul 
+				li 
+					width 50%
+					
+					&:nth-child(even)
+						padding-left 15px
+		
+		&__logo 
+			margin-right 35px
+		
+		&__in 
+			flex-wrap wrap 
+			justify-content flex-start
+			
+		&__agree, 
+		&__personal
+			flex none 
+			margin-bottom 8px
+		&__copyright
+			margin-bottom 8px
+		
+		@media screen and (max-width: 640px) 
+			
+			&__logo,
+			&__list 
+				display none
+				
+			&__part 
+				&--top 
+					padding 28px 0 24px
+				
+				&--bottom 
+					padding 24px 0 17px
+				
+			&__activity
+				padding-bottom 0
+			
+			&__in 
+				justify-content space-between
+				font-size: 10px; 
+			
+			&__soc 
+				position absolute
+				bottom 0
+				right 25px
+				padding 0
+			
+				
+			&__agree 
+				text-align right
+			
+			&__copyright
+				margin-right 0
+			
+			&__personal
+				margin 0
+				width 100%
+				padding 20px 0 8px
+				padding-right 110px
+				max-width 240px
+				text-align left
+				line-height 1.2

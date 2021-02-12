@@ -1,0 +1,24 @@
+= yaml =
+pageTitle: Личный кабинет
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="/cabinet.html">Личный кабинет</a>
+	</div>
+{% include 'b-cabinet.html' %}
+{% endblock %}

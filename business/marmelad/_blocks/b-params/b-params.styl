@@ -1,0 +1,72 @@
+.b-params 
+	display flex 
+	flex-wrap wrap 
+	align-items flex-start 
+	padding-bottom 30px 
+	margin-bottom 60px 
+	border-bottom 1px solid #E0E0E0;
+	
+	&__item 
+		margin-bottom 30px 
+		max-width 250px
+		min-width 224px
+		line-height 1.2
+		padding-right 5px
+		
+		&-title 
+			font-size: 18px;
+			color: #7A7A7A;
+			margin-bottom 15px
+		
+		&-text 
+			font-size: 30px;
+			color: #1C1C1C;
+	
+	&__button 
+		margin-left auto 
+		min-width 282px
+		padding 5px
+		margin-bottom 30px
+	
+	@media screen and (max-width: 1024px) 
+		margin-top 50px
+		&__item 
+			min-width 1px
+			max-width none 
+			width 33.33%
+			&-title 
+				font-size 14px
+				margin-bottom 5px
+				
+			&-text 
+				font-size 20px
+			
+		&__button 
+			min-width 1px
+			width 100%
+			max-width 33.33%
+			margin-left 0
+	
+	@media screen and (max-width: 640px) 	
+		margin-bottom 50px
+	
+		&__item 
+			width 50%
+			margin-bottom 20px
+		
+		&__button 
+			max-width 50%
+			margin-bottom 20px
+	
+	@media screen and (max-width: 480px) 	
+		
+		&__item 
+			width 100% 
+		
+		&__button 
+			max-width none 
+
+	
+
+	
+		

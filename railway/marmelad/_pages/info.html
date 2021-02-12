@@ -1,0 +1,43 @@
+= yaml =
+pageTitle: Главная
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+	<div block="b-info">
+		<div block="b-path">
+			<div elem="inner" class="site-width">
+				<a href="/index.html">Главная</a>
+				<span elem="separator"> I </span>
+				<a href="#">Профсоюз помог</a>
+				<span elem="separator"> I </span>
+				<span>Информацию в массы</span>
+			</div>
+		</div>
+		<div elem="inner" class="site-width">
+			<h1 elem="title">
+				Информацию в массы
+			</h1>
+			<div elem="number">
+				Размещено: <span>24 ноября 2020</span>
+			</div>
+			<div elem="text">
+				<p>По просьбе членов профсоюзного комитета в столовой административного здания Пассажирского вагонного депо Николаевка Московского филиала АО «ФПК» установлен новый монитор для трансляции различных новостей, в том числе и о работе профсоюзной организации.</p> <p>Теперь во время обеденного перерыва можно ознакомиться с информацией о работе и о предстоящих событиях.</p>
+			</div>
+			<div elem="podtext">
+				Сергей Вялых
+				<br><span>Председатель ППО ЛВЧД-4 Московского филиала АО «ФПК»</span>
+			</div>
+		</div>
+	</div>
+	{% include 'b-gallery.html' %}
+	{% include 'b-documents.html' %}
+
+
+{% endblock %}

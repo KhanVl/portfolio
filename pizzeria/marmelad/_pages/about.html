@@ -1,0 +1,81 @@
+= yaml =
+pageTitle: О компании
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block beforeMain %}
+
+{% include 'b-images.html' %}
+<div block="b-about">
+	<div elem="inner" class="site-width">
+		<div elem="content">
+			<div elem="content-main">
+				<div elem="main-title">с чего все начиналось</div>
+			</div>
+			<div elem="content-text">
+				Компания «Lucky Pizza» была задумана 
+				и основана в 2005 году как небольшое кафе на территории одного из Бизнес-центров Санкт-Петербурга с возможностью доставки горячей пиццы и напитков, в небольшом ассортименте, до близлежащих адресов.
+			</div>
+		</div>	
+	</div>
+</div><!-- b-about -->
+	
+
+<div block="b-about" mods="reverse">
+	<div elem="inner" class="site-width">
+		<div elem="content">
+			<div elem="content-main">
+				<div elem="main-title">клиент – наша ключевая ценность</div>
+			</div>
+			<div elem="content-text">
+				Наш подход к работе изначально ставил приоритетом такое понятие как «Счастливый Клиент», а разве можно для осуществления задуманного назвать компанию как-то лучше, как-то по-другому? Мы тоже думаем, что нет. На основе этой стратегии и родилось название «Lucky Pizza».
+			</div>
+		</div>	
+	</div>
+</div><!-- b-about -->	
+
+<div block="b-about">
+	<div elem="inner" class="site-width">
+		<div elem="content">
+			<div elem="content-main">
+				<div elem="main-title">качество продукта <br> и сервиса</div>
+			</div>
+			<div elem="content-text">
+				 <p>
+				Продукция, дарящая хорошее солнечное настроение, радость, удачу. Причем, изначально подразумевалось не только высокое качество самой продукции, 
+				но и качество сервиса, включающее в себя огромное количество деталей и деталек.
+				</p>
+				Над «огранкой» нашего сервиса мы начали ежедневную, ежечасную и ежеминутную работу с момента основания компании 
+				и не прекращаем ее по сей день, постоянно совершенствуя качество и функциональность как самих механизмов, так и всей структуры «Lucky Pizza» в целом. Ведь в любой отлаженной и прекрасно работающей системе не может быть ненужных или некачественных элементов.
+			</div>
+		</div>	
+	</div>
+</div><!-- b-about -->
+
+{% include 'b-confession.html' %}
+
+{% include 'b-about.html' %}
+
+{% endblock %}
+
+{% block main %}
+
+
+{% endblock %}
+
+{% block afterMain %}
+
+{% include 'b-people.html' %}
+
+{% endblock %}

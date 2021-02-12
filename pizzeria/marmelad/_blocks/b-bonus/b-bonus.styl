@@ -1,0 +1,81 @@
+.b-bonus 
+	flex none 
+	
+	&__content 
+		display flex 
+		
+	&__content-items
+		display flex  
+		flex-wrap wrap 
+		flex 1
+		padding-top 22px
+		
+	&__content-title 
+		font-weight 500
+		font-size 56px
+		line-height 94px
+		letter-spacing 0.03em
+		text-transform uppercase
+		color #000000
+		width 100%
+		max-width 370px
+		text-align right
+		margin-right 28px
+		
+	&__content-item 
+		display flex
+		width 50%
+		padding-bottom 61px
+		padding-right 30px
+		
+	&__item-img 
+		padding-right 15px
+		
+	&__item-text 
+		flex 1
+		font-weight 500
+		font-size 16px
+		line-height 24px
+		color #000000
+		
+	&__button 
+		width 100%
+		max-width 370px
+		margin-left 44px
+		
+	@media (max-width 1024px)
+		&__content
+			flex-direction column
+			
+		&__content-title 
+			line-height 1.6
+			padding-bottom 20px
+			font-size 30px
+			text-align center
+			max-width none
+			
+		&__button 
+			margin 0 auto
+			
+	@media (max-width 768px) 
+		&__content-item 
+			padding-bottom 30px
+			padding-right 0
+			
+	@media (max-width 596px)
+	
+		&__button 
+			font-size 14px
+	
+		&__item-text 
+			font-size 14px
+	
+		&__content-title 
+			padding-bottom 0
+	
+		&__content-item 
+			width 100%
+		
+		
+
+		

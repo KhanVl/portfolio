@@ -1,0 +1,58 @@
+.b-customization
+	text-align center
+	max-width 862px
+	margin 0 auto 166px
+	
+	&__title 
+		font-size: 14px;
+		line-height: 24px;
+		letter-spacing: 0.2em;
+		text-transform: uppercase;
+		color: #4CC724
+		margin-bottom 16px
+		
+	&__note 
+		font-weight: 600;
+		font-size: 20px;
+		line-height: 32px;
+		color: #6B809F;
+		margin-bottom 40px
+	
+	&__text 
+		font-size: 14px;
+		line-height: 24px;
+		color: rgba(107, 128, 159, 0.72);
+		margin-bottom 32px
+		
+		
+		span 
+			color: #4CC724;
+		
+
+	&__button 
+		display inline-flex
+		align-items center
+		justify-content center 
+		text-decoration none
+		padding 38px 128px
+		background: #FFFFFF;
+		box-shadow: 0px 16px 42px rgba(0, 0, 0, 0.08);
+		border-radius: 18px;
+		transition .4s ease all
+		
+		&:hover 
+			background-color #f2f4f7
+
+
+	@media screen and (max-width: 768px) 
+		margin-bottom 100px
+		
+		&__button 
+			padding 28px 40px
+			
+			img 
+				max-width 200px
+		
+		&__note 
+			margin-bottom 20px
+			line-height 1.4

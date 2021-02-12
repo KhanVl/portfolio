@@ -1,0 +1,266 @@
+.about-slider
+	padding-bottom 210px
+	
+	&__block
+		margin-top 65px
+		
+		.owl-nav
+			
+			& > button
+				display block
+				width 40px
+				height 40px
+				position absolute
+				top 50%
+				right -130px
+				transform translateY(-50%)
+				
+				svg
+					width 20px
+					height 20px
+					vertical-align top
+					
+				&.owl-prev
+					transform translateY(-50%) rotate(180deg)
+					left -130px
+					right auto
+		
+	&__block-item
+		width 343px
+		
+		&--big
+			width 727px
+			.about-slider__block-item-text
+				font-size 48px
+				line-height 1.3
+		
+	&__block-item-date
+		font-size 14px
+		line-height 1.6
+		color #bdbdbd
+		font-weight 400
+		
+	&__block-item-title
+		font-size 16px
+		line-height 1.6
+		color #AFCA0B
+		font-weight 400
+		
+		a
+			color #AFCA0B
+			text-decoration none
+			
+	&__block-item-text
+		font-family PD
+		font-size 16px
+		line-height 1.9
+		color #000
+		margin-top 5px
+		
+	&--big-item
+		padding-bottom 0
+		
+		.about-slider
+			
+			&__title
+				&.default-title
+					text-align left
+					
+			&__block
+				margin-top -63px
+				
+			&__block-item
+				width auto
+			
+			&__block-bigitem
+				display flex
+				
+			&__block-bigitem-layout
+				flex 0 0 50%
+				width 50%
+				max-width 50%
+				
+				&--left
+					padding-top 100px
+					.about-slider__block-bigitem-grid
+						margin 95px 0 0 0
+						display flex
+						
+						.about-slider__block-item
+							flex 0 0 50%
+							width 50%
+							max-width 50%
+							padding-right 40px
+							
+					.about-slider__block-item--big 
+						.about-slider__block-item-text
+							margin-top 26px
+						
+
+							
+				&--right
+					padding-left 19px
+					display flex
+					
+					.about-slider__block-bigitem-grid
+						padding 0
+						
+						.about-slider__block-item
+							margin-top 48px
+							
+							&:first-child
+								margin-top 40px
+					
+				
+			&__block-item--big
+				width auto
+				
+			&__block-bigitem-img
+				flex 0 0 344px
+				margin-right 40px
+				font-size 0
+				 
+				img
+					max-width 100%
+
+		
+@media all and (max-width: 1780px)
+	.about-slider
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					right -45px
+					
+					&.owl-prev
+						left -45px
+
+@media all and (max-width: 1600px)
+	.about-slider
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					width 30px
+					height 30px
+					right -30px
+					
+					&.owl-prev
+						left -30px
+						
+@media all and (max-width: 1366px)
+	.about-slider
+		padding-bottom 150px
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					right -50px
+					
+					&.owl-prev
+						left -50px
+						
+		&--big-item 
+			padding-bottom 0
+			.about-slider
+				
+				&__block
+					margin-top 30px
+					
+				&__block-bigitem-layout
+					
+					&--right 
+						.about-slider__block-bigitem-grid 
+							.about-slider__block-item
+								margin-top 20px
+								
+								&:first-child
+									margin-top 0
+
+					&--left
+						padding-top 0
+						
+						.about-slider__block-bigitem-grid
+							margin-top 0
+							display block
+							
+							.about-slider__block-item
+								width 100%
+								max-width 100%
+								padding 0
+								margin-top 20px
+						
+						.about-slider__block-item--big 
+							.about-slider__block-item-text
+								margin-top 5px
+								font-size 16px
+								line-height 1.9
+
+				&__block-bigitem-img
+					display none
+						
+@media all and (max-width: 1080px)
+	.about-slider
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					right -30px
+					
+					&.owl-prev
+						left -30px
+						
+@media all and (max-width: 980px)
+	.about-slider
+		padding-bottom 100px
+		
+		&--big-item
+			padding-bottom 0
+		
+		&__block
+			margin-top 30px
+		
+		&__block-item
+			max-width 100%
+			
+			&--big
+				.about-slider__block-item-text
+					font-size 16px
+					line-height 1.9
+					
+@media all and (max-width: 750px)
+	.about-slider
+		
+		&__block
+			padding 0 20px			
+			.owl-nav
+				
+				& > button
+					right -20px
+					
+					&.owl-prev
+						left -20px
+						
+		&--big-item 
+			padding-bottom 0
+			.about-slider
+				&__block-item-text
+					font-size 14px
+					
+				&__block-bigitem-layout--left .about-slider__block-item--big .about-slider__block-item-text
+					font-size 14px
+			
+@media all and (max-width: 600px)
+	.about-slider
+		
+		&__block-item
+			width 100%
+			text-align center

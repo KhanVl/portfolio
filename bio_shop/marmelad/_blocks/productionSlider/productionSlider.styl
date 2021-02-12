@@ -1,0 +1,123 @@
+.productionSlider
+    flex none
+    margin-bottom 73px
+    position relative
+    
+    &--news
+        margin-bottom 30px
+        
+        .productionSlider__slider
+            margin-bottom 25px
+    
+    
+    &__slider
+        margin-bottom 50px
+    &__item
+        background-size cover !important
+        background-position 50% 50% !important
+        background-repeat no-repeat !important 
+        img
+            opacity 0
+        
+    &__thumbnails
+        list-style-type none
+        padding 0
+        margin-bottom 0
+        
+        li
+            span 
+                display block
+                height 100px
+                background-size cover
+                background-position 50% 50%
+                background-repeat no-repeat
+                position relative
+                cursor pointer
+                &:before
+                    content ''
+                    position absolute
+                    top 0
+                    left 0
+                    right 0
+                    bottom 0
+                    background: url(../img/topslidimg.png) 0 0 no-repeat
+                    background-size cover
+                    background-position 50% 100%
+                    opacity 0.6
+                    transition linear all .5s
+                
+                &:after 
+                    content ''
+                    display block
+                    position absolute
+                    left 0
+                    top 0
+                    right 0
+                    bottom 0
+                    background: rgba(0,0,0,.4)
+                    transition linear all .5s
+        .tns-nav-active
+            span:before,
+            span:after
+                opacity 0
+    
+    .tns-controls
+        button 
+            border none 
+            background transparent
+            outline none
+            width 40px
+            height 40px
+            display: flex 
+            align-items center 
+            justify-content center 
+            padding 0
+            transform rotate(90deg)
+            position absolute
+            bottom 33px
+            z-index 3
+            
+            &[data-controls="prev"]
+                left -40px
+            
+            &[data-controls="next"]
+                transform rotate(-90deg)
+                right -40px
+            
+            &[disabled]
+                opacity 0
+            
+
+        svg 
+            fill #6D6E71
+    
+    @media screen and (min-width: 1025px) 
+        &__thumbnails
+            li:hover
+                span:before,
+                span:after
+                    opacity 0
+                
+    @media screen and (max-width: 1024px) 
+        &__slider
+            margin-bottom 30px
+    
+    @media screen and (max-width: 560px) 
+        &__slider
+            margin-bottom 10px
+        .tns-controls
+            button 
+                &[data-controls="prev"]
+                    left -10px
+                
+                &[data-controls="next"]
+                    right -10px
+            
+            svg 
+                fill #ec6d1d
+                
+        &__thumbnails
+            
+            li
+                span
+                    height 60px

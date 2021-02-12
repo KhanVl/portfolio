@@ -1,0 +1,345 @@
+= yaml =
+pageTitle: product
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+<div block="b-path"><a href="/static/">Главная</a> — <a href="/static/#">Каталог товаров </a> — АМИПОЛ-Т</div><!-- /b-path -->
+
+
+{% include 'b-product.html' %}
+
+{% include 'b-tabs.html' %}
+
+<div block="b-offer">
+	<div elem="content" >
+		<div elem="title" class="h1">Похожие товары</div>
+		<ul elem="controls" >
+			<li class="prev"></li>
+			<li class="next"></li>
+		</ul>
+		<div elem="slider" >
+			<div elem="slider-item" >
+				<div elem="item" mods="orange">
+					<div elem="image" style="background-image: url(img/tovar_1.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="news">новинка</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_1.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Дезинфектон</a>
+					<div elem="bottom" >
+						<div elem="text" >Для дезинфекции ульев и  пчеловодческого инвентаря</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+
+			<div elem="slider-item" >
+				<div elem="item" mods="orange">
+					<div elem="image" style="background-image: url(img/tovar_1.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="news">новинка</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_1.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Дезинфектон</a>
+					<div elem="bottom" >
+						<div elem="text" >Для дезинфекции ульев и  пчеловодческого инвентаря</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+
+		</div>	
+	</div>
+</div><!-- b-offer -->
+
+<div block="b-offer">
+	<div elem="content" >
+		<div elem="title" class="h1">С этим товаром покупали</div>
+		<ul elem="controls" >
+			<li class="prev"></li>
+			<li class="next"></li>
+		</ul>
+		<div elem="slider" >
+			<div elem="slider-item" >
+				<div elem="item" mods="orange">
+					<div elem="image" style="background-image: url(img/tovar_1.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="news">новинка</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_1.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Дезинфектон</a>
+					<div elem="bottom" >
+						<div elem="text" >Для дезинфекции ульев и  пчеловодческого инвентаря</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+
+			<div elem="slider-item" >
+				<div elem="item" mods="orange">
+					<div elem="image" style="background-image: url(img/tovar_1.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="news">новинка</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_1.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Дезинфектон</a>
+					<div elem="bottom" >
+						<div elem="text" >Для дезинфекции ульев и  пчеловодческого инвентаря</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_2.jpg);">
+						<div elem="labels" >
+							<div elem="label" mods="hit">ХИТ</div>
+						</div>
+						<div elem="icon" >
+							<img src="img/tovar_ico_2.svg" alt="">
+						</div>
+						<img src="img/tovar_1.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<a elem="more" href="/static/product.html">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+
+		</div>	
+	</div>
+</div><!-- b-offer -->
+
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

@@ -1,0 +1,232 @@
+.app-footer
+  flex none
+
+
+
+footer {
+    padding: 20px 0 18px;
+    font-size: 12px;
+    color: #a1a1a1;
+    background: #333
+}
+
+.footer-right {
+    width: 847px
+}
+
+.logo-footer {
+    padding-top: 5px
+}
+
+footer .desc {
+    margin: 20px 0 30px
+}
+
+.footer-nav {
+    margin: 0 0 21px;
+    padding: 0 0 97px;
+    font-size: 14px;
+    border-bottom: 1px solid #4d4d4d
+}
+
+.footer-nav .row {
+    margin: 0 -30px
+}
+
+.footer-nav ul {
+    display: table;
+    width: 100%
+    padding 0
+    margin 0
+}
+
+.footer-nav ul li {
+    display: table-cell;
+    padding-left: 30px
+}
+
+.footer-nav ul li:first-child {
+    padding-left: 0
+}
+
+.footer-nav>ul>li>.noline {
+    color: #a1a1a1;
+    display: block;
+    z-index: 2;
+    height: 26px;
+    line-height: 1.6;
+    border-bottom: 1px solid #a1a1a1
+}
+
+.footer-nav>ul>.active>.noline {
+    color: #fff;
+    border-bottom-color: #fff
+}
+
+@media only screen and (min-width: 321px) {
+    .footer-nav>ul>li:hover>.noline {
+        color:#fff;
+        border-bottom-color: #fff
+    }
+}
+
+.footer-nav>ul>li>.noline:after {
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    width: 0;
+    height: 0;
+    margin: 0 0 0 -3px;
+    content: '';
+    border-style: solid;
+    border-width: 3px 3px 0 3px;
+    border-color: #a1a1a1 transparent transparent transparent;
+    transition: all .4s ease
+}
+
+.footer-nav>ul>.active>.noline:after {
+    border-color: #fff transparent transparent transparent
+}
+
+@media only screen and (min-width: 321px) {
+    .footer-nav>ul>li:hover>.noline:after {
+        border-color:#fff transparent transparent transparent
+    }
+}
+
+.footer-nav .subnav {
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    padding: 50px 0 20px;
+    font-size: 12px;
+    background: #333
+}
+
+.footer-nav .subnav UL {
+    display: block
+}
+
+.footer-nav .subnav LI {
+    display: block;
+    padding-left: 0
+}
+
+.footer-nav .subnav .col {
+    display: inline-block;
+    margin-right: 67px;
+    vertical-align: top;
+    width: auto
+}
+
+.footer-nav .active .subnav {
+    opacity: 1;
+    pointer-events: all
+}
+
+@media only screen and (min-width: 321px) {
+    .footer-nav li:hover .subnav {
+        opacity:1;
+        pointer-events: all;
+        z-index: 1
+    }
+}
+
+.footer-nav .subnav li {
+    margin: 0 68px 4px 0;
+    margin: 0 0 4px 0
+}
+
+.footer-nav .subnav li a {
+    color: #fff
+}
+
+@media only screen and (min-width: 321px) {
+    .footer-nav .subnav li a:hover {
+        color:#fff;
+        color: #fff;
+        text-decoration: underline
+    }
+}
+
+.inside {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+
+.logo img {
+    -webkit-backface-visibility: hidden;
+    width: 230px;
+    height: auto;
+}
+
+.left {
+    float: left;
+}
+
+.right {
+    float: right;
+}
+
+.clearfix:before, .clearfix:after {
+    float: none !important;
+    content: '';
+    display: block;
+    clear: both;
+    height: 0;
+    overflow: hidden;
+}
+.relative {
+    position: relative;
+}
+
+.flex {
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-justify-content: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-align-content: center;
+    -ms-flex-align: center;
+    align-content: center;
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.socials .flex {
+    width: 28px;
+    height: 28px;
+    margin-left: 10px;
+    color: #a1a1a1;
+    border: 1px solid #4d4d4d;
+    border-radius: 5px;
+}
+
+.socials .inline-table {
+    padding-left: 10px;
+    font-size: 16px;
+    margin 0
+    vertical-align: middle;
+}
+.inline-table {
+    display: inline-table;
+    border-spacing: 0;
+}
+
+.socials {
+    margin: -3px 0 0;
+    font-size: 14px;
+}
+
+.td {
+    display: table-cell;
+    text-align: center;
+    vertical-align: middle;
+}

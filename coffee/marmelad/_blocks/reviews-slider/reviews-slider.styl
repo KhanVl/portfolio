@@ -1,0 +1,192 @@
+.reviews-slider
+	padding 150px 0 170px
+	
+	&__title {}
+	
+	&__block
+		margin-top 63px
+		display flex
+		
+		.owl-nav
+			
+			& > button
+				display block
+				width 40px
+				height 40px
+				position absolute
+				top 50%
+				right -130px
+				transform translateY(-50%)
+				
+				svg
+					width 20px
+					height 20px
+					vertical-align top
+					
+				&.owl-prev
+					transform translateY(-50%) rotate(180deg)
+					left -130px
+					right auto
+		
+	&__block-item-video
+		position relative
+		
+	&__block-item-play
+		position absolute
+		width 80px
+		height 80px
+		left 50%
+		top 50%
+		transform translate(-50%,-50%)
+		cursor pointer
+		
+		.svg-icon
+			width 80px
+			height 80px
+			fill #fff
+			transition fill ease-out 0.3s
+			vertical-align top
+			
+		&:hover
+			.svg-icon
+				fill #ff0000
+				
+	&__block-item-topline
+		display flex
+		justify-content space-between
+		align-items center
+		margin-top 24px
+		
+	&__block-item-name
+		font-size 20px
+		font-weight 700
+		line-height 1.5
+		color #000
+		
+	&__block-item-address
+		font-size 16px
+		font-weight 600
+		line-height 1.6
+		color #606060
+		
+	&__block-item-content
+		margin-top 20px
+		font-style italic
+		font-size 16px
+		line-height 1.6
+		color #000
+		padding 0 42px
+		position relative
+		
+		&:before
+			content ""
+			position absolute
+			left 0
+			top 50%
+			transform translateY(-50%)
+			width 32px
+			height 32px
+			background url('../img/doublearrows.jpg') 50% 50% no-repeat
+			
+		&:after
+			content ""
+			position absolute
+			right 0
+			top 50%
+			transform translateY(-50%) rotate(180deg)
+			width 32px
+			height 32px
+			background url('../img/doublearrows.jpg') 50% 50% no-repeat
+			
+@media all and (max-width: 1780px)
+	.reviews-slider
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					right -45px
+					
+					&.owl-prev
+						left -45px
+
+@media all and (max-width: 1600px)
+	.reviews-slider
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					width 30px
+					height 30px
+					right -30px
+					
+					&.owl-prev
+						left -30px
+						
+@media all and (max-width: 1366px)
+	.reviews-slider
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					right -50px
+					
+					&.owl-prev
+						left -50px
+						
+@media all and (max-width: 1080px)
+	.reviews-slider
+		
+		&__block
+			
+			.owl-nav
+				
+				& > button
+					right -30px
+					
+					&.owl-prev
+						left -30px
+						
+@media all and (max-width: 750px)
+	.reviews-slider
+		padding 80px 0
+		
+		&__block
+			padding 0 20px
+			
+			.owl-nav
+				
+				& > button
+					right -20px
+					
+					&.owl-prev
+						left -20px
+						
+		&__block-item-content
+			padding 0 30px
+			font-size 14px
+			
+@media all and (max-width: 480px)
+	.reviews-slider
+		
+		&__block
+			padding 0 10px
+			
+		&__block-item-name
+			font-size 16px
+			
+		&__block-item-address
+			font-size 14px
+		
+		&__block-item-content
+			padding 0 18px
+			
+			&:before,&:after
+				width 15px
+				height 15px
+				background-size contain

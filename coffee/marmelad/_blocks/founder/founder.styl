@@ -1,0 +1,113 @@
+.founder
+	
+	&__layouts
+		display flex
+		padding-right 46px
+		
+	&__layout
+		flex 1 1 auto
+		
+		&--img
+			flex 0 0 580px
+			
+		&--content
+			padding 104px 20px 0 124px
+			
+	&__title
+		font-size 24px
+		font-weight 600
+		line-height 1.5
+		color #AFCA0B
+		
+	&__name
+		margin-top 6px
+		font-size 48px
+		line-height 1.3
+		font-weight 700
+		color #000
+		
+	&__text
+		margin-top 28px
+		font-family PD
+		font-size 16px
+		line-height 1.6
+		font-style italic
+		position relative
+		letter-spacing 1px
+		padding-right 90px
+		
+		&:before
+			content ""
+			position absolute
+			width 32px
+			height 32px
+			left -52px
+			top 10px
+			background url("../img/doublearrows.jpg") 50% 50% no-repeat
+			
+		&:after
+			content ""
+			position absolute
+			width 32px
+			height 32px
+			right 48px
+			bottom 0
+			background url("../img/doublearrows.jpg") 50% 50% no-repeat
+			transform rotate(180deg)
+			
+	&__img
+		font-size 0
+		
+		img
+			max-width  100%
+			
+@media all and (max-width: 1366px)
+	.founder
+		
+		&__layouts
+			padding-right 0
+
+		&__layout
+			
+			&--content
+				padding 0 20px 0 0
+				
+			&--img
+				flex 0 0 400px
+				display flex
+				align-items flex-end
+				
+		&__text
+			padding-right 0
+			
+			&:before,&:after
+				width 20px
+				height 20px
+				
+			&:before
+				left -20px
+				
+			&:after
+				right -20px
+				
+@media all and (max-width: 980px)
+	.founder
+		
+		&__title
+			font-size 20px
+			
+		&__text
+			font-size 14px
+			
+@media all and (max-width: 750px)
+	.founder
+		
+		&__layouts
+			display block
+			
+		&__layout
+			
+			&--content
+				padding-right 0
+				margin-bottom 30px
+			

@@ -1,0 +1,94 @@
+.c-gallery
+	background-color #F8F8F8
+	position relative
+	z-index 1	
+	padding: 125px 0 176px
+	
+	&--white 
+		background-color #fff
+	
+	&__title 
+		padding-bottom 66px
+	
+	&__info 
+		position: absolute;
+		width: 244px;
+		height: 244px;
+		right: 50%;
+		margin-right 136px
+		padding 20px
+		bottom: 124px;
+		border-radius 244px
+		display: flex 
+		flex-direction column 
+		justify-content center 
+		align-items center 
+		background: #C5E311;
+		font-weight: 600;
+		font-size: 14px;
+		line-height: 160%;
+		text-align: center;
+		z-index 1
+		
+		strong 
+			font-weight: 800;
+			font-size: 24px;
+			line-height: 150%;
+	
+
+	&__item 
+		display block
+		height 24.5vw
+		background-size cover
+		background-position 50%
+		background-repeat no-repeat
+		overflow hidden
+		
+		img 
+			opacity 0
+			height 100%
+	
+	figure 
+		margin 0
+	
+	@media screen and (max-width: 1366px) 
+		
+		&__info 
+			height 130px
+			width 130px
+			padding 10px
+			font-size 12px
+			
+			strong 
+				font-size 15px
+	
+	@media screen and (max-width: 1080px) 
+		padding 60px 0 80px
+		&__info 
+			bottom 30px
+			margin-right 105px
+	
+	@media screen and (max-width: 980px) 
+		
+		&__item 
+			height 40vw
+		
+		&__title 
+			padding-bottom 30px
+			padding-top 30px
+	
+	@media screen and (max-width: 750px) 
+		
+		&__item 
+			height 70vw
+		
+		&__info 
+			right auto 
+			left 10px 
+			margin 0
+	
+	@media screen and (max-width: 480px) 
+		
+		&__info 
+			left -5px
+	

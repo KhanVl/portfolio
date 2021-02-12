@@ -1,0 +1,126 @@
+.b-reviews
+	margin-bottom 31px
+	
+	&__title 
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		font-size: 24px;
+		line-height: 28px;
+		margin-bottom 18px
+	
+	&__block 
+		background: #FFFFFF;
+		box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.05);
+		border-radius: 10px;
+		
+	&__slider 
+		display: flex
+		
+		&-item 
+			display: flex !important
+			flex-wrap wrap 
+	&__item 
+		display: flex 
+		width 33.33%
+		flex-direction column 
+		align-items flex-start
+		text-decoration none
+		height 334px
+		padding: 30px 24px 26px 30px
+		transition .4s ease all
+		border-left 1px solid #E1E1E1
+		border-bottom 1px solid #E1E1E1
+		
+		&:hover  
+			box-shadow inset 0 0 10px rgba(0,0,0,.4)
+			text-decoration none
+		
+		&:nth-child(-3n+4)
+			border-left none
+	
+	&__name 
+		margin: auto 0 3px 
+		font-style: normal;
+		font-weight: normal;
+		font-size: 15px;
+		line-height: 19px;
+		color: #F57A35;
+	
+	&__date 
+		font-size: 13px;
+		line-height: 17px;
+		color: #292929;
+		opacity: 0.6;
+	
+	&__text 
+		font-family: Roboto;
+		font-size: 18px;
+		line-height: 22px;
+		color: #000000;
+		
+	&__icon 
+		display: inline-flex 
+		position relative
+		
+		> img 
+			border-radius 100% 
+		
+	&__play 
+		width 16px
+		position absolute
+		right 0
+		top 0
+	
+	&__nav 
+		width 105px
+		position relative
+		margin: 0 auto 
+		padding  20px 0
+	
+	&__controls
+		padding 0
+		margin 0
+		list-style none
+		*
+			position absolute
+			top 50%
+			width 10px
+			height 16px
+			cursor pointer
+			transform translateY(-50%)
+			
+			&.prev 
+				left 0
+			
+			&.next 
+				right 0
+	
+	&__thumbnails
+		display: flex 
+		justify-content center
+		padding 0
+		margin 0
+		list-style none
+		counter-reset: list; 
+		
+		li 
+			&:before 
+				counter-increment: list;
+				content: counter(list);
+				opacity 0
+				padding-right 4px
+				position absolute
+			&.tns-nav-active
+				opacity 1
+				
+				&:before 
+					opacity 1
+					position static
+			
+			&:last-child 
+				&:after
+					content: '/ ' counter(list);
+					
+
+

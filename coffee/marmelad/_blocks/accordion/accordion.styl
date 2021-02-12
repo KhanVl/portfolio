@@ -1,0 +1,115 @@
+.accordion
+	padding 188px 0 150px
+	
+	&__title
+		&.default-title
+			text-align left
+	
+	&__block
+		margin-top 57px
+		position relative
+		
+		&:before
+			content ""
+			position absolute
+			width 74px
+			height 74px
+			border-radius 50%
+			background-color #AFCA0B
+			right -37px
+			top 110px
+		
+	&__item
+		margin-top 8px
+		background-color #fff
+		position relative
+		
+		&:first-child
+			margin-top 0
+		
+	&__item-topline
+		position relative
+		border 1px solid #ececec
+		padding 16px 70px 16px 40px
+		cursor pointer
+		
+	&__item-topline-title
+		font-weight 700
+		font-size 24px
+		line-height 1.5
+		color #000
+
+	&__item-trigger
+		position absolute
+		top 0
+		right 0
+		width 70px
+		bottom 0
+		display flex
+		justify-content center
+		align-items center
+		
+		&.active
+			.accordion__item-trigger-icon
+				display block
+				
+				&--active
+					display none
+		
+	&__item-trigger-icon
+		display none
+		height 3px
+		width 14px
+		
+		&--active
+			display block
+			width 16px
+			height 10px
+			
+		svg
+			vertical-align top
+			
+	&__item-bottom
+		border 1px solid #ececec
+		border-top none
+		padding 44px 40px 34px
+		display none
+		
+	&__item-list {}
+
+@media all and (max-width: 1600px)
+	.accordion
+		
+		&__block
+			
+			&:before
+				right 0
+				top -30px
+
+	
+@media all and (max-width: 980px)
+	.accordion
+		padding 80px 0
+		
+		&__block
+			margin-top 30px
+			&:before 
+				content none
+			
+		&__item-topline-title
+			font-size 20px
+			
+@media all and (max-width: 480px)
+	.accordion
+		
+		&__item-topline
+			padding 10px 50px 10px 10px
+			
+		&__item-topline-title
+			font-size 18px
+			
+		&__item-trigger
+			width 50px
+			
+		&__item-bottom
+			padding 20px 10px

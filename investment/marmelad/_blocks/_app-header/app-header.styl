@@ -1,0 +1,224 @@
+.app-header
+	position fixed
+	left 0
+	top 0
+	right 0
+	background-color #fff
+	z-index 10
+	transition .4s ease all 
+	
+	&__content 
+		display: flex 
+		align-items center 
+		
+		&:before 
+			content ''
+			display block
+			width 0
+			height 119px
+			transition .4s ease all
+	
+	&__part 
+		display: flex 
+		align-items center 
+		flex-wrao wrap 
+		margin-left auto
+	
+	&__menu 
+		ul 
+			padding 0
+			margin 0
+			list-style none 
+			display: flex 
+			flex-wrap wrap 
+			align-items center 
+			
+
+		a 
+			display inline-block
+			padding 4px 
+			margin-right 51px
+			text-decoration none
+			color #000
+			
+			&.active, &:hover 
+				color #850986 
+			
+	&__lang
+		margin-right -4px
+		
+		a 
+			padding: 4px
+			display inline-block
+			vertical-align top
+			color #999999
+			transition .4s ease all 
+			
+			&:hover, &.active 
+				color #000
+	
+	&.is-fixed 
+		box-shadow 0 0 6px rgba(0,0,0,.5)
+
+	@media screen and (min-width: 1025px) 
+		&.is-fixed 
+			box-shadow 0 0 6px rgba(0,0,0,.5)
+			.app-header
+				&__content 
+					&:before 
+						height 60px
+			
+			.b-logo 
+				img 
+					width 50px
+				
+				&__name 
+					.svg-icon 
+						width 145px
+						margin-bottom 0
+				
+				&__activity 
+					font-size 12px
+				
+				&__part 
+					padding-left 15px
+
+	@media screen and (max-width: 1024px) 
+		box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.05);
+		&__part 
+			position absolute
+			left 0
+			right 0
+			top 100%
+			background-color #fff
+			display block
+			text-align center
+			padding 47px 20px 
+			height calc(100vh - 50px)
+			overflow-y auto
+			background-color #00111B
+			background: linear-gradient(0deg, #00111B, #00111B), #252D39;
+			transition .4s ease all 
+			transform translateY(-20px)
+			opacity 0
+			visibility hidden
+		
+		&__menu 
+			ul 
+				flex-direction column 
+			
+			a 
+				margin-right 0
+				display: block 
+				padding 16px 0
+				font-size 24px
+				line-height 1
+				color #fff
+				
+
+
+		
+		&__link 
+			margin 16px 0 44px
+		
+		&__lang 
+			a.active, a:hover
+				color #fff
+		
+		.b-logo 
+			img 
+				width 43px
+			
+			&__part 
+				padding-left 15px
+			
+			&__name 
+				font-size 0
+				line-height 0
+				
+				.svg-icon 
+					width 117px
+					margin-bottom 0
+					transition none
+					
+					* 
+						transition none
+			
+			&__activity 
+				display none 
+		
+		&__content 
+			justify-content space-between
+			padding 0
+			max-width none !important
+			
+			&:before 
+				content none
+		
+		&__button 
+			width 50px
+			height 50px
+			display inline-flex
+			align-items center 
+			justify-content center 
+			
+			span
+				display block
+				position relative
+				width 20px
+				height 16px
+				border-top 2px solid #850986
+				border-bottom 2px solid #850986
+				transition .4s ease all 
+				
+				&:before,
+				&:after 
+					content ''
+					display block
+					position absolute
+					left 0
+					right 0
+					top 50%
+					margin-top -1px
+					border-bottom 2px solid #850986
+					transition .4s ease all 
+		
+		&__callback 
+			width 50px
+			height 50px
+			display: flex 
+			align-items center 
+			justify-content center
+			
+			.svg-icon 
+				width 18px
+				height 18px
+				fill #850986
+		
+		&.is-opened 
+			background-color #00111B
+			background: linear-gradient(0deg, #00111B, #00111B), #252D39;
+			
+			.b-logo 
+				&__name
+					.svg-icon 
+						fill #fff
+						
+			
+			.app-header 
+				&__button 
+					span 
+						border-color transparent
+						
+						&:before
+							transform rotate(45deg)
+						
+						&:after
+							transform rotate(-45deg)
+				
+				&__part 
+					transform translateY(0)
+					opacity: 1 
+					visibility visible
+			
+					

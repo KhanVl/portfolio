@@ -1,0 +1,45 @@
+<div block="callback-form" mods="{{callbackFormMods}}">
+	<div elem="inner">
+		<div elem="layout" mods="img">
+			<div elem="img">
+				<img src="img/form-img.jpg" alt="">
+			</div>
+		</div>
+		<div elem="layout" mods="form">
+			<div elem="submit-form-content">
+				<div elem="submit-form-title">
+					Ваша заявка отправлена!
+				</div>
+				<div elem="submit-form-text">
+					Спасибо, ваша заявка отправлена!  <br/>
+					Мы свяжемся с вами в ближайшее время
+				</div>
+			</div>
+			<div elem="form">
+				<form elem="form-block" action="/cofeein/send.php" method="post" >
+					<div elem="form-title">
+						Оставьте заявку на <br/>
+						<span class="green-text">бесплатную консультацию!</span>
+					</div>
+					<div elem="form-fields">
+						<div elem="form-field" mods="input">
+							<input type="text" placeholder="Имя" name="name" required>
+						</div>
+						<div elem="form-field" mods="input">
+							<input type="tel" placeholder="Телефон" name="phone" required>
+						</div>
+						<div elem="form-field" mods="privacy">
+							<input type="checkbox" checked id="callbackformprivacy" required>
+							<label for="callbackformprivacy">Согласен на обработку <br/>персональных данных</label>
+						</div>
+						<div elem="form-field" mods="submit">
+							<button type="submit" class="default-button">
+								Оставить заявку
+							</button>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+</div><!-- b:callback-form -->

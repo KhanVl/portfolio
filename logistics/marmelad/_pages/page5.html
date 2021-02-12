@@ -1,0 +1,51 @@
+= yaml =
+pageTitle: Улуги
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block beforeMain %}
+<div block="b-first">
+	<div elem="inner">
+		<div elem="content" class="site-width">
+			<div elem="info">
+				<div block="b-path">
+					<a href="#">Главная</a>
+					<span elem="separator"> > </span>
+					<span>Услуги</span>
+				</div>
+				<h1 elem="title">Услуги</h1>
+			
+			</div>
+		</div>
+	</div>
+</div>
+
+{% endblock %}
+
+
+
+
+
+
+{% block main %}
+
+
+{% include 'b-items.html' %}
+<div class="afterText">
+	<p>
+		Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar tempor. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus sapien nunc eget odio.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar tempor. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus sapien nunc eget odio. 
+	</p>
+	<p>
+		Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo. Proin sodales pulvinar tempor. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nam fermentum, nulla luctus pharetra vulputate, felis tellus mollis orci, sed rhoncus sapien nunc eget odio.
+	</p>
+
+</div>
+
+{% endblock %}

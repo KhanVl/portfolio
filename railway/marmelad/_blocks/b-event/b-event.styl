@@ -1,0 +1,470 @@
+.b-event
+	margin-bottom 167px 
+	
+	&__button 
+		display flex 
+		align-items center 
+		text-decoration none
+		color #191919
+		font-size 22px
+		line-height 1 
+		font-weight bold 
+		padding 13px 14px 
+		background-color #fff
+		margin-top 13px
+		border-radius: 9px;
+		transition .4s ease all
+		
+		&-icon 
+			width: 54px;
+			height: 54px;
+			background: #3485FF
+			border-radius: 6px;
+			min-width 54px
+			margin-right 26px
+			display flex 
+			align-items center 
+			justify-content center 
+			transition .4s ease all
+			
+			svg 
+				width 30px
+				height 30px 
+				fill #fff
+				transition .4s ease all
+		
+		&:hover 
+			background-color #3485ff
+			color #fff
+			
+			.b-event__button-icon
+				background-color #fff
+				
+				svg 
+					fill #3485ff
+			
+
+	
+	&__content 
+		display flex
+		align-items flex-start
+		
+		
+	&__calendar-wrap 
+		width 430px
+		order 1
+	
+	&__calendar
+		padding 13px 20px
+		background #fff
+		border-radius: 9px;
+		
+	&__inner 
+		margin-right 16px 
+		flex 1	
+
+	&__item 
+		display flex
+		margin-bottom 13px
+		
+	&__date 
+		background #3485FF
+		padding-top 41px
+		padding-bottom 35px
+		text-align center
+		width 191px
+		border-radius 9px 0 0 9px 
+		
+	&__num 
+		font-size 48px
+		color #fff 
+		line-height 1.7
+		font-weight bold
+		
+	&__month 
+		font-size 20px
+		line-height 33px 
+		color #fff 
+		font-weight 600
+		
+	&__info 
+		background #fff
+		padding 41px 32px 27px 29px 
+		flex 1 
+		border-radius 0 9px 9px 0
+		
+	&__title 
+		font-size 18px
+		font-weight bold
+		line-height 1.3
+		color #1A1A1A
+		padding-bottom 7px
+		
+	&__text 
+		max-width 582px 
+		font-size 16px
+		color #5A5A5A
+		line-height 1.4
+		padding-bottom 12px
+	
+	&__link 
+		font-size 16px
+		line-height 1.4
+		color #3485FF
+		text-decoration underline
+	
+	&__image,
+	&__year
+		display none
+	
+	&--anonce 
+		margin-bottom 50px
+		
+		.b-event
+			
+			&__items 
+				display flex 
+				flex-wrap wrap 
+				justify-content space-between
+			
+			&__item 
+				width 49%
+				position relative 
+				flex-direction column
+				text-align center
+				padding 24px 29px 34px
+				background-color #fff 
+				border-radius 9px 
+				
+			&__date 
+				background-color transparent
+				display flex 
+				align-items center
+				margin-bottom 6px
+				padding 0
+				justify-content center
+				width auto
+			
+			&__link 
+				font-size 0 
+				position absolute 
+				left 0 
+				top 0 
+				right 0 
+				bottom 0 
+			
+			&__text 
+				display none
+			
+			&__title 
+				text-transform uppercase
+			
+			&__num,
+			&__month,
+			&__year
+				font-size 16px 
+				color #3485ff
+				font-weight normal
+			
+			&__num 
+				margin-right 4px
+			
+			&__info 
+				background-color transparent 
+				padding 0
+				flex none 
+				border-radius 0
+			
+			&__image 
+				display block 
+				background-size cover 
+				background-repeat no-repeat
+				background-position 50% 50%
+				overflow hidden 
+				border-radius 7px
+				margin-bottom 20px
+				
+				img 
+					opacity 0
+			
+			&__year 
+				display block 
+				margin-left 4px
+			
+			@media screen and (max-width: 1024px) 
+				
+				&__item 
+					padding 13px 13px 20px
+				
+				&__title 
+					font-size 14px
+			
+			@media screen and (max-width: 480px) 
+				
+				&__item 
+					width 100%
+			
+				
+		
+	@media screen and (max-width: 1024px)
+		margin-bottom 30px
+
+		&__content 
+			display block
+			
+		&__calendar-wrap 
+			width auto
+			margin-bottom 13px 
+			
+		&__inner 
+			max-width none 
+			margin-right 0
+
+		&__item 
+			flex-direction column
+			
+		&__date 
+			padding  18px 0
+			border-radius 9px 9px 0 0 
+			width 100%
+			display flex 
+			align-items center 
+			justify-content center
+		
+		&__num,
+		&__month
+			line-height 1
+			
+		&__num
+			font-size 24px
+			margin-right 10px
+		&__month
+			font-size 14px
+		&__info 
+			border-radius 0 0 9px 9px 
+			padding 20px 15px
+			
+		&__text 
+			max-width none 
+		
+		@media screen and (max-width: 480px) 
+			
+			&__button 
+				font-size 16px
+				
+				&-icon 
+					margin-right 10px
+
+
+
+.dk-calendar.dk-calendar_loading {
+    background: url(/img/loading.gif) no-repeat center;
+    background-size: 30%;
+    height: 300px
+}
+
+.dk-calendar .dk-calendar__heading {
+    padding-left: 18px;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: #000;
+    margin-top: 4px
+}
+
+.dk-calendar .dk-calendar__heading .fa {
+    margin-right: 50px;
+    color: #f43636
+}
+
+.dk-calendar table,.dk-calendar td,.dk-calendar th {
+    background-color: transparent;
+    padding: 0;
+    margin: 0;
+    vertical-align: middle;
+    text-align: center
+}
+
+
+.dk-calendar table {
+	width 100%
+}
+
+
+.dk-calendar .datepicker table tr td.event,.dk-calendar .datepicker table tr td.event.today,.dk-calendar .datepicker table tr td.event:hover,.dk-calendar .datepicker table tr td.today,.dk-calendar .datepicker table tr td.today.disabled:hover,.dk-calendar .datepicker table tr td.today:active:hover {
+    background-image: none;
+    border-color: #f43636
+}
+
+.dk-calendar .datepicker.datepicker-inline td {
+    padding: 0;
+    width: 49px;
+    height: 49px;
+    border-radius: 25px;
+    font-size: 17px;
+    font-weight: bold
+}
+
+.dk-calendar .datepicker table tr td.new,.dk-calendar .datepicker table tr td.old {
+    color: #C4C4C4
+}
+
+.dk-calendar .datepicker.datepicker-inline .datepicker-months td,.dk-calendar .datepicker.datepicker-inline .datepicker-years td {
+    width: 100%
+}
+
+.dk-calendar .datepicker.datepicker-inline th.dow 
+	font-size 17px
+	color #1a1a1a
+	padding 15px 0
+
+.dk-calendar .datepicker table tr td.event {
+    color: #fff;
+}
+
+.dk-calendar 
+	position relative
+	z-index 1
+	
+	.datepicker table tr td
+		border-bottom 2px solid #fff !important
+		&.event
+			position relative
+			
+			& + .event 
+				&:before 
+					content ''
+					display block 
+					position absolute 
+					left -50%
+					right 50% 
+					height 49px 
+					top 50%
+					background-color: #3485FF
+					z-index -2
+					transform translateY(-50%)
+					
+			&.inner 
+			
+				&:after
+					content ''
+					display block 
+					width 49px
+					height 49px
+					position absolute 
+					left 50%
+					top 50%
+					transform translate(-50%, -50%)
+					border-radius 50%
+					background-color: #3485FF
+					z-index -1
+			
+	    
+
+
+.dk-calendar .datepicker table tr td.event.active
+	background transparent 
+	&:after
+		background-color: #349AFF
+
+
+.dk-calendar .datepicker table tr td.today {
+    color: #fff;
+    background-color: #ff0a53;
+    border-color: #fff
+}
+
+.dk-calendar .datepicker table tr td.event.today {
+    color: #fff;
+    background-color: #b8b8b8;
+    border-color: #fff
+}
+
+.dk-calendar .datepicker table tr td.today:active:hover {
+    color: #fff;
+    background-color: #b8b8b8;
+    border-color: #fff
+}
+
+.dk-calendar .datepicker table tr td.today.disabled:hover {
+    border-color: #fff
+}
+
+.datepicker table tr td.day:hover, .datepicker table tr td.focused,
+.datepicker .datepicker-switch:hover, .datepicker .next:hover, .datepicker .prev:hover, .datepicker tfoot tr th:hover
+	background transparent
+
+.datepicker .datepicker-switch 
+	font-size 19px
+	
+
+.datepicker
+	.prev,
+	.next 
+		width: 55px;
+		height: 55px;
+		position relative 
+		z-index 1
+		border-bottom 10px solid #fff
+		
+		&:before 
+			content ''
+			display block 
+			background: #F3F4F6 0% 0% no-repeat padding-box;
+			border-radius: 28px;
+			padding 0
+			font-size 0
+			position absolute 
+			left 50%
+			top 50% 
+			transform translate(-50%, -50%)
+			width: 55px;
+			height: 55px;
+			
+		&:after 
+			content ''
+			display block 
+			position absolute 
+			left 50%
+			top 50% 
+			border-left 3px solid #929292
+			border-bottom 3px solid #929292
+			width 18px
+			height 18px
+		
+	.prev 
+		&:after 
+			transform translate(-30%, -50%) rotate(45deg)
+			
+
+	.next 
+		&:after 
+			transform translate(-70%, -50%) rotate(-135deg)
+			
+		
+
+@media screen and (max-width: 480px) 
+	
+	.b-event__calendar
+		margin-left -15px
+		margin-right -15px
+		border-radius 0
+		padding 15px
+	
+	
+	.dk-calendar .datepicker table tr td.event + .event:before,
+	.dk-calendar .datepicker table tr td.event.inner:after
+		width 42px
+		height 42px
+	
+	.calendar-wrapper
+		max-width 320px
+		margin 0 auto
+	
+	.datepicker .prev:before, .datepicker .next:before
+		width 42px
+		height 42px
+		
+	.datepicker .prev:after, .datepicker .next:after
+		width 14px
+		height 14px

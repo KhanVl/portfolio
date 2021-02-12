@@ -1,0 +1,165 @@
+.b-instruction
+	margin -270px auto 72px
+	background: #FFFFFF;
+	border: 1px solid rgba(107, 128, 159, 0.16);
+	border-radius: 12px
+	display flex 
+	position relative
+	z-index 1
+	overflow hidden
+	max-width 1008px
+	
+	
+	&__item 
+		width 50%
+		padding 96px 20px 192px
+		position relative
+		overflow hidden
+		text-align center
+		z-index 1 
+		transition .4s ease all
+		
+		&:hover 
+			background-color #4cc724
+			
+			.b-instruction
+				&__text,
+				&__label 
+					color #f0ffff
+		
+		
+		&:nth-child(even)
+			border-left 1px solid rgba(107, 128, 159, 0.16);
+			.b-instruction
+				&__number 
+					&:before 
+						left auto
+						right -12px
+						transform translateY(-50%) rotate(-180deg)
+	
+	&__number 
+		width: 104px;
+		height: 104px;
+		background: #FFFFFF;
+		box-shadow: 0px 12px 36px rgba(0, 0, 0, 0.18);
+		border-radius: 60px;
+		margin 0 auto 48px
+		display flex
+		align-items center
+		justify-content center
+		flex-direction column 
+		font-weight: bold;
+		font-size: 48px;
+		line-height: 1;
+		color: #4CC724;
+		position relative
+		
+		&:before 
+			content ''
+			display block
+			position absolute
+			left -12px
+			top 50%
+			transform translateY(-50%)
+			z-index -1
+			width 343px
+			height 128px
+			background url(../img/inst_number.svg) 0 0 no-repeat
+				
+		&-text 
+			font-weight: 600;
+			font-size: 14px;
+
+
+	&__text 
+		font-size: 14px;
+		line-height: 24px;
+		color: rgba(107, 128, 159, 0.72);
+		margin-bottom 24px
+		display inline-block
+		max-width 320px
+		min-height 72px
+		transition .4s ease all
+		
+
+	&__label 
+		font-weight: bold;
+		font-size: 24px;
+		line-height: 24px;
+		color: rgba(107, 128, 159, 0.36);
+		transition .4s ease all
+	
+	&__image
+		position absolute
+		left 50%
+		bottom 0
+		transform translateX(-50%)
+		
+			
+		img 
+			max-width none
+
+	
+	&__block 
+		background: #FFFFFF;
+		box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.16);
+		border-radius: 5px;
+		position absolute
+		left 50%
+		top -15px
+		padding 10px 12px
+		transform translateX(-50%)
+		
+
+		&-icon 
+			width 32px
+			height 32px
+			background: linear-gradient(180deg, #4CC724 -6.67%, #BDFF68 100.41%);
+			box-shadow 0 0 0 5px rgba(86, 204, 42, 0.46)
+			border-radius 16px 
+			position absolute
+			left 0
+			top 0
+			transform translate(-50%, -50%)
+			font-size: 24px;
+			line-height: 24px;
+			text-align: center;
+			color: #FFFFFF;
+			display flex
+			align-items center
+			justify-content center
+	
+	@media screen and (max-width: 1024px) 
+		margin-top -180px
+
+	
+	@media screen and (max-width: 768px) 
+		display block
+		max-width 480px
+		
+
+		&__item 
+			width 100%
+			padding 40px 20px
+			
+			& + & 
+				border none 
+				border-top 1px solid rgba(107, 128, 159, 0.16);
+			
+		&__image 
+			position relative
+			left auto 
+			top auto 
+			transform none
+			margin 40px 0 -40px
+		
+		&__number 
+			&:before 
+				width 128px	
+				height 128px
+				background #c4c4c4
+				border-radius 128px
+				opacity 0.4
+		
+		img 
+			max-width 220px !important

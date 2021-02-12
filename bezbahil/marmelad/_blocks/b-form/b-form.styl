@@ -1,0 +1,161 @@
+.b-form 
+	max-width 790px
+	width 100%
+	display flex
+	flex-wrap wrap 
+	justify-content space-between
+	align-items flex-end
+	text-align left
+	
+	&__item 
+		width 31.7%
+		
+		.btn2 
+			width 100%
+			min-width 1px
+		
+		&-title 
+			margin-bottom 14px
+			color: #00abd8;
+			font-size: 12px;
+			font-weight: 700;
+			line-height: 1
+		
+		&__content 
+			position relative
+		
+		input,
+		select 
+			height: 65px;
+			background-color: white;
+			border: 1px solid #d7d7d7;
+			border-radius: 10px;
+			box-shadow: -4.5px 5.4px 18px rgba(17, 17, 17, 0.09);
+			outline none 
+			color: black;
+			font-size: 16px;
+			font-weight: 500;
+			width 100%
+			padding 0 20px
+			font-family 'Montserrat', sans-serif
+			transition .4s ease all
+			
+			&:focus 
+				border-color #acacac;
+		
+	@media screen and (max-width: 640px) 
+		&__item 
+			width 47.7%
+			
+			&--full 
+				width 100%
+				margin-bottom 18px
+			
+			&-title 
+				margin-bottom 10px
+			
+			input,
+			select 
+				height 45px
+				font-size 12px
+				padding 0 16px
+
+
+.jq-selectbox
+	width 100%
+	position relative
+	z-index 10
+	
+	&__select 
+		position relative
+		height: 65px;
+		display flex
+		align-items center
+		background-color: white;
+		border: 1px solid #d7d7d7;
+		border-radius: 10px;
+		box-shadow: -4.5px 5.4px 18px rgba(17, 17, 17, 0.09);
+		outline none 
+		color: black;
+		font-size: 16px;
+		font-weight: normal;
+		width 100%
+		padding 0 50px 0 20px
+		font-family 'Montserrat', sans-serif
+		transition .4s ease all
+		
+		@media screen and (max-width: 640px) 
+			height 45px
+			font-size 12px
+			padding-left 16px
+		
+		&-text 
+			width 100%
+			overflow: hidden;
+			user-select: none;
+			white-space: nowrap;
+			text-overflow: ellipsis;
+			
+	
+	&__trigger
+		position absolute
+		width 65px
+		top 0
+		bottom 0
+		right 0
+		
+		&:before,
+		&:after 
+			content ''
+			display block
+			position absolute
+			left 50%
+			top 50%
+			width 12px
+			height 2px
+			background-color #888
+			margin -1px 0 0 -6px 
+		
+		&:before 
+			margin-left 2px
+			transform rotate(-45deg)
+		
+		&:after
+			transform rotate(45deg)
+			margin-right 2px
+		
+	&__dropdown
+		position: absolute;
+		left 0
+		right 0
+		width 100% !important
+		box-sizing: border-box;
+		margin: 10px 0
+		padding 20px 25px 20px 20px
+		background-color: white;
+		border: 1px solid #d7d7d7;
+		border-radius: 10px;
+		box-shadow: -4.5px 5.4px 18px rgba(17, 17, 17, 0.09);
+		
+		ul 
+			position: relative;
+			overflow-y: auto;
+			overflow-x: hidden;
+			list-style: none;
+			-webkit-overflow-scrolling: touch;
+			max-height 180px
+
+
+.scrollbar-thumb
+	background-color: #00abd8 !important
+	border-radius: 3px !important
+
+.scrollbar-track
+	background transparent !important
+	
+.scrollbar-track-x
+	opacity 0
+	visibility hidden
+	
+.scrollbar-track-y
+	display block !important

@@ -1,0 +1,297 @@
+= yaml =
+pageTitle: заемщик
+href: borrower
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+
+	<div block="b-slider">
+		<div elem="content" class="site-width">
+			<div elem="inner" class="owl-carousel">
+				<div elem="block">
+					<div elem="info">
+						<div block="b-crumbs">
+							<a href="/">Главная</a>
+							<span></span>
+							Заёмщику
+						</div>
+						<div elem="title">Инвестиционные возможности для каждого</div>
+						<a elem="button" href="#callback" class="btn btn--purple">Оставить заявку</a>
+					</div>
+					<div elem="img">
+						<img src="img/pic2.gif" alt="">
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div block="b-info">
+		<div elem="inner" class="site-width">
+			<div elem="items">
+				<div elem="item">
+					<div elem="title">От 15%</div>
+					<div elem="text">Годовых</div>
+				</div>
+				<div elem="item">
+					<div elem="title">До 2 дней</div>
+					<div elem="text">Рассмотрение<br>заявки</div>
+				</div>
+				<div elem="item">
+					<div elem="title">До 9 месяцев</div>
+					<div elem="text">Срок займа</div>
+				</div>
+				<div elem="item">
+					<div elem="title">До 1 млн ₽</div>
+					<div elem="text">Без залога<br>и поручителей</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{% include 'b-links.html' %}
+	{% include 'b-work.html' %}
+	<div block="b-calc">
+		<div elem="content" class="site-width">
+			<div elem="part" >
+				<div elem="part-inner">
+					<div elem="title">Калькулятор заемщика</div>
+	
+						<div elem="tab" id="tab2">
+							<div block="s-calc" mods="z">
+								<div elem="items">
+									<div elem="item">
+										<div elem="title">Сумма займа</div>
+										<div elem="part" mods="left">
+											<div class="range3 js-borrower-summ" elem="range" data-min="1" data-max="5"></div>
+										</div>
+									</div>
+									<div elem="item">
+										<div elem="title">Срок займа</div>
+										<div elem="part" mods="left">
+											<div class="range4 js-borrower-time" elem="range" data-min="3" data-max="9"></div>
+										</div>
+									</div>
+								</div>
+								<div elem="info">
+									<div elem="info-header">
+										<div elem="middle"><span class="b-index b-monthly" data-text="₽">9 583 </span> <div elem="middle-text">Ежемесячный платеж</div></div>
+										<div elem="separator"></div>
+										<div elem="middle"><span class="b-index b-rate" data-text="%">15</span> <div elem="middle-text">Ставка</div></div>
+										<div elem="separator"></div>
+										<div elem="middle"><span class="b-index b-overpayment" data-text="₽">15 000 </span> <div elem="middle-text">Сумма переплаты</div></div>
+									</div>
+									<a elem="button" href="#" class="btn btn--white">Получить финансирование</a>
+									<div elem="text">Предварительный расчет для ставки 15%. Итоговая ставка будет назначена <br>после рассмотрения заявки</div>
+								</div>
+							</div>
+						</div>
+
+				</div>
+			</div>
+			<div elem="image" style="background-image: url(img/pic3.gif);">
+			</div>
+		</div>
+	</div>
+	{% include 'b-goal.html' %}
+	<div block="b-represent" mods="borrower" id="represent">
+		<div elem="content" class="site-width">
+			<div elem="inner">
+				<div elem="title">Лучше банка</div>
+				<div elem="list" >
+					<div elem="item">
+						<img src="img/icon14.svg" alt="">
+						<strong>От 2 дней</strong>
+						Срок сбора денег на получение займа
+					</div>
+					<div elem="item">
+						<img src="img/icon15.svg" alt="">
+						<strong>Комиссия 2%</strong>
+						Комиссия платформы от собранной суммы
+					</div>
+					<div elem="item">
+						<img src="img/icon16.svg" alt="">
+						<strong>Все процессы онлайн</strong>
+						Подтверждение с помощью ЭЦП
+					</div>
+				</div>
+				<a elem="button" href="#callback" class="btn btn--purple">Оставить заявку</a>
+			</div>
+			<div elem="image">
+				<div elem="image-block">
+					<div block="i-graph" mods="borrower">
+						<div elem="name">Сбор средств</div>
+						<div elem="item">
+							<div elem="text" class="b-index" mod="purple" data-text="₽">2 300 000</div>
+							<div elem="text" class="b-index" data-text="₽">из 2 300 000</div>
+						</div>
+						<div elem="separator"></div>
+						<div elem="item">
+							<div elem="text">34 инвестора</div>
+							<div elem="text">100%</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{% include 'b-reviews.html' %}
+	<div block="b-offer">
+		<div elem="inner" class="site-width">
+			<div elem="title">280 компаний уже привлекли инвестиции</div>
+			<div elem="items" class="owl-carousel">
+				<div elem="item">
+					<div elem="img" style="background-image: url(img/img1.jpg);"></div>
+					<div elem="predtitle">ИП Лебедева Анна Викторовна</div>
+					<div elem="price" class="b-index" data-text="₽">3 000 050 </div>
+					<div elem="more">
+						“Огромное спасибо сервису, очень удобно! Быстро заполнила заявку, отправила необходимые документы. Всего 10 дней и м...” <a href="#">Читать полностью</a>
+					</div>
+					<div elem="blocks">
+						<div elem="block">
+							<div elem="b-title">90 дней</div>
+							<div elem="b-text">Срок займа</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">24</div>
+							<div elem="b-text">Инвестора</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">27%</div>
+							<div elem="b-text">Годовых</div>
+						</div>
+					</div>
+					<div elem="last-t">Дата выдачи: 11.08.2020</div>
+				</div>
+				<div elem="item">
+					<div elem="img" style="background-image: url(img/img2.jpg);"></div>
+					<div elem="predtitle">ИП Лебедева Анна Викторовна</div>
+					<div elem="price" class="b-index" data-text="₽">300 000 </div>
+					<div elem="more">
+						“Огромное спасибо сервису, очень удобно! Быстро заполнила заявку, отправила необходимые документы. Всего 10 дней и м...” <a href="#">Читать полностью</a>
+					</div>
+					<div elem="blocks">
+						<div elem="block">
+							<div elem="b-title">90 дней</div>
+							<div elem="b-text">Срок займа</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">24</div>
+							<div elem="b-text">Инвестора</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">27%</div>
+							<div elem="b-text">Годовых</div>
+						</div>
+					</div>
+					<div elem="last-t">Дата выдачи: 11.08.2020</div>
+				</div>
+				<div elem="item">
+					<div elem="img" style="background-image: url(img/img3.jpg);"></div>
+					<div elem="predtitle">ИП Лебедева Анна Викторовна</div>
+					<div elem="price" class="b-index" data-text="₽">3 000 050 </div>
+					<div elem="more">
+						“Огромное спасибо сервису, очень удобно! Быстро заполнила заявку, отправила необходимые документы. Всего 10 дней и м...” <a href="#">Читать полностью</a>
+					</div>
+					<div elem="blocks">
+						<div elem="block">
+							<div elem="b-title">90 дней</div>
+							<div elem="b-text">Срок займа</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">24</div>
+							<div elem="b-text">Инвестора</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">27%</div>
+							<div elem="b-text">Годовых</div>
+						</div>
+					</div>
+					<div elem="last-t">Дата выдачи: 11.08.2020</div>
+				</div>
+				<div elem="item">
+					<div elem="img" style="background-image: url(img/img1.jpg);"></div>
+					<div elem="predtitle">ИП Лебедева Анна Викторовна</div>
+					<div elem="price" class="b-index" data-text="₽">3 000 050 </div>
+					<div elem="more">
+						“Огромное спасибо сервису, очень удобно! Быстро заполнила заявку, отправила необходимые документы. Всего 10 дней и м...” <a href="#">Читать полностью</a>
+					</div>
+					<div elem="blocks">
+						<div elem="block">
+							<div elem="b-title">90 дней</div>
+							<div elem="b-text">Срок займа</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">24</div>
+							<div elem="b-text">Инвестора</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">27%</div>
+							<div elem="b-text">Годовых</div>
+						</div>
+					</div>
+					<div elem="last-t">Дата выдачи: 11.08.2020</div>
+				</div>
+				<div elem="item">
+					<div elem="img" style="background-image: url(img/img2.jpg);"></div>
+					<div elem="predtitle">ИП Лебедева Анна Викторовна</div>
+					<div elem="price" class="b-index" data-text="₽">300 000 </div>
+					<div elem="more">
+						“Огромное спасибо сервису, очень удобно! Быстро заполнила заявку, отправила необходимые документы. Всего 10 дней и м...” <a href="#">Читать полностью</a>
+					</div>
+					<div elem="blocks">
+						<div elem="block">
+							<div elem="b-title">90 дней</div>
+							<div elem="b-text">Срок займа</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">24</div>
+							<div elem="b-text">Инвестора</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">27%</div>
+							<div elem="b-text">Годовых</div>
+						</div>
+					</div>
+					<div elem="last-t">Дата выдачи: 11.08.2020</div>
+				</div>
+				<div elem="item">
+					<div elem="img" style="background-image: url(img/img3.jpg);"></div>
+					<div elem="predtitle">ИП Лебедева Анна Викторовна</div>
+					<div elem="price" class="b-index" data-text="₽">3 000 050 </div>
+					<div elem="more">
+						“Огромное спасибо сервису, очень удобно! Быстро заполнила заявку, отправила необходимые документы. Всего 10 дней и м...” <a href="#">Читать полностью</a>
+					</div>
+					<div elem="blocks">
+						<div elem="block">
+							<div elem="b-title">90 дней</div>
+							<div elem="b-text">Срок займа</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">24</div>
+							<div elem="b-text">Инвестора</div>
+						</div>
+						<div elem="block">
+							<div elem="b-title">27%</div>
+							<div elem="b-text">Годовых</div>
+						</div>
+					</div>
+					<div elem="last-t">Дата выдачи: 11.08.2020</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	{% include 'b-accordion.html' %}
+	{% include 'b-request.html' %}
+	<div block="b-separator"></div>
+
+{% endblock %}

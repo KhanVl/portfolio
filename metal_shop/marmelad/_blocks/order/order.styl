@@ -1,0 +1,570 @@
+.order
+    display flex
+    align-items flex-start
+    flex-direction row-reverse
+    margin-top: -18px
+    position relative
+    &.fixed-total
+        & ^[0]
+            &__total-in
+                position fixed
+                &.absolute
+                    position absolute
+                    bottom 0
+    &__container
+        flex 1
+        margin-right 30px
+        &.total
+            margin-right 0
+            margin-top 5px
+            flex none
+            margin-bottom 30px
+            width: 297px
+    &__total-in
+        border 2px solid #D7D7D7
+        line-height 1.3
+        padding 50px 40px 50px
+        background: #fff
+        width: 297px
+            
+            
+    &__total 
+        &-item 
+            font-size 20px
+            line-height 24px
+            font-weight 600
+            margin-bottom 14px
+            span 
+                font-size 16px      
+                font-weight normal
+                width 95px
+                margin-right: 1px
+                display inline-block
+            &.price 
+                margin-top 30px
+                margin-bottom 0
+                border-top 1px solid #D7D7D7
+                line-height 38px
+                padding-top: 32px
+                font-size 32px
+                span
+                    width auto
+                    margin-right 11px
+    &__item 
+        padding-top 46px
+        // padding-bottom 46px
+        padding-bottom 55px
+        border-bottom 2px solid #D7D7D7
+        position relative
+                
+        &:first-child 
+            padding-top 0
+        &:last-child 
+            padding-bottom 0
+            border 0
+        &-title             
+            cursor pointer
+            font-size 32px
+            font-weight: 600
+            line-height 1.4
+            position relative
+            > span 
+                position absolute
+                right 10px
+                width 18px
+                height 17px
+                top 50%
+                transform translateY(-44%)
+                background: url(../img/arrow-down2.svg) center center no-repeat
+                // background-size 17px 17px
+                // &:after,
+                &:before
+                    content ""
+                    position absolute
+                    background: #000
+                &:before
+                    left 0
+                    right 0
+                    top 50%
+                    margin-top -2px
+                    height 4px
+                    display none
+                // &:after
+                //     top 0
+                //     bottom 0
+                //     left 50%
+                //     margin-left -2px
+                //     width 4px                    
+        &-content
+            display none  
+        &-container 
+            padding-top: 24px 
+        &-buttons 
+            font-size 0
+            margin-top 20px
+            .button
+                display none
+                &.change
+                    display inline-flex
+            
+        &.opened
+            & ^[0]    
+                &__item-title
+                    span 
+                        background: none
+                        &:before
+                            display block
+                &__item-content
+                    display block
+                &__item-buttons
+                    .button
+                        display inline-flex                   
+                        &.change
+                            display none
+
+
+    &__item
+        line-height 1.5
+        &-container 
+            padding-bottom: 14px
+        &.products
+            padding-bottom: 42px
+            & ^[0]    
+                &__item-container
+                    padding-bottom 0
+            
+        &.region
+            & ^[0]    
+                &__item-container
+                    padding-top: 34px
+                    padding-bottom 1px
+                &__item-field.text  
+                    margin-bottom 24px
+
+        &.delivery            
+            & ^[0]    
+                &__item-container
+                    padding-top 31px
+                    padding-bottom 1px
+                &__item-field.text  
+                    margin-bottom 32px
+        &.payment            
+            & ^[0]    
+                &__item-container
+                    padding-top 13px
+                    padding-bottom 10px
+                &__item-field.text    
+                    max-width 380px
+        &.buyer     
+            & ^[0]    
+                &__item-container
+                    padding-bottom 10px
+                    padding-top 29px
+                &__item-field
+                    margin-bottom 24px
+                    &.fbtn
+                        margin-top -8px
+                &__item-buttons
+                    margin-top 48px
+                &__item-field.text 
+                    margin-bottom 0
+            
+        &-field
+            margin-bottom 26px
+
+            input     
+                width 100%
+            textarea
+                max-width 734px    
+                width 100%
+                height 150px
+                padding-top 15px
+                padding-bottom 15px
+            &.location
+                max-width 486px
+            &.index,
+            &.coupon
+                max-width 407px
+            &.text 
+                font-size 14px  
+                color #959595    
+            &-title
+                font-size 20px
+                font-weight 600
+                margin-bottom 16px
+            &.coupon
+                margin-bottom: 24px
+            &.full-name
+                max-width 516px    
+            &.email,
+            &.phone
+                max-width 298px
+            &.has-radio    
+                font-weight 600
+            &.agreement    
+                display flex
+                max-width 725px
+                .checkbox
+                    margin-top 5px
+        
+        .cities
+            &__field 
+                position relative
+                input 
+                    padding-right 55px
+            &__icon 
+                position absolute
+                right 0    
+                top 0
+                bottom 0
+                cursor: pointer
+                width 54px
+                background: url(../img/search-icon.svg) center center no-repeat
+
+        .button    
+            &--1,
+            &--2
+                height 40px
+                min-height 40px
+                padding-left: 23px
+                padding-right 23px
+                
+            &--2
+                margin-right 32px
+                &.send
+                    height 51px
+        
+
+        .delivery
+            display flex
+            flex-wrap wrap
+            max-width 630px
+            margin-bottom: -18px
+            &__item
+                cursor: pointer
+                display flex
+                align-items center
+                margin-bottom 24px
+                width 300px
+                margin-right 30px
+                &:nth-child(2n)
+                    margin-right 0
+                    width auto
+                &-container 
+                    padding-top 8px
+                &-image
+                    width 79px
+                    height 79px
+                    padding 16px
+                    display flex
+                    justify-content center
+                    align-items center
+                    margin-right 30px
+                    border 1px solid #d7d7d7
+                &-name 
+                    font-weight 600
+                    color #000
+                    margin-bottom 12px
+                &-price
+                    color $colorAccent
+                &.checked   
+                    .delivery__item-image
+                        border-color #000
+                        
+            .radio
+                margin-right 6px
+                span 
+                    background: #000
+                
+        .payment
+            display flex
+            flex-wrap wrap
+            max-width 700px
+            &__item 
+                width 189px
+                margin-right 30px
+                margin-bottom 24px
+                font-weight 600
+                text-align: center
+                cursor pointer
+                &-icon
+                    border 1px solid #d7d7d7
+                    margin-bottom: 12px
+                    height: 100px 
+                    padding 15px
+                    display flex
+                    justify-content center 
+                    align-items center
+                &.checked                    
+                    .payment__item-icon
+                        border-color #000
+            .radio
+                margin-right 6px
+                
+        .white     
+            color #000
+            font-size 16px
+
+        .button.send
+            width 188px
+
+    @media (max-width $appTabletWidth)
+        display block
+        margin-top 0
+        &__container 
+            margin-right 0
+            &.total 
+                margin-bottom 50px
+                width auto
+        &__total-in
+            padding 20px 20px 15px
+            border 1px solid #d7d7d7
+            width auto
+                    
+        &__item
+            font-size 16px
+            padding-top 30px
+            padding-bottom 30px
+            &-title
+                font-size 25px
+                span 
+                    background-size 19px
+                                        
+        &__total-item
+            &.price 
+                padding-top 20px
+                margin-top 20px
+                font-size 28px
+
+        &__item 
+            &-field 
+                &.coupon 
+                    margin-bottom 5px
+            .delivery
+                margin-bottom 0
+    @media (max-width 640px)
+        &__item 
+            .delivery
+                &__item
+                    width 265px
+                    margin-right 15px
+                    &-image
+                        margin-right 15px
+                        width 65px
+                        height 65px
+                        padding 7px
+                    &-container 
+                        padding-top 0
+                    &-name 
+                        margin-bottom 5px
+
+    @media (max-width 540px)
+        &__total-item
+            font-size 18px
+            &.price 
+                font-size 22px
+        &__item
+            padding-top: 20px     
+            padding-bottom: 20px     
+            border-width 1px
+            &-title 
+                font-size 22px   
+            &-field 
+                margin-bottom 20px            
+                &-title 
+                    font-size 16px
+                    margin-bottom 10px
+                textarea    
+                    height 100px
+            &-buttons 
+                margin-bottom 10px    
+                
+            .white       
+                font-size 14px
+                
+            &.region,
+            &.delivery,
+            &.payment   
+                & ^[0]     
+                    &__item-field.text
+                        margin-bottom 10px
+            &.buyer            
+                & ^[0]     
+                    &__item-field
+                        margin-bottom 15px 
+                    &__item-buttons 
+                        margin-top: 20px
+                        margin-bottom 0
+
+    @media (max-width 528px)    
+        &__item 
+            .payment
+                display block
+                padding-top 10px
+                &__item
+                    &-icon 
+                        padding 10px
+                        height 80px
+    
+    @media (max-width 460px)
+        &__item 
+            .delivery
+                display block
+                &__item 
+                    width auto
+                    margin-right 0
+                    margin-bottom 20px
+            
+
+.order-completed
+    display flex
+    &__icon
+        border 1px solid #d7d7d7
+        margin-right 30px
+        display flex
+        justify-content center 
+        align-items center 
+        width 188px
+        height 188px
+        padding 20px 
+    &__container
+        flex 1
+        font-weight 600
+        line-height 1.5       
+        p 
+            margin-bottom 22px
+            
+    @media (max-width 640px)
+        &__icon 
+            width 100px
+            height 100px
+            margin-right 20px
+        &__container
+            font-weight: normal
+            p 
+                margin-bottom 15px
+                
+    @media (max-width 480px)
+        display block
+        padding-top 10px
+        &__icon 
+            margin-bottom 30px
+
+.o-products
+    display table       
+    border-collapse: collapse;
+    margin-top 6px
+    width 100%
+    &__item
+        display table-row
+        border-top 1px solid #D7D7D7
+        line-height: 1.5;
+        font-weight 600
+        &.head 
+            border 0    
+            & ^[0]
+                &__item-container
+                    padding-bottom 6px
+        &:nth-child(1)  
+            ~ 
+                & ^[0]
+                    &__item
+                        & ^[0]                              
+                            &__item-container
+                                padding-top 15px        
+                                padding-bottom 15px
+                                
+        &:nth-child(2)  
+            border-top 0
+
+        &-container
+            display table-cell
+            padding-right 20px
+            font-weight 600
+            &:nth-child(2)  
+                width 80px
+            &:last-child
+                padding-right 0
+                width 80px
+                
+    &__product
+        display flex
+        align-items center        
+        &-image
+            width 79px
+            min-width 79px
+            margin-right 30px        
+        &-info
+            max-width 300px
+            font-size 14px
+            font-weight: normal
+        &-name 
+            font-size 16px
+            font-weight 600
+            margin-bottom 2px
+            a 
+                color #000
+                text-decoration none
+                &:hover
+                    color $colorAccent
+        &-model 
+            margin-bottom 5px
+        &-params 
+            display flex
+            flex-wrap wrap 
+            margin-top 8px  
+            color #525252         
+        &-param 
+            margin-right 24px
+            &:last-child 
+                margin-right 0
+            
+    @media (max-width $appTabletWidth)
+        &__product
+            &-image
+                margin-right 20px
+            &-name    
+                font-size 16px
+                
+    @media (max-width 580px)
+        display block
+        &__item
+            display flex
+            flex-wrap wrap
+            &.head
+                display none
+            &:nth-child(1)  
+                ~ 
+                    & ^[0]
+                        &__item
+                            & ^[0]                              
+                                &__item-container
+                                    padding-bottom 12px
+                                    &:first-child
+                                        padding-bottom 0
+                                    
+            &-container 
+                display block    
+                width auto
+                font-size 18px
+                &:first-child
+                    width 100%
+                    padding-right 0
+                    padding-bottom 0
+                &:nth-child(2)  
+                    padding-left 100px
+                    width: auto
+                &:last-child
+                    width: auto
+                    
+    @media (max-width 380px)
+        &__product
+            &-image
+                min-width 65px
+                width 65px
+                margin-right 12px
+        &__item 
+            &-container         
+                &:nth-child(2)  
+                    padding-left 80px
+                    

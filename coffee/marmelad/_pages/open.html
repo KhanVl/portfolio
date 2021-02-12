@@ -1,0 +1,91 @@
+= yaml =
+pageTitle: Открытие кофейни
+bodyClasses: 
+footermin: false
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+	<div block="about" mods="{{aboutMods}}">
+		<div elem="inner">
+			<div elem="layout" mods="content">
+				<div elem="content" class="container">
+					<div elem="content-inner">
+						<div elem="path">
+							<div block="site-path" mods="{{sitePathMods}}">
+								<div elem="inner">
+									<a href="/index.html" elem="item">
+										Главная
+									</a>
+									<span elem="separator">></span>
+									Открытие кофейни
+								</div>
+							</div><!-- b:site-path -->
+						</div>
+						<div elem="title">
+							<h1>
+								Открытие кофейни
+							</h1>
+						</div>
+						<div elem="description">
+							Детальная инструкция по найму сотрудников, способы их мотивации, контроля качества их работы
+						</div>
+					</div>
+				</div>
+			</div>
+			<div elem="layout" mods="video">
+				<div elem="video-block" data-section-bg="img/openbg.jpg">
+					<img src="img/openbg.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</div><!-- b:about -->
+
+	{% include 'development.html' %}
+	{% include 'brand.html' %}
+	{% include 'accordion.html' %}
+
+	<div block="solution" mods="open">
+		<div elem="inner">
+			<div elem="layout" mods="content">
+				<div elem="content" class="container">
+					<div elem="content-inner">
+						<div elem="content-title">
+							Почему наши <br/> франчайзи <span class="green-text">зарабатывают?</span>
+						</div>
+						<div elem="content-text">
+							<p>
+								Компания предоставляет персонального менеджера, который сопровождает партнера с момента подписания договора до открытия заведения
+							</p>
+						</div>
+						<div elem="content-link" mods="default">
+							<a href="#" class="default-button _js-callback">
+								Оставить заявку
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div elem="layout" mods="img without-demo-img">
+				<div elem="img" data-section-bg="img/person2.jpg">
+					<img src="img/person2.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</div><!-- b:solution -->
+
+	{% include 'rates.html' %}
+	{% include 'push-block.html' %}
+
+{% endblock %}

@@ -1,0 +1,81 @@
+.b-say 
+	padding: 120px 
+	position relative
+	
+	&__slider 
+		position static
+	
+	&__name 
+		font-size: 56px;
+		line-height: 130%;
+		margin-bottom 80px
+	
+	&__image 
+		min-height 74px
+		padding-bottom 20px
+		
+		img 
+			width auto !important
+	
+	&__title 
+		font-weight: bold;
+		font-size: 24px;
+		line-height: 130%;
+		margin-bottom 16px
+	
+	&__text 
+		font-size: 18px;
+		line-height: 150%;
+		margin-bottom 32px
+	
+	&__date
+		font-size: 12px;
+		line-height: 150%;
+		
+	.owl-nav 
+		& > *
+			margin-top 75px
+	
+		.owl-prev 
+			left auto 
+			right 96%
+	
+		.owl-next 
+			right auto 
+			left 96%
+	
+	.owl-dots 
+		padding-top 20px
+			
+	@media screen and (max-width: 1440px) 
+	
+		.owl-nav 
+			
+			.owl-prev 
+				left 10px
+				right auto 
+			
+			.owl-next 
+				right 10px
+				left auto 
+	
+	@media screen and (max-width: 1024px) 
+		padding 80px 0
+		
+		&__name
+			margin-bottom 40px
+			font-size 32px
+		
+		&__image 
+			min-height 1px
+			
+		.owl-nav 
+			display none
+		
+		&__title 
+			font-size 18px
+			margin-bottom 5px
+		
+		&__text 
+			font-size 16px
+

@@ -1,0 +1,109 @@
+= yaml =
+pageTitle: Main
+siteName: 'HARDWICK'
+bodyMods: ''
+bodyClasses: 'main'
+scrollFixClasses: ''
+contentClasses: 'site-width'
+asideLeft: false
+asideRight: false
+mainPage: true
+layout: !!map
+    header : true
+    footer : true
+    left : false
+    right : false
+= yaml =
+
+{% extends 'app.html' %}
+{% set contentSiteWidthClass = false %}
+
+{% block beforeContentBlock %}
+{% endblock %}
+
+{% block contentBg %}
+<div class="content-bg main-page"></div>
+{% endblock %}
+
+{% block main %}
+{% include 'b-info.html' %}
+{% include 'b-galery.html' %}
+<div block="b-info">
+	<div elem="content" class="site-width">		
+		<div elem="title" class="block-title center">
+			Мы ценим <strong>своих клиентов</strong>
+		</div>
+		<div elem="items">
+			<div elem="item">
+				<div elem="item-icon"><img src="img/bl2-icon1.svg" alt=""></div>
+				<div elem="item-container">
+					<div elem="item-title">Мы всегда  <br> на связи</div>
+					<div elem="item-description">Мы используем все имеющиеся средства связи, Вы никогда не будите одиноки</div>
+				</div>
+			</div>
+			<div elem="item">
+				<div elem="item-icon"><img src="img/bl2-icon2.png" alt=""></div>
+				<div elem="item-container">
+					<div elem="item-title">Бережное отношение  <br> к клиенту</div>
+					<div elem="item-description">Мы высоко клиентоориентированы, каждый клиент для нас безгранично ценен</div>
+				</div>
+			</div>
+			<div elem="item">
+				<div elem="item-icon"><img src="img/bl2-icon3.svg" alt=""></div>
+				<div elem="item-container">
+					<div elem="item-title">Персональный  <br> менеджер</div>
+					<div elem="item-description">Ваш персональный менеджер будет нести полную ответственность за Ваше удовлетворение</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div><!-- b-info -->
+{% include 'b-tabs.html' %}
+{% include 'b-news.html' %}
+<div block="b-news" class="type-2">
+	<div elem="title" class="site-width block-title"><span>Новости <strong>Hardwick</strong></span> <a href="#">Все новости</a></div>
+	<div elem="items">
+		<div elem="items-in" class="_js-news-slider owl-carousel">			
+			<div elem="item">				
+				<a elem="item-image" href="#"><img src="img/news2-img1.jpg" alt=""></a>				
+				<div elem="item-title">
+					<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+				</div>
+				<div elem="date">31.03.2020</div>
+			</div>	
+			<div elem="item">				
+				<a elem="item-image" href="#"><img src="img/news2-img2.jpg" alt=""></a>									
+				<div elem="item-title">
+					<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+				</div>
+				<div elem="date">31.03.2020</div>
+			</div>	
+			<div elem="item">					
+				<a elem="item-image" href="#"><img src="img/news2-img3.jpg" alt=""></a>							
+				<div elem="item-title">
+					<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+				</div>
+				<div elem="date">31.03.2020</div>
+			</div>	
+			<div elem="item">				
+				<a elem="item-image" href="#"><img src="img/news2-img2.jpg" alt=""></a>				
+				<div elem="item-title">
+					<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+				</div>
+				<div elem="date">31.03.2020</div>
+			</div>	
+			<div elem="item">				
+				<a elem="item-image" href="#"><img src="img/news2-img1.jpg" alt=""></a>				
+				<div elem="item-title">
+					<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+				</div>
+				<div elem="date">31.03.2020</div>
+			</div>	
+		</div>
+	</div>
+</div><!-- b-news -->
+{% include 'b-partners.html' %}
+{% endblock %}
+
+{% block afterContentBlock %}
+{% endblock %}

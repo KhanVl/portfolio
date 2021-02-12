@@ -1,0 +1,39 @@
+= yaml =
+pageTitle: О компании 
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+{% block beforeMain %}
+
+
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block main %}
+
+{% set path = '<a href="/catalog.html"></a>Контакты'%}
+{% include 'b-path.html' %}
+{% include 'b-contact.html' %}
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block afterMain %}
+
+
+
+{% endblock %}
+

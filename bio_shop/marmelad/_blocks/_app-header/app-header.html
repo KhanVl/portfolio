@@ -1,0 +1,73 @@
+<header block="app-header">
+    <div elem="fixBlock">
+        <div elem="inner" class="site-width">
+            <a href="/static/" elem="logo"><img src="img/logo_head.svg" alt=""></a><!-- <= logo -->
+            <nav elem="mainMenu">
+                <ul class="mainMenuUl">
+                    <li><a href="#">Каталог товаров</a>
+                        <ul>
+                            <li><a href="#">Препараты</a></li>
+                            <li><a href="#">Инвентарь</a></li>
+                            <li><a href="#">Литература</a></li>
+                            <li><a href="#">Швейная продукция</a></li>
+                            <li><a href="#">Для уничтожения крыс и мышей</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">О компании</a>
+                        <ul>
+                            <li><a href="/static/history.html">История</a></li>
+                            <li><a href="#">Пирозводство</a></li>
+                            <li><a href="/static/laboratory.html">Лаборатория</a></li>
+                            <li><a href="/static/achievements.html">Достижения</a></li>
+                            <li><a href="/static/certificates.html">Сертификаты</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Сотрудничество</a>
+                        <ul>
+                            <li><a href="#">Дистрибьюторам</a></li>
+                            <li><a href="#">Карьера</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Информация</a>
+                        <ul>
+                            <li><a href="/static/companysNews.html">Новости компании</a></li>
+                            <li><a href="#">Советы по уходу</a></li>
+                            <li><a href="#">Союз пчеловодов</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Доставка и оплата</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </nav>
+            <div elem="mobBasketcontainer">
+                <div elem="mobAccount">{{ _icon('user_ico') }}<a href="#">Вход</a> / <a href="#">Регистрация</a></div><!-- <= mobAccount -->
+                <a href="#" elem="basket"><span elem="basket-icon">{{ _icon('shop_ico') }}<span elem="basket-number">1</span></span><span elem="basket-button">Корзина</span></a>
+                <a href="#" elem="menu-button" class="b-aside-menu-btn"></a><!-- <= b-aside-menu-btn -->
+            </div><!-- <= mobBasketcontainer -->
+        </div><!-- <= inner -->
+    </div><!-- <= fixBlock -->
+</header><!-- b:app-header -->
+
+<div class="b-aside-menu">
+    <div class="b-aside-menu__content">
+        <div class="b-aside-menu__navs">
+            <div class="b-aside-menu__scroller">
+                <div class="b-aside-menu__head">
+                    <a class="b-aside-menu__logo-link" href="http://{$smarty.server.HTTP_HOST}">
+                        <img class="b-aside-menu__logo" src="img/logo_head.svg">
+                    </a>
+                    <div class="b-aside-menu__close"></div>
+                </div>
+                <div class="b-aside-menu__scroller-content">
+                    <div class="b-aside-menu__phones">
+                        <a href="tel:+79854112620">+7 (985) 411-26-20</a><!-- <= phone -->
+                        <a href="tel:+74956076781">+7 (495) 607-67-81</a><!-- <= phone -->
+                        <a href="tel:+74956086481">+7 (495) 608-64-81</a><!-- <= phone -->
+                    </div><!-- <= phones -->
+                </div>
+                <div class="b-aside-menu__foot"></div>
+            </div>
+        </div>
+    </div>
+    <div class="b-aside-menu__overlay"></div>
+</div>

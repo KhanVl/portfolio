@@ -1,0 +1,54 @@
+= yaml =
+pageTitle: Квиз или лендинг?
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+
+{% block beforeMain %}
+
+
+	<div block="b-first" mods="filling">
+		<div elem="content" class="site-width">
+			<div block="b-path">
+				<a href="№">Главная</a>
+				{{ _icon('arrow-r') }}
+				<a href="№">Блог</a>
+				{{ _icon('arrow-r') }}
+				Квизе или лендинг?
+			</div><!-- b-path -->
+			<h1 elem="title">Квиз или лендинг?</h1>
+			<a href="#" elem="tag">популярно</a>
+		</div>
+	</div><!-- b-first -->
+
+
+{% endblock %}
+
+
+
+
+{% block main %}
+
+	{% include 'b-filling.html' %}	
+
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+
+
+
+
+{% include 'b-form.html' %}
+
+{% endblock %}

@@ -1,0 +1,112 @@
+.callback-form
+	text-align left
+	
+	&__inner
+		display flex
+		
+	&__layout
+		flex 1 1 auto
+		
+		&--img
+			flex 0 0 639px
+			width 639px
+			max-width 639px
+			
+		&--form
+			display flex
+			flex-direction column
+			justify-content center
+			padding 20px 64px
+			background-color #f8f8f8
+
+	&__img
+		font-size 0
+		line-height 0
+		
+		img
+			max-width 100%
+			
+	&__form-title
+		font-size 20px
+		color #000
+		font-weight 700
+		line-height 1.5
+		
+		.green-text
+			color #AFCA0B
+			
+	&__form-fields
+		margin-top 24px
+		
+	&__form-field
+		margin-top 10px
+		
+		&:first-child
+			margin-top 0
+			
+		&--input
+			input
+				background transparent
+			
+		&--privacy
+			margin-top 22px
+			display flex
+			
+			.jq-checkbox
+				border-color #AFCA0B
+				
+			label
+				color #000
+			
+		&--submit
+			margin-top 32px
+			
+			.default-button
+				background-color #000
+				color #fff
+				
+	&__submit-form-content
+		display none
+				
+	&__submit-form-title
+		font-weight 700
+		font-size 20px
+		line-height 1.5
+		color #000
+		
+	&__submit-form-text
+		margin-top 10px
+		font-weight 600
+		line-height 1.6
+		font-size 14px
+		color #000
+		
+@media all and (max-width: 1080px)
+	.callback-form
+		
+		&__layout
+			
+			&--img
+				flex 0 0 500px
+				width 500px
+				max-width 500px
+				
+@media all and (max-width: 980px)
+	.callback-form
+			
+		&__layout
+			
+			&--img
+				display none
+				
+@media all and (max-width: 480px)
+	.callback-form
+		
+		&__layout
+			
+			&--form
+				padding 40px 20px
+				
+		&__form-title
+			font-size 16px
+			line-height 1.3

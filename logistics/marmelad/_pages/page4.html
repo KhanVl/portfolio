@@ -1,0 +1,121 @@
+= yaml =
+pageTitle: Название проекта
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block beforeMain %}
+<div block="b-first">
+	<div elem="inner">
+		<div elem="content" class="site-width">
+			<div elem="info">
+				<div block="b-path">
+					<a href="#">Главная</a>
+					<span elem="separator"> > </span>
+
+					<a href="#">Проекты</a>
+					<span elem="separator"> > </span>
+					<span>Название проекта</span>
+				</div>
+				<h1 elem="title">Название проекта</h1>
+			
+			</div>
+		</div>
+	</div>
+</div>
+
+{% endblock %}
+
+
+
+
+
+{% block main %}
+
+{% include 'b-description.html' %}
+
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+
+{% include 'b-slider.html' %}
+<div block="b-projects">
+	<div elem="inner" class="site-width">
+		<h2>Другие наши проекты</h2>
+		<div class="owl-carousel" elem="items">
+			<div elem="item" style="background-image: url(img/projects-img1.png);">
+				<div elem="container">
+					<div elem="item-title">Заголовок проекта</div>
+					<div elem="block">
+						<img src="img/projects-icon1.svg">
+						<div elem="predtitle">Сборные грузы</div>
+					</div>	
+					<div elem="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo</div>
+				</div>
+			</div>	
+			<div elem="item" style="background-image: url(img/projects-img3.png);">
+				<div elem="container">
+					<div elem="item-title">Заголовок проекта</div>
+					<div elem="block">
+						<img src="img/projects-icon3.svg">
+						<div elem="predtitle">Услуги склада</div>
+					</div>	
+					<div elem="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo</div>
+				</div>
+			</div>
+			<div elem="item" style="background-image: url(img/projects-img2.png);">
+				<div elem="container">
+					<div elem="item-title">Заголовок проекта</div>
+					<div elem="block">
+						<img src="img/projects-icon2.svg">
+						<div elem="predtitle">Такелажные работы</div>
+					</div>	
+					<div elem="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo</div>
+				</div>
+			</div>
+			<div elem="item" style="background-image: url(img/projects-img1.png);">
+				<div elem="container">
+					<div elem="item-title">Заголовок проекта</div>
+					<div elem="block">
+						<img src="img/projects-icon1.svg">
+						<div elem="predtitle">Сборные грузы</div>
+					</div>	
+					<div elem="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo</div>
+				</div>
+			</div>
+			<div elem="item" style="background-image: url(img/projects-img2.png);">
+				<div elem="container">
+					<div elem="item-title">Заголовок проекта</div>
+					<div elem="block">
+						<img src="img/projects-icon2.svg">
+						<div elem="predtitle">Такелажные работы</div>
+					</div>	
+					<div elem="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo</div>
+				</div>
+			</div>
+			<div elem="item" style="background-image: url(img/projects-img3.png);">
+				<div elem="container">
+					<div elem="item-title">Заголовок проекта</div>
+					<div elem="block">
+						<img src="img/projects-icon3.svg">
+						<div elem="predtitle">Услуги склада</div>
+					</div>	
+					<div elem="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin gravida dolor sit amet lacus accumsan et viverra justo commodo</div>
+				</div>
+			</div>
+		</div>	
+		<div elem="button"><a class="btn--1" href="#">Все проекты</a></div>
+	</div>
+</div><!-- b-projects -->
+
+{% endblock %}

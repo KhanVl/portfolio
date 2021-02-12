@@ -1,0 +1,15 @@
+<svg width="79" height="79" viewBox="0 0 79 79" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="39" cy="39" r="5" stroke="#fff" stroke-width="2"/>
+<circle cx="54" cy="24" r="2" stroke="#fff" stroke-width="2"/>
+<circle cx="54" cy="54" r="2" stroke="#fff" stroke-width="2"/>
+<circle cx="24" cy="54" r="2" stroke="#fff" stroke-width="2"/>
+<circle cx="39" cy="60" r="2" stroke="#fff" stroke-width="2"/>
+<circle cx="18" cy="39" r="2" transform="rotate(90 18 39)" stroke="#fff" stroke-width="2"/>
+<circle cx="39" cy="18" r="2" stroke="#fff" stroke-width="2"/>
+<circle cx="60" cy="39" r="2" transform="rotate(90 60 39)" stroke="#fff" stroke-width="2"/>
+<circle cx="24" cy="24" r="2" stroke="#fff" stroke-width="2"/>
+<path d="M39 58V44M39 34V20" stroke="#fff" stroke-width="2"/>
+<path d="M25.5645 52.435L35.464 42.5355M42.5351 35.4644L52.4346 25.5649" stroke="#fff" stroke-width="2"/>
+<path d="M20 39L34 39M44 39L58 39" stroke="#fff" stroke-width="2"/>
+<path d="M25.5645 25.565L35.464 35.4645M42.5351 42.5356L52.4346 52.4351" stroke="#fff" stroke-width="2"/>
+</svg>

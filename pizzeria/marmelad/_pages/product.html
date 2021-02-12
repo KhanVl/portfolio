@@ -1,0 +1,25 @@
+= yaml =
+pageTitle: product	
+bodyClasses: inner
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+
+{% include 'b-docket.html' %}
+{% include 'b-meat-bird.html' %}
+{% set mods = 'slider' %}
+{% include 'b-product.html' %}
+
+{% endblock %}

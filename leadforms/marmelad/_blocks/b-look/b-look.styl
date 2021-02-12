@@ -1,0 +1,110 @@
+.b-look
+	margin-top -270px
+	padding 0 0 0 104px
+	position relative
+	z-index 1
+	background-color #f1f3f6
+	box-shadow 0 0 100000px 100000px #F1F3F6
+	counter-reset: look
+	display flex
+	
+	&__item 
+		background: #FFFFFF;
+		border-radius: 12px;
+		padding 44px 12px 12px
+		position relative
+		margin-bottom 24px
+		
+		&:before 
+			counter-increment: look;
+			content: "0" counter(look)
+			font-weight: 800;
+			font-size: 40px;
+			line-height: 48px;
+			position absolute
+			left 40px
+			top 32px
+			color: rgba(107, 128, 159, 0.18);
+
+	
+	&__title,
+	&__text 
+		padding-left 98px
+	
+	&__title 
+		font-weight: 600;
+		font-size: 18px;
+		line-height: 24px;
+		color: #6B809F;
+		margin-bottom 20px
+	
+	&__text 
+		font-size: 14px;
+		line-height: 24px;
+		max-width 720px
+		color: rgba(107, 128, 159, 0.72);
+		margin-bottom 47px	
+
+	
+	&__image 
+		font-size 0
+		line-height 0
+		
+		img 
+			border-radius: 8px;
+			width 100%
+	
+	&__button 
+		width 56px
+		height 56px
+		display flex 
+		align-items center 
+		justify-content center 
+		
+		&--prev 
+			transform rotate(180deg)
+		
+		.svg-icon 
+			fill transparent 
+			stroke #9FAFBD
+			width 12px
+	
+	&__part 
+		position relative
+		width 56px
+		margin-left 48px
+	
+	&__content 
+		flex 1 
+	
+	&__controls 
+		position sticky
+		right 0
+		top 80px
+		z-index 2
+		margin-left auto
+	
+	@media screen and (max-width: 1280px) 
+		padding-left 0
+	
+	@media screen and (max-width: 1024px) 
+		margin-right -15px
+		&__part 
+			margin-left 0
+			
+		&__title,
+		&__text 
+			padding-left 50px
+		
+		&__item 
+			padding-top 32px
+			&:before 
+				left 12px
+				font-size 28px
+				top 20px
+	
+	@media screen and (max-width: 768px) 
+		margin-top -170px
+		
+		&__text 
+			padding-left 0

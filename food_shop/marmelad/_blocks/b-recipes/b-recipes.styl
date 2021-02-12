@@ -1,0 +1,45 @@
+.b-recipes
+	&__ingredients
+		display flex
+		margin-bottom 42px
+		
+	&__img
+		margin-right 29px
+		img
+			border-radius 10px	
+			
+	&__title
+		color: #403129;	
+		font-weight: 600;
+		font-size: 17px;
+		line-height: 1.18
+		margin-bottom 10px
+	
+	&__list
+		ul
+			padding-left 20px
+			margin 0
+			font-size: 14px;
+			line-height: 1.21
+			li 
+				color #98B115;
+				margin-bottom 10px
+				span
+					color #857F71
+					
+	@media (max-width 768px)
+	
+		&__ingredients
+			flex-direction column
+			
+		&__img
+			margin-right 0
+			margin-bottom 25px
+			img
+				width 100%	
+				
+	@media (max-width 375px)
+	
+		&__ingredients
+			margin-bottom 20px							
+					

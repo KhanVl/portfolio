@@ -1,0 +1,336 @@
+= yaml =
+pageTitle: folder
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+
+<div block="b-path"><a href="/static/">Главная</a> — <a href="#">Каталог товаров</a> — <a href="#">Для пчел </a> — Против варроатоза</div><!-- /b-path -->
+
+
+<div block="b-offer" mods="catalog">
+	<aside elem="aside" >
+		<div block="b-topMenu" mods="folder">
+			<nav elem="inner">
+				<ul class="aside-nav-list">
+					<li>
+						<a href="#" class="active">КАТАЛОГ ТОВАРОВ</a>
+						<ul>
+							<li>
+								<a href="#">Препараты</a>
+								<ul>
+									<li><a href="#">Защита от блох и клещей</a></li>
+									<li><a href="#">Защита от глистов</a><ul>
+									<li><a href="#">Защита от блох и клещей</a></li>
+									<li><a href="#">Защита от глистов</a></li>
+									<li><a href="#">Антибактериальные средства</a></li>
+									<li><a href="#">Косметика</a></li>
+									<li><a href="#">Уход за глазами</a></li>
+									<li><a href="#">Уход за ушами</a></li>
+									<li><a href="#">Витаминно-минеральные комплексы</a></li>
+									<li><a href="#">Другие препараты</a></li>
+									<li><a href="#">Все препараты</a></li>
+								</ul></li>
+									<li><a href="#">Антибактериальные средства</a></li>
+									<li><a href="#">Косметика</a></li>
+									<li><a href="#">Уход за глазами</a></li>
+									<li><a href="#">Уход за ушами</a></li>
+									<li><a href="#">Витаминно-минеральные комплексы</a></li>
+									<li><a href="#">Другие препараты</a></li>
+									<li><a href="#">Все препараты</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">Для пчел</a>
+								<ul>
+									<li><a href="#">Защита от блох и клещей</a></li>
+									<li><a href="#">Защита от глистов</a></li>
+									<li><a href="#">Антибактериальные средства</a></li>
+									<li><a href="#">Косметика</a></li>
+									<li><a href="#">Уход за глазами</a></li>
+									<li><a href="#">Уход за ушами</a></li>
+									<li><a href="#">Витаминно-минеральные комплексы</a></li>
+									<li><a href="#">Другие препараты</a></li>
+									<li><a href="#">Все препараты</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">Для животных</a>
+								<ul>
+									<li><a href="#">Защита от блох и клещей</a></li>
+									<li><a href="#">Защита от глистов</a></li>
+									<li><a href="#">Антибактериальные средства</a></li>
+									<li><a href="#">Косметика</a></li>
+									<li><a href="#">Уход за глазами</a></li>
+									<li><a href="#">Уход за ушами</a></li>
+									<li><a href="#">Витаминно-минеральные комплексы</a></li>
+									<li><a href="#">Другие препараты</a></li>
+									<li><a href="#">Все препараты</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">Инвентарь</a>
+								<ul>
+									<li><a href="#">Защита от блох и клещей</a></li>
+									<li><a href="#">Защита от глистов</a></li>
+									<li><a href="#">Антибактериальные средства</a></li>
+									<li><a href="#">Косметика</a></li>
+									<li><a href="#">Уход за глазами</a></li>
+									<li><a href="#">Уход за ушами</a></li>
+									<li><a href="#">Витаминно-минеральные комплексы</a></li>
+									<li><a href="#">Другие препараты</a></li>
+									<li><a href="#">Все препараты</a></li>
+								</ul>
+							</li>
+							<li>
+								<a href="#">Литература</a>
+							</li>
+							<li>
+								<a href="#">Швейная продукция</a>
+							</li>
+							<li>
+								<a href="#">Для уничтожения крыс и мышей</a>
+							</li>
+						</ul>
+					</li>
+				</ul>
+			</nav><!-- <= inner -->
+		</div><!-- b-topMenu -->
+		<div block="b-link-wrapper" >
+			<a block="b-link" href="#">
+				<img src="img/icon_btn.png" alt="">
+				Скачать прайс-лист «Препараты»
+			</a>
+			<a block="b-link" href="#">
+				<img src="img/icon_btn.png" alt="">
+				Скачать прайс-лист «Инвентарь»
+			</a>
+		</div>
+	</aside>
+	<div elem="content" >
+		<div elem="header" >
+			<a elem="link"  href="#">для пчел</a>
+			<a elem="link" class="active" href="#">для животных</a>
+			<a elem="link"  href="#">акции</a>
+			<form elem="search" action="#">
+				<input type="text" placeholder="поиск по названию">
+				<button type="submit">	{{ _icon('search') }}</button>
+			</form>
+			<a elem="search-button" href="#">{{ _icon('search') }}</a>
+		</div>
+		<div elem="slider" >
+			
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_3.jpg);">
+						<img src="img/tovar_3.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<div elem="price" >
+							135 ₿
+						</div>
+						<div elem="amount" >
+							<a elem="amount-button" href="#" mods="minus"></a>
+							<input type="number" value="1">
+							<a elem="amount-button" href="#" mods="plus"></a>
+						</div>
+						<a elem="more" href="#">ДОБАВИТЬ В КОРЗИНУ</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_3.jpg);">
+						<img src="img/tovar_3.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<div elem="price" >
+							135 ₿
+						</div>
+						<div elem="amount" >
+							<a elem="amount-button" href="#" mods="minus"></a>
+							<input type="number" value="1">
+							<a elem="amount-button" href="#" mods="plus"></a>
+						</div>
+						<a elem="more" href="#">ДОБАВИТЬ В КОРЗИНУ</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_3.jpg);">
+						<img src="img/tovar_3.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<div elem="price" >
+							135 ₿
+						</div>
+						<div elem="amount" >
+							<a elem="amount-button" href="#" mods="minus"></a>
+							<input type="number" value="1">
+							<a elem="amount-button" href="#" mods="plus"></a>
+						</div>
+						<a elem="more" href="#">ДОБАВИТЬ В КОРЗИНУ</a>
+					</div>	
+				</div>
+			</div>
+
+			
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_3.jpg);">
+						<img src="img/tovar_3.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<div elem="price" >
+							135 ₿
+						</div>
+						<div elem="amount" >
+							<a elem="amount-button" href="#" mods="minus"></a>
+							<input type="number" value="1">
+							<a elem="amount-button" href="#" mods="plus"></a>
+						</div>
+						<a elem="more" href="#">ДОБАВИТЬ В КОРЗИНУ</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_3.jpg);">
+						<img src="img/tovar_3.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<div elem="price" >
+							135 ₿
+						</div>
+						<div elem="amount" >
+							<a elem="amount-button" href="#" mods="minus"></a>
+							<input type="number" value="1">
+							<a elem="amount-button" href="#" mods="plus"></a>
+						</div>
+						<a elem="more" href="#">ДОБАВИТЬ В КОРЗИНУ</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_3.jpg);">
+						<img src="img/tovar_3.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<div elem="price" >
+							135 ₿
+						</div>
+						<div elem="amount" >
+							<a elem="amount-button" href="#" mods="minus"></a>
+							<input type="number" value="1">
+							<a elem="amount-button" href="#" mods="plus"></a>
+						</div>
+						<a elem="more" href="#">ДОБАВИТЬ В КОРЗИНУ</a>
+					</div>	
+				</div>
+			</div>
+
+			
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_3.jpg);">
+						<img src="img/tovar_3.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<div elem="price" >
+							135 ₿
+						</div>
+						<div elem="amount" >
+							<a elem="amount-button" href="#" mods="minus"></a>
+							<input type="number" value="1">
+							<a elem="amount-button" href="#" mods="plus"></a>
+						</div>
+						<a elem="more" href="#">ДОБАВИТЬ В КОРЗИНУ</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_3.jpg);">
+						<img src="img/tovar_3.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<div elem="price" >
+							135 ₿
+						</div>
+						<div elem="amount" >
+							<a elem="amount-button" href="#" mods="minus"></a>
+							<input type="number" value="1">
+							<a elem="amount-button" href="#" mods="plus"></a>
+						</div>
+						<a elem="more" href="#">ДОБАВИТЬ В КОРЗИНУ</a>
+					</div>	
+				</div>
+			</div>
+			<div elem="slider-item" >
+				<div elem="item" mods="green">
+					<div elem="image" style="background-image: url(img/tovar_3.jpg);">
+						<img src="img/tovar_3.jpg" alt="">
+					</div>
+					<a href="/static/product.html" elem="name" >Шампунь антибактериальный</a>
+					<div elem="bottom" >
+						<div elem="text" >для профилактики и лечения заболеваний кожи</div>
+						<div elem="price" >
+							135 ₿
+						</div>
+						<div elem="amount" >
+							<a elem="amount-button" href="#" mods="minus"></a>
+							<input type="number" value="1">
+							<a elem="amount-button" href="#" mods="plus"></a>
+						</div>
+						<a elem="more" href="#">ДОБАВИТЬ В КОРЗИНУ</a>
+					</div>	
+				</div>
+			</div>
+
+		</div>	
+	    <div block="b-pagination">
+	        <div elem="items">
+	            <div elem="item" class="active">1</div><!-- <= item -->
+	            <div elem="item">2</div><!-- <= item -->
+	            <div elem="item">3</div><!-- <= item -->
+	            <div elem="item">></div><!-- <= item -->
+	        </div><!-- <= items -->
+	    </div><!-- /b-pagination -->
+	</div>
+</div><!-- b-offer -->
+	
+
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

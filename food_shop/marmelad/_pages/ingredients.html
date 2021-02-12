@@ -1,0 +1,32 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="#">Рецепты</a>
+		<div elem="separator"> > </div>
+		Суп из свинины с грибами и горошком
+	</div>
+	<h1>
+		Суп из свинины с грибами и горошком
+	</h1>
+{% include 'b-recipes.html' %}
+{% include 'b-cooking.html' %}
+{% include 'b-hint.html' %}
+
+{% endblock %}

@@ -1,0 +1,39 @@
+= yaml =
+pageTitle: Контакты
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+trash: true
+= yaml =
+
+{% extends 'app.html' %}
+
+
+{% block beforeMain %}
+<div block="b-first">
+	<div elem="inner">
+		<div elem="content" class="site-width">
+			<div elem="info">
+				<div block="b-path">
+					<a href="#">Главная</a>
+					<span elem="separator"> > </span>
+					<span>Контакты</span>
+				</div>
+				<h1 elem="title">Контакты</h1>
+			
+			</div>
+		</div>
+	</div>
+</div>
+
+{% endblock %}
+
+{% block main %}
+
+
+{% include 'b-form.html' %}
+
+{% endblock %}

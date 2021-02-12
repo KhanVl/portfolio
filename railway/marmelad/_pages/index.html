@@ -1,0 +1,257 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+
+{% include 'b-slider.html' %}
+{% include 'b-appeal.html' %}
+
+<div block="b-event" data-url="/getEvents.json" mods="anonce">
+	<h1 class="site-title">Анонсы мероприятий</h1>
+	<div elem="content" class="site-width">
+		<div elem="calendar-wrap">
+			<div elem="calendar">
+				<div class="calendar-wrapper">
+					<div class="dk-calendar dk-calendar_loading">
+						<div class="dk-calendar__holder"></div>
+					</div>
+				</div>
+			</div>	
+			<a elem="button" href="#">
+				<div elem="button-icon">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path d="M488 192H336v56c0 39.7-32.3 72-72 72s-72-32.3-72-72V126.4l-64.9 39C107.8 176.9 96 197.8 96 220.2v47.3l-80 46.2C.7 322.5-4.6 342.1 4.3 357.4l80 138.6c8.8 15.3 28.4 20.5 43.7 11.7L231.4 448H368c35.3 0 64-28.7 64-64h16c17.7 0 32-14.3 32-32v-64h8c13.3 0 24-10.7 24-24v-48c0-13.3-10.7-24-24-24zm147.7-37.4L555.7 16C546.9.7 527.3-4.5 512 4.3L408.6 64H306.4c-12 0-23.7 3.4-33.9 9.7L239 94.6c-9.4 5.8-15 16.1-15 27.1V248c0 22.1 17.9 40 40 40s40-17.9 40-40v-88h184c30.9 0 56 25.1 56 56v28.5l80-46.2c15.3-8.9 20.5-28.4 11.7-43.7z"></path></svg>
+				</div>
+				Профсоюз помог
+			</a>		
+			<a elem="button" href="#">
+				<div elem="button-icon">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M109.25 173.25c24.99-24.99 24.99-65.52 0-90.51c-24.99-24.99-65.52-24.99-90.51 0c-24.99 24.99-24.99 65.52 0 90.51c25 25 65.52 25 90.51 0zm256 165.49c-24.99-24.99-65.52-24.99-90.51 0c-24.99 24.99-24.99 65.52 0 90.51c24.99 24.99 65.52 24.99 90.51 0c25-24.99 25-65.51 0-90.51zm-1.94-231.43l-22.62-22.62c-12.5-12.5-32.76-12.5-45.25 0L20.69 359.44c-12.5 12.5-12.5 32.76 0 45.25l22.62 22.62c12.5 12.5 32.76 12.5 45.25 0l274.75-274.75c12.5-12.49 12.5-32.75 0-45.25z" /></svg>
+				</div>
+				Программа лояльности
+			</a>		
+		</div>	
+		<div elem="inner">
+			<div elem="items">
+				<div elem="item">
+					<div elem="image" style="background-image: url(img/anonce_pic.png);"><img src="img/anonce_pic.png" alt=""></div>
+					<div elem="date">
+						<div elem="num">24</div>
+						<div elem="month">Ноября</div>
+						<div elem="year">2020</div>
+					</div>	
+					<div elem="info">
+						<div elem="title">К МЕЖДУНАРОДНОМУ ДНЮ ПОЖИЛОГО ЧЕЛОВЕКА</div>
+						<div elem="text">Стало доброй традицией отмечать День матери России в Рязанском центре организации работы железнодорожных станций, железнодорожной станции Рыбное. Что может быть на свете более священным, чем имя «мама» для любого из нас. Мама, мамочка! Сколько тепла таит это святое слово! День матери – праздник вечности. Из поколения в поколение и для каждого человека мама – самый главный человек на земле. Для ребенка, подростка, юноши иль поседевшего взрослого, мама – самый родной, самый дорогой человек на свете, давший самое ценное – жизн...</div>
+						<a href="#" elem="link">Подробнее</a>
+					</div>	
+				</div>
+				<div elem="item">
+					<div elem="image" style="background-image: url(img/anonce_pic.png);"><img src="img/anonce_pic.png" alt=""></div>
+					<div elem="date">
+						<div elem="num">24</div>
+						<div elem="month">Ноября</div>
+						<div elem="year">2020</div>
+					</div>	
+					<div elem="info">
+						<div elem="title">К МЕЖДУНАРОДНОМУ ДНЮ ПОЖИЛОГО ЧЕЛОВЕКА</div>
+						<div elem="text">Турнир по мини-футболу</div>
+						<a href="#" elem="link">Подробнее</a>
+					</div>	
+				</div>
+			</div>
+		</div>	
+	</div>
+</div><!-- b-event -->
+
+
+<div block="b-profhelped">
+	<div elem="title" class="site-title">Новости</div>
+	<div elem="inner" class="site-width">
+		<div elem="items">
+			<a href="/news-inner.html" elem="item">
+				<div elem="img" style="background-image: url(img/helped/img-1.png);">
+					<img src="img/helped/img-1.png">
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img" style="background-image: url(img/helped/img-2.png);">
+					<img src="img/helped/img-2.png">
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img">
+					<iframe  src="https://www.youtube.com/embed/Gms9xMijomw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img" style="background-image: url(img/helped/img-1.png);">
+					<img src="img/helped/img-1.png">
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img" style="background-image: url(img/helped/img-1.png);">
+					<img src="img/helped/img-1.png">
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img" style="background-image: url(img/helped/img-2.png);">
+					<img src="img/helped/img-2.png">
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img">
+					<iframe src="https://www.youtube.com/embed/Gms9xMijomw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img" style="background-image: url(img/helped/img-1.png);">
+					<img src="img/helped/img-1.png">
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img" style="background-image: url(img/helped/img-1.png);">
+					<img src="img/helped/img-1.png">
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img" style="background-image: url(img/helped/img-2.png);">
+					<img src="img/helped/img-2.png">
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img">
+					<iframe src="https://www.youtube.com/embed/Gms9xMijomw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+			<a href="/news-inner.html" elem="item">
+				<div elem="img" style="background-image: url(img/helped/img-1.png);">
+					<img src="img/helped/img-1.png">
+				</div>
+				<div elem="num">
+					24 ноября 2020
+				</div>
+				<div elem="predtitle">
+					МЕСЯЧНИК «ВНИМАНИЕ, ПЕРЕЕЗД!»
+				</div>
+				<div elem="text">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean euismod bibendum laoreet. Proin
+				</div>
+			</a>
+		</div>
+	</div>
+	<div elem="button">
+		<a href="/news.html" class="btn-1">Все новости</a>
+	</div>
+</div>
+
+{% include 'b-partners.html' %}
+
+{% endblock %}

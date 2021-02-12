@@ -1,0 +1,94 @@
+.c-products
+	padding: 110px 0
+	
+	&__items 
+		display: flex 
+		flex-wrap wrap
+		padding-top 64px	
+		margin-left -2.3%
+	&__item 
+		display: flex 
+		margin-bottom 40px
+		margin-left 2.3%
+		width 31%
+		height 472px
+		text-decoration none
+		color #fff
+		padding 46px 40px 
+		align-items flex-end
+		font-weight: 600;
+		font-size: 24px;
+		line-height: 150%;
+		z-index 1
+		overflow hidden
+		position relative
+		z-index 1
+		background-size cover
+		background-repeat no-repeat
+		background-position 50% 50%
+		
+		
+		&:before 
+			content ''
+			display block
+			position absolute
+			left 0
+			right 0
+			top 0
+			bottom 0
+			background: inherit 
+			transition .4s ease all
+			z-index -1
+			
+		&:hover 
+			&:before 
+				transform scale(1.2)
+	
+	@media screen and (max-width: 1366px) 
+		
+		&__item 
+			height 300px
+			margin-bottom 25px
+			padding 20px
+			font-size 18px
+			line-height 1.2
+	
+	@media screen and (max-width: 1080px) 
+		
+		&__item 
+			height 260px
+			padding 10px
+			font-size 16px
+			
+	
+	@media screen and (max-width: 980px) 
+		padding 60px 0
+		
+		&__items
+			padding-top 20px
+		
+		&__item 
+			height 210px
+			padding 10px
+			font-size 16px
+	
+	@media screen and (max-width: 750px) 
+		
+		&__item 
+			max-width: 400px;
+			margin: 0 auto;
+			padding: 24px;
+			width 100%
+			height 400px
+			font-size 26px
+		
+		&__items 
+			margin 0
+	
+	@media screen and (max-width: 480px) 
+		
+		&__item 
+			max-width 260px
+			height 260px
+			font-size 18px
+			padding 10px

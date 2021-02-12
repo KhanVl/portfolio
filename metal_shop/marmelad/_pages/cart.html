@@ -1,0 +1,40 @@
+= yaml =
+pageTitle: Cart
+siteName: 'HARDWICK'
+bodyMods: ''
+bodyClasses: ''
+scrollFixClasses: ''
+contentClasses: 'site-width'
+asideLeft: false
+asideRight: false
+layout: !!map
+    header : true
+    footer : true
+    left : false
+    right : false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% set pageInClass = true %}
+{% set contentSiteWidthClass = true %}
+{% set pageClass = true %}
+{% set pageInClassName = 'cart' %}
+
+{% block beforeContentBlock %}
+{% endblock %}
+
+{% block contentBg %}
+{% endblock %}
+
+{% block main %}
+<div block="paths">
+	<a href="/">Главная</a> {{ _icon('arrow-right', { tag: 'span' }) }} <span>Корзина</span>
+</div><!-- paths -->
+
+<h1>Корзина</h1>
+{% include 'cart.html' %}
+{% endblock %}
+
+{% block afterContentBlock %}
+{% endblock %}

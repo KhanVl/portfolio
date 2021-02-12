@@ -1,0 +1,64 @@
+.b-form 
+	flex none
+	padding-bottom 28px
+	
+	
+	&__title 
+		font-weight 500
+		font-size 16px
+		line-height 24px
+		text-align center
+		color #000000
+		max-width 570px
+		width 100%
+		margin 0 auto
+		padding-bottom 43px
+		
+	&__items 
+		display flex 
+		flex-wrap wrap 
+		justify-content space-between
+		
+	input, textarea  
+		outline none 		
+		border 1px solid #E9E9E9
+		border-radius 5px
+		width 100%
+		padding 13px 20px
+		
+	textarea 
+		min-height 100px
+		
+	&__item 
+		width 32%
+		margin-bottom 20px 
+		&--2 
+			width 66%
+			
+	button 
+		width 100%	
+		outline none 
+		margin-bottom 20px
+		
+	&__item-text 
+		font-weight 500
+		font-size 12px
+		line-height 1.58
+		color #000000
+		max-width 370px
+		width 100%
+		text-align left
+		
+	span 
+		text-decoration underline
+		
+		
+	@media (max-width 768px)
+		&__items
+			flex-direction column
+			
+		&__item 
+			width 100%
+			
+		&__item-text 
+			margin 0 auto

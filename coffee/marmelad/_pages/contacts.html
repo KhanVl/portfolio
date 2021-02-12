@@ -1,0 +1,24 @@
+= yaml =
+pageTitle: Контакты
+bodyClasses: 
+footermin: false
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+	{% include 'c-map.html' %}
+	{% include 'c-interactive.html' %}
+	{% include 'push-block.html' %}
+
+{% endblock %}

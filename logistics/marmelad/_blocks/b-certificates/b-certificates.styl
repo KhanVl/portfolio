@@ -1,0 +1,51 @@
+.b-certificates
+	flex none 
+	
+	&__inner 
+		padding-top 60px
+		padding-bottom 70px 
+	
+	&__title 
+		margin-bottom 64px
+		
+	&__items 
+		display flex
+		align-items center
+		justify-content space-between
+		
+	.owl-next,
+	.owl-prev 
+		position absolute
+		z-index 3
+		outline none 
+		width 50px
+		height 50px
+		background #fff !important
+		box-shadow 0px 3px 6px #00000029
+		border none 
+		top 243px 
+		
+	.owl-next
+		right -25px
+		
+	.owl-prev 
+		left -25px
+		
+	.owl-nav
+		display flex !important
+		
+	@media (max-width 1280px)
+		padding-bottom 40px
+		.owl-next, 
+		.owl-prev 
+			top 100%
+			margin 0 10px
+			 
+		.owl-next 
+			left 50%
+			right auto 
+			
+		.owl-prev 
+			right 50%
+			left auto 
+			

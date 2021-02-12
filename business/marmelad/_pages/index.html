@@ -1,0 +1,49 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+{% block beforeMain %}
+
+{% include 'b-main.html' %}
+{% include 'm-filter.html' %}
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block main %}
+
+{% include 'b-benefits.html' %}
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block afterMain %}
+
+<div block="b-white" >
+	{% set button = true %}
+	{% include 'b-other.html' %}
+	{% include 'b-form.html' %}
+</div>
+{% include 'b-slider.html' %}
+
+<div block="b-white" >
+	{% include 'b-trust.html' %}
+	{% include 'b-news.html' %}
+</div>
+
+
+{% endblock %}
+

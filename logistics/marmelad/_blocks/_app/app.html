@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="{{ app.lang }}">
+
+    <head>
+
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <meta name="theme-color" content="{{ app.stylus.theme_color }}">
+
+        <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE" />
+        <meta name="format-detection" content="telephone=no">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<link type="image/png" href="favicon.png" rel="icon">
+        <link rel="preconnect" href="https://fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+        <meta name="msapplication-tap-highlight" content="no">
+
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+
+        <meta name="MobileOptimized" content="320">
+        <meta name="HandheldFriendly" content="True">
+
+        {# Open Graph #}
+        <!-- Primary Meta Tags -->
+        <meta name="title" content="{{ pageTitle }} - {{ app.package.name | capitalize}} v{{ app.package.version }} / {{ git.branch }}">
+        <meta name="description" content="{{ app.package.description }}">
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://github.com/solversgroup/marmelad">
+        <meta property="og:title" content="{{ pageTitle }}">
+        <meta property="og:description" content="{{ app.package.description }}">
+        <meta property="og:image" content="https://github.com/solversgroup/marmelad/blob/master/marmelad.svg?sanitize=true">
+
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary_large_image">
+        <meta property="twitter:url" content="https://github.com/solversgroup/marmelad">
+        <meta property="twitter:title" content="{{ pageTitle }}">
+        <meta property="twitter:description" content="{{ app.package.description }}">
+        <meta property="twitter:image" content="https://github.com/solversgroup/marmelad/blob/master/marmelad.svg?sanitize=true">
+        {# Open Graph End #}
+
+        <title>{{ pageTitle }} - {{ app.package.name | capitalize }} v{{ app.package.version }} / {{ git.branch }}</title>
+
+        <link rel="stylesheet" href="{{ app.storage }}css/app.css">
+        <link rel="stylesheet" href="{{ app.storage }}css/plugins.min.css">
+
+        {% block inlineStyles %}{% endblock %}
+
+    </head>
+
+    <body block="app" class="{{ bodyClasses }}">
+
+		{{ inlineSvgSprite() }}
+
+        <!--[if lte IE 9]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+        <![endif]-->
+
+        <div elem="wrapper">
+
+            {% include 'app-header.html' %}
+
+            <div elem="content">
+
+                {% block beforeMain %}{% endblock %}
+
+                <main elem="main" {% if trash %}{% else %}class="site-width"{% endif %}>
+                    {% block main %}{% endblock %}
+                </main><!-- e:main -->
+
+                {% block afterMain %}{% endblock %}
+
+            </div><!-- b:m-content -->
+            
+            {% include 'app-footer.html' %}
+
+        </div><!-- b:wrapper -->
+
+        {% include 'page-scroller.html' %}
+
+        <div class="remodal" data-remodal-id="popup" data-remodal-options="hashTracking: true, closeOnOutsideClick: true">
+            <div data-remodal-action="close" class="remodal-close"></div>
+            <div class="remodal-content">
+                <form block="p-form" action="#">
+                    <div elem="part" mods="items">
+                        <div elem="title">Заказ обратного звонка</div>
+                        <div elem="text">
+                            Заполните форму ниже и наши специалисты свяжутся с Вами в ближайшее время
+                        </div>
+                        <div elem="item">
+                            <img src="img/form-user.svg">
+                            <input type="text" placeholder="Имя">
+                        </div>
+                        <div elem="item">
+                            <img src="img/form-phone.svg">
+                            <input type="text" elem="phone" placeholder="Ваш телефон">
+                        </div>
+                        <button elem="button" class="btn-2">Отправить <img src="img/arrow.svg"></button>
+                        <div elem="checkbox">
+                            <input type="checkbox" id="id1">
+                            <label for="id1">
+                                Согласен на <span><a href="#">обработку персональных данных</a></span>
+                            </label>
+                        </div>
+                    </div>
+                    <div elem="part" mods="image"></div>
+                </form>
+            </div>
+        </div>
+
+        <script src="{{ app.storage }}js/vendors/jquery-3.4.1.min.js"></script>
+        <script src="{{ app.storage }}js/plugins.min.js"></script>
+        <script src="{{ app.storage }}js/app.js"></script>
+
+    </body><!-- b:w-page -->
+</html>

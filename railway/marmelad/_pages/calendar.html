@@ -1,0 +1,23 @@
+= yaml =
+pageTitle: Календарь событий
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+
+	<div block="b-path">
+		<div elem="inner" class="site-width">
+			<a href="/index.html">Главная</a>
+			<span elem="separator"> I </span>
+			<span>Календарь событий</span>
+		</div>
+	</div>
+	{% include 'b-event.html' %}
+
+{% endblock %}

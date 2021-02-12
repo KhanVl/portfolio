@@ -1,0 +1,79 @@
+.b-info
+	flex none 
+	overflow hidden
+	
+	&__content 
+		padding-bottom 90px
+		
+	
+	&__title 
+		text-align center
+	
+	
+	&__items 
+		display flex
+		align-items center
+		flex-wrap wrap 
+		justify-content space-between
+		
+		
+	&__block 
+		position relative
+		z-index 1
+		padding-bottom 28px
+	
+	&__item 
+		width 24%
+		
+	&__img 
+		height 250px
+		position relative
+		
+		img 
+			position absolute
+			left 50% 
+			top 50% 
+			transform translate(-50%, -50%)
+		
+	&__line
+		position absolute
+		z-index -1
+		top 65px
+		left 77px
+		width 343px
+
+	&__text 
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 20px;
+		text-align: center;
+		color: #4CC724;
+		
+	@media (max-width 1024px)
+		&__items 
+			max-width 640px 
+			margin 0 auto
+
+		&__content 
+			padding-bottom 30px
+
+		&__item 
+			width 50%
+			
+		&__line 
+			display none
+			
+		&__text 
+			position relative
+			z-index 2
+			
+		&__block 
+			padding-bottom 5px
+			
+	@media (max-width 480px)
+		&__item 
+			width 100%
+
+		&__items 
+			flex-direction column 
+			

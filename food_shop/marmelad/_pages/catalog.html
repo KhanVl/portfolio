@@ -1,0 +1,232 @@
+= yaml =
+pageTitle: Каталог товаров
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="#">Каталог</a>
+	</div>
+	<h1>
+		Каталог товаров
+	</h1>
+{% include 'b-folder.html' %}
+<div block="b-recomendet" mods="catalog">
+	<div elem="content">
+		<div elem="title">
+			Популярные продукты
+		</div>
+		<div elem="items">
+			<div elem="slider-item">
+				<div block="p-item">
+					<a href="#" block="b-fov">
+						{{ _icon('fov') }}
+					</a>
+					<a href="/product.html" elem="img">
+						<img src="img/n-img.png">
+					</a>
+					<div elem="title">
+						<a href="/product.html">Карри молотый</a>
+					</div>
+					<div elem="bottom">
+						<div elem="info">
+							<div elem="note">
+								30 гр / 1 шт.
+							</div>
+							<div elem="price">
+								<span style="color: #403129">30 ₽</span> /за 1 шт.
+							</div>
+						</div>
+						<a href="#" class="btn">В корзину</a>
+					</div>
+				</div>
+			</div>
+			<div elem="slider-item">
+				<div block="p-item">
+					<a href="#" block="b-fov">
+					{{ _icon('fov') }}</a>
+					<a href="/product.html" elem="img">
+						<img src="img/n-img2.png">
+					</a>
+					<div elem="title">
+						<a href="/product.html">Виноград киш-миш</a>
+					</div>
+					<div elem="bottom">
+						<div elem="info">
+							<div elem="note">
+								400 ₽ /за 1 кг 
+							</div>
+							<div elem="price">
+								<span style="color: #403129">40 ₽</span> /за 0.1кг
+							</div>
+						</div>
+						<a href="#" class="btn">В корзину</a>
+					</div>
+				</div>
+
+			</div>
+			<div elem="slider-item">
+				<div block="p-item">
+					<a href="#" block="b-fov">{{ _icon('fov') }}</a>
+					<a href="/product.html" elem="img">
+						<img src="img/n-img3.png">
+					</a>
+					<div elem="title">
+						<a href="/product.html">Томатный сок в стекле</a>
+					</div>
+					<div elem="bottom">
+						<div elem="info">
+							<div elem="note">
+								0.5 л / 1 шт.
+							</div>
+							<div elem="price">
+								<span>100 ₽</span> /за 1 шт.
+							</div>
+						</div>
+						<a href="#" class="btn">В корзину</a>
+					</div>
+				</div>
+
+			</div>
+			<div elem="slider-item">
+				<div block="p-item">
+					<a href="#" block="b-fov">{{ _icon('fov') }}</a>
+					<a href="/product.html" elem="img">
+						<img src="img/n-img4.png">
+					</a>
+					<div elem="title">
+						<a href="/product.html">Курага узбекистанская сорт Королевский</a>
+					</div>
+					<div elem="bottom">
+						<div elem="info">
+							<div elem="note">
+								290 ₽ /за 1 кг 
+							</div>
+							<div elem="price">
+								<span style="color: #403129">29 ₽</span> /за 0.1кг
+							</div>
+						</div>
+						<a href="#" class="btn">В корзину</a>
+					</div>
+				</div>
+
+			</div>
+			<div elem="slider-item">
+				<div block="p-item">
+					<a href="#" block="b-fov">
+						{{ _icon('fov') }}
+					</a>
+					<a href="/product.html" elem="img">
+						<img src="img/n-img.png">
+					</a>
+					<div elem="title">
+						<a href="/product.html">Карри молотый</a>
+					</div>
+					<div elem="bottom">
+						<div elem="info">
+							<div elem="note">
+								30 гр / 1 шт.
+							</div>
+							<div elem="price">
+								<span style="color: #403129">30 ₽</span> /за 1 шт.
+							</div>
+						</div>
+						<a href="#" class="btn">В корзину</a>
+					</div>
+				</div>
+			</div>
+			<div elem="slider-item">
+				<div block="p-item">
+					<a href="#" block="b-fov">
+					{{ _icon('fov') }}</a>
+					<a href="/product.html" elem="img">
+						<img src="img/n-img2.png">
+					</a>
+					<div elem="title">
+						<a href="/product.html">Виноград киш-миш</a>
+					</div>
+					<div elem="bottom">
+						<div elem="info">
+							<div elem="note">
+								400 ₽ /за 1 кг 
+							</div>
+							<div elem="price">
+								<span style="color: #403129">40 ₽</span> /за 0.1кг
+							</div>
+						</div>
+						<a href="#" class="btn">В корзину</a>
+					</div>
+				</div>
+
+			</div>
+			<div elem="slider-item">
+				<div block="p-item">
+					<a href="#" block="b-fov">{{ _icon('fov') }}</a>
+					<a href="/product.html" elem="img">
+						<img src="img/n-img3.png">
+					</a>
+					<div elem="title">
+						<a href="/product.html">Томатный сок в стекле</a>
+					</div>
+					<div elem="bottom">
+						<div elem="info">
+							<div elem="note">
+								0.5 л / 1 шт.
+							</div>
+							<div elem="price">
+								<span>100 ₽</span> /за 1 шт.
+							</div>
+						</div>
+						<a href="#" class="btn">В корзину</a>
+					</div>
+				</div>
+
+			</div>
+			<div elem="slider-item">
+				<div block="p-item">
+					<a href="#" block="b-fov">{{ _icon('fov') }}</a>
+					<a href="/product.html" elem="img">
+						<img src="img/n-img4.png">
+					</a>
+					<div elem="title">
+						<a href="/product.html">Курага узбекистанская сорт Королевский</a>
+						
+					</div>
+					<div elem="bottom">
+						<div elem="info">
+							<div elem="note">
+								290 ₽ /за 1 кг 
+							</div>
+							<div elem="price">
+								<span style="color: #403129">29 ₽</span> /за 0.1кг
+							</div>
+						</div>
+						<a href="#" class="btn">В корзину</a>
+					</div>
+				</div>
+
+			</div>
+
+		</div>
+	</div>
+</div><!-- b-notFound -->
+
+{% endblock %}
+
+{% block afterMain %}
+
+{% include 'b-news.html' %}
+
+{% endblock %}

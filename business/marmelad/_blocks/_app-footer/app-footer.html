@@ -1,0 +1,33 @@
+<footer block="app-footer">
+	<div elem="container">
+		<div elem="content" class="site-width">
+			<div elem="info">
+				<div elem="logo"><a href="/index.html"><img src="img/logo.svg"></a></div>
+				<nav elem="list">
+					<ul elem="menu">
+						<li><a class="active" href="/about.html">О деловом центре</a></li>
+						<li><a href="/office.html">Офисы</a></li>
+						<li><a href="/services.html">Услуги</a></li>
+						<li><a href="/news.html">Новости</a></li>
+						<li><a href="/contacts.html">Контакты</a></li>
+					</ul>
+				</nav>
+				<div elem="num">
+					<a elem="tel" href="tel:+74951722571">+7 495 172 25 71</a>
+					<a elem="button" href="#popup">Заказать звонок</a>
+				</div>
+			</div>
+			<div elem="politics">Copyright © 2020 <a href="#">Политика конфиденциальности</a></div>
+		</div>
+	</div>
+</footer><!-- b:app-footer -->
+
+
+<div class="remodal" data-remodal-id="popup" data-remodal-options="hashTracking: true, closeOnOutsideClick: true">
+	<div data-remodal-action="close" class="remodal-close"></div>
+    <div class="remodal-content">
+		{% set non = true %}
+    	{% include 'b-form.html' %}
+    	
+    </div>
+</div>

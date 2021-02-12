@@ -1,0 +1,230 @@
+.b-other
+	margin 150px 0 100px
+	overflow hidden
+	padding-bottom 50px
+	
+	&__content 
+		position relative
+	
+	&__inner 
+		margin-right -200px
+
+	&__item 
+		background-size cover
+		background-repeat no-repeat
+		background-position 50% 50%
+		max-height 758px
+		height 50vw
+		padding 50px 
+		width 100vw
+		max-width 1585px
+		box-shadow: 0px 30px 53px -17px rgba(0, 0, 0, 0.16);
+		
+	&__block 
+		background rgba(255, 255, 255, 0.46)
+		border 1px solid rgba(255, 255, 255, 0.67)
+		box-sizing border-box
+		border-radius 3px
+		max-width 512px
+		padding 70px 
+		
+		&-title 
+			font-size 46px
+			line-height 55px
+			color #1C1C1C
+			padding-bottom 30px
+			span 
+				color #0494CF
+			
+		&-text 
+			font-size 20px
+			line-height 24px
+			color #7A7A7A
+			min-height 108px 
+			padding-bottom 20px
+			span 
+				font-weight 700
+				color #0494CF
+				padding-right 5px
+
+		&-button 
+			a 
+				display inline-flex
+				align-items center
+				color #7A7A7A
+				.svg-icon 
+					margin-left 10px
+
+	&__title 
+		display flex 
+		align-items center 
+		margin-bottom 60px
+		margin-right 360px
+		flex-wrap wrap 
+		position relative 
+		z-index 2
+		
+		span 
+			margin-right 35px
+		
+		.btn-1 
+			height 45px
+			padding 5px
+			font-size 14px
+			margin-bottom -8px
+
+	&__items 
+		position static
+	
+	.owl-item 
+		opacity 0
+		transition .4s ease all 
+		
+		&.active 
+			opacity 1
+		
+
+	.owl-dots
+		margin-top 30px
+		display flex
+		align-items center
+		height 5px
+		background #EDEDED
+		margin-right 15px
+		max-width 1585px
+		
+	.owl-dot
+		flex 1 
+		height 5px
+		background #EDEDED
+		outline none 
+		transition .4s ease all
+		&:hover,
+		&.active
+			background #C4B813
+
+	.owl-stage-outer
+		overflow initial 
+	
+
+		
+	
+	.owl-nav 
+		display flex 
+		max-width 1585px
+		justify-content flex-end
+		font-family: Roboto;
+		font-size: 15px;
+		line-height: 150%;
+		position absolute 
+		top 10px
+		left 0
+		width 100%
+		
+
+		& > * 
+			width 170px
+			color: #7A7A7A !important
+			transition .4s ease all 
+			position relative 
+			border none 
+			outline none 
+			
+			svg 
+				width 63px
+				height 8px
+				fill #7A7A7A
+				transition .4s ease all 
+				position absolute 
+				bottom 6px 
+			
+			&:hover 
+				color: #C4B813 !important
+				
+				svg 
+					fill #C4B813
+								
+
+			
+			&.owl-prev 
+				padding 0 45px 0 29px !important
+				text-align right
+				
+				svg 
+					left 0 
+				
+			&.owl-next 
+				border-left 1px solid #7A7A7A !important
+				padding 0 37px 0 45px !important
+				text-align left
+				
+				svg 
+					right 0
+	
+	@media screen and (max-width: 1640px) 
+		
+		&__item,
+		.owl-dots,
+		.owl-nav 
+			max-width 95vw
+			
+	@media screen and (max-width: 1280px)
+		margin 50px 0 
+		
+			
+
+	@media screen and (max-width: 1024px)
+		margin 50px 0 0
+		&__title 
+			flex-direction column 
+			align-items flex-start 
+			margin-bottom 40px
+			.btn-1
+				margin 10px 0 0
+		
+		&__item 
+			padding 10px
+			height auto
+			min-height 40vw
+			display flex 
+		
+		&__block 
+			flex 1 0 atuo
+			width 100%
+			display flex 
+			flex-direction column 
+			max-width none
+			padding 20px
+			
+			&-button 
+				margin-top auto
+				
+				a 
+					color #ffffff 
+					font-weight 500
+					padding 15px 20px
+					background #0494CF
+					border-radius 3px
+					box-shadow 0px 8px 29px rgba(4, 148, 207, 0.2)
+
+					&:hover 
+						color #ffffff
+						background #00ADF4
+	
+	@media screen and (max-width: 768px) 
+		
+		&__block 
+			padding 10px
+			
+			&-title 
+				font-size 28px 
+				line-height 1.2
+				padding-bottom 10px
+					
+		
+		&__item,
+		.owl-dots
+			max-width calc(100vw - 30px)
+		.owl-nav 
+			display none
+			

@@ -1,0 +1,311 @@
+.cart
+    &__items
+        display table
+        width 100%
+        margin-bottom 58px
+    &__item 
+        display table-row
+        font-weight 600
+        font-size 14px
+        line-height 1.5 
+        &:nth-child(1)
+            ~  
+                & ^[0]
+                    &__item
+                        & ^[0]
+                            &__item-container
+                                &:first-child 
+                                    white-space normal
+        &:nth-child(2)
+            ~  
+                & ^[0]
+                    &__item
+                        & ^[0]
+                            &__item-container
+                                border-top 1px solid #D7D7D7
+                                    
+            
+        &-container
+            display table-cell
+            padding-right: 20px
+            padding-top 15px
+            padding-bottom 15px
+            font-size 20px
+            font-weight 600
+            vertical-align middle
+            white-space nowrap 
+            &:nth-child(3)
+                width 218px
+            &:nth-child(4)
+                width 188px
+                    
+            &.amount
+                font-size 16px
+                input 
+                    padding-bottom 2px
+            .amnt
+                display none          
+        &.head
+            & ^[0]
+                &__item-container
+                    font-size 20px   
+                    font-weight 600
+                    padding-top 0
+                    padding-bottom 24px  
+                    line-height 1
+        
+    &__product    
+        display flex
+        align-items center
+        &-image
+            width 80px
+            min-width 80px
+            margin-right: 30px
+            
+        &-name
+            font-size 16px
+            font-weight 600
+            max-width 300px           
+            a 
+                text-decoration none
+                color #000
+                &:hover
+                    color $colorAccent 
+        &-model 
+            font-size 14px
+            font-weight normal
+        &-params
+            font-weight: normal
+            padding-top 8px
+            font-size 14px            
+            display flex
+            flex-wrap wrap
+            color #525252
+        &-param
+            margin-right 24px
+            &:last-child
+                margin-right 0
+            
+    &__bot
+        border 2px solid #D7D7D7    
+        padding 0 30px 0 30px
+        &-in
+            align-items center
+            justify-content space-between   
+            display flex
+            padding 48px 0 49px
+            max-width 1062px
+            margin 0 auto
+        &-container 
+            display flex
+            align-items center
+        .button
+            height 51px
+            display flex
+            align-items center
+            padding-left 30px
+            padding-right 28px
+            .svg-icon 
+                display block
+                margin-left 16px
+                width 24px
+                height 15px
+                margin-bottom 0
+                
+    &__total-price
+        font-size 20px
+        font-weight 600
+        margin-right 102px 
+        span 
+            font-size 32px
+            font-weight: 600    
+            line-height 1.5
+            margin-left 27px    
+    
+    &__coupon
+        max-width 407px
+        width 100%
+        position relative
+        margin-right 30px
+        input 
+            width 100%
+            padding-right: 80px
+        .button
+            background: none
+            position absolute    
+            right 0
+            top 1px
+            bottom 1px
+            height auto
+            min-height 0
+            padding 0
+            width 74px
+            margin-left 0
+            svg 
+                display block
+                margin 0 auto
+    @media (max-width 1260px)
+        &__total-price 
+            margin-right 25px   
+    
+    @media (max-width $appTabletWidth)
+        &__item 
+            &.head
+                & ^[0]
+                    &__item-container 
+                        font-size 18px
+            &-container 
+                font-size 18px 
+                &:nth-child(3)
+                    width 122px
+                &:nth-child(4)
+                    width 80px
+                    padding-right 0
+                       
+                        
+        &__product-image 
+            margin-right 20px
+        .p-amount    
+            width 98px
+            span 
+                width 40px
+        
+        &__bot
+            padding-left 20px
+            padding-right 20px
+            &-in        
+                padding-top 20px
+                padding-bottom 20px
+                flex-wrap wrap
+            .button
+                padding-left 12px 
+                padding-right 6px    
+                .svg-icon 
+                    margin-left: 8px
+        &__coupon 
+            max-width 310px
+            margin-right 10px
+            input 
+                height 51px
+                padding-right 40px
+            .button 
+                width 40px
+                padding-left: 0    
+        &__total-price 
+            margin-top 6px
+            margin-right 15px
+            font-size 18px
+            span    
+                
+                font-size 20px
+                margin-left 5px
+                
+    @media (max-width 760px)
+        &__bot
+            padding 0
+            border 0
+            &-in
+                padding 0
+                display block
+            &-container 
+                justify-content center    
+                flex-wrap wrap
+                .button
+                    margin-bottom 15px
+        &__coupon
+            margin 0 auto 40px
+            max-width 340px
+            input 
+                padding-right 60px
+            .button 
+                width 60px
+        &__total-price        
+            margin-bottom: 15px
+            
+    @media (max-width 640px)
+        &__items
+            display block
+        &__item
+            display flex
+            flex-wrap wrap
+            justify-content space-between
+            align-items center
+            padding-bottom 15px
+            padding-top 15px
+            border-top 1px solid #1c1c1c
+            &.head
+                display none
+            &:nth-child(2)    
+                border 0   
+                padding-top 0 
+                ~ 
+                    & ^[0]    
+                        &__item
+                            & ^[0]
+                                &__item-container 
+                                    border 0
+                            
+            &-container
+                display block
+                border 0
+                padding-top 0
+                padding-bottom 0
+                &:first-child
+                    width 100%    
+                    padding-right 0
+                    padding-bottom 0
+                    margin-bottom 15px
+                .amnt    
+                    display inline-block
+                    margin-left 8px
+    
+        &__product-name
+            max-width 100%
+            
+    @media (max-width 380px)
+        &__items             
+            margin-bottom 30px
+        &__item             
+            &-container 
+                font-size 17px       
+                &:first-child
+                    margin-bottom 20px
+                &:nth-child(2)
+                    width 100%
+                    padding-left 77px
+                    padding-right 0
+     
+                &:nth-child(3)
+                    order 1
+                    width auto
+                    padding-right 0
+                &:nth-child(4)
+                    padding-left 77px
+                    width auto
+        &__product
+            &-container
+                font-size 16px
+            &-image
+                width auto
+                max-width 65px
+                min-width 65px
+                margin-right 12px
+        &__bot 
+            &-container 
+                text-align: center
+                display block
+        &__coupon 
+            margin-bottom 30px
+            max-width 100%
+            input
+                padding-left 10px
+                padding-right 40px
+            .button 
+                width 40px 
+                padding-right 10px   
+        &__total-price     
+            margin-right 0
+            font-size 20px
+            span 
+                font-size 24px   
+                

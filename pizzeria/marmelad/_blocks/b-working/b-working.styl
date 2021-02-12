@@ -1,0 +1,48 @@
+.b-working
+	background: #F5F5F5;
+	margin-bottom 32px
+	flex none
+	padding: 60px 0 30px 
+	&__content
+		text-align center
+		
+	&__title
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 24px;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;	
+		margin-bottom 40px
+		
+	&__items
+		display flex 
+		flex-wrap wrap	
+		
+	&__item
+		width 33.33%
+		padding 0 10px 40px
+		font-size: 16px;
+		line-height: 24px;
+		
+		&-title 
+			font-weight: 600;
+			letter-spacing: 0.05em;
+			margin-bottom: 40px;
+			text-transform: uppercase;
+			
+		&-note
+			font-weight: 500;
+
+		
+	@media (max-width 768px)
+
+		&__items
+			flex-direction column
+			align-items center	
+			
+		&__item
+			width 100%
+			padding-bottom 30px
+			
+		&__title
+			margin-bottom 25px			

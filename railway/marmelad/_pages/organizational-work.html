@@ -1,0 +1,47 @@
+= yaml =
+pageTitle: Организационная работа
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+
+<div block="b-list">
+	<div block="b-path">
+		<div elem="inner" class="site-width">
+			<a href="/index.html">Главная</a>
+			<span elem="separator"> I </span>
+			<span>Организационная работа</span>
+		</div>
+	</div>
+	<h1 elem="title" class="site-title">Организационная работа</h1>
+	<div elem="inner" class="site-width">
+		<div elem="items">
+			<a href="#" elem="item">
+				Вкладка 1
+			</a>
+			<a href="#" elem="item">
+				Вкладка 2
+			</a>
+			<a href="#" elem="item">
+				Вкладка 3
+			</a>
+			<a href="#" elem="item">
+				Вкладка 4
+			</a>
+			<a href="#" elem="item">
+				Вкладка 5
+			</a>
+			<a href="#" elem="item">
+				Вкладка 6
+			</a>
+		</div>	
+	</div>	
+</div>
+
+{% endblock %}

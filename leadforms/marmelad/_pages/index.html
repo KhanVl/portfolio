@@ -1,0 +1,377 @@
+= yaml =
+pageTitle: Главная
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+{% block head %}
+
+<!-- Leadforms script start --> 
+    <script src="https://script.leadforms.ru/v1.js" type="application/javascript"></script> 
+    <script> document.addEventListener("DOMContentLoaded", function() { Leadforms.init({ id: '3757', autoOpen: false }); }); </script> 
+<!-- Leadforms script end -->
+
+
+{% endblock %}
+
+
+
+{% block beforeMain %}
+
+{% include 'b-map.html' %}
+
+{% include 'b-steps.html' %}
+
+<div block="b-setting" mods="why" class="site-width">
+	<h3 elem="title2">Почему стоит использовать <span>LeadForms</span> виджет-квизы?</h3>
+	<div elem="content">
+		<div elem="item">
+			<div elem="icon">
+				<img src="img/icon1.svg" alt="">
+			</div>
+			<div elem="item-title">Высокая конверсия квиза</div>
+			<div elem="item-text">Активным пользователям в сети уже не интересно оставлять просто заявку на сайте, они все больше хотят интерактивных элементов и действий. Поэтому отклик на форму опроса гораздо выше, в среднем конверсия квиза составляет 22% </div>
+		</div>	
+		<div elem="item">
+			<div elem="icon">
+				<img src="img/icon2.svg" alt="">
+			</div>
+			<div elem="item-title">Бесплатные 10 заявок</div>
+			<div elem="item-text">Для того, что бы вы действительно оценили и проанализировали конверсию нашего сервиса. Достаточно просто зарегистрироваться.  </div>
+		</div>	
+		<div elem="item">
+			<div elem="icon">
+				<img src="img/icon3.svg" alt="">
+			</div>
+			<div elem="item-title">Неограниченное число форм</div>
+			<div elem="item-text">Если у вас несколько посадочных страниц, под каждую вы можете создать свой конструктор квиз. </div>
+		</div>	
+		<div elem="item">
+			<div elem="icon">
+				<img src="img/icon4.svg" alt="">
+			</div>
+			<div elem="item-title">Получайте больше заявок</div>
+			<div elem="item-text">Не упускайте потенциальных клиентов, настройка LeadForms занимает не более 15 минут, а разместив виджет на сайт, вы получите в 6 раз больше заявок. </div>
+		</div>	
+	</div>	
+</div><!-- b-setting -->
+
+{% include 'b-integration.html' %}
+{% include 'b-work.html' %}
+
+<div block="b-tabs">
+	<div elem="content" class="site-width">
+		<h3 elem="title">У нас есть <span>примеры квизов</span> из <br>любой области</h3>
+		<div elem="list">
+			<div elem="list-wrap">
+				{{ _icon('arrow-d') }}
+				<div elem="list-title" data-type="services">Услуги</div>
+				<div elem="list-title" data-type="entertainment">Развлечения</div>
+				<div elem="list-title" data-type="building" class="is-active">Строительство и ремонт</div>
+				<div elem="list-title" data-type="commerce">e-commerce</div>
+			</div>
+			<div elem="list-block">
+				<div elem="list-item" data-type="services">Услуги</div>
+				<div elem="list-item" data-type="entertainment">Развлечения</div>
+				<div elem="list-item" data-type="building" class="is-active">Строительство и ремонт</div>
+				<div elem="list-item" data-type="commerce">e-commerce</div>
+			</div>	
+		</div>	
+		<div elem="item" style="display: none;" data-type="services">
+			<div elem="block">
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project1.jpg);">
+						<div elem="label">новинка</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Идеальный пол для любого помещения
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						3 минуты прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project2.jpg);">
+						<div elem="label">актуальное</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Блочные коттеджи по финской технологии
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						6 минут прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project3.jpg);">
+						<div elem="label">популярно</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Авторские обои для вашей квартиры
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						2 минуты на прочтение
+					</div>
+				</a>	
+
+			</div>
+		</div>	
+		<div elem="item" style="display: none;" data-type="entertainment">
+			<div elem="block">
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project1.jpg);">
+						<div elem="label">новинка</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Идеальный пол для любого помещения
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						3 минуты прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project2.jpg);">
+						<div elem="label">актуальное</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Блочные коттеджи по финской технологии
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						6 минут прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project3.jpg);">
+						<div elem="label">популярно</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Авторские обои для вашей квартиры
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						2 минуты на прочтение
+					</div>
+				</a>	
+
+			</div>
+		</div>	
+		<div elem="item" style="display: block;" data-type="building" class="is-active">
+			<div elem="block">
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project1.jpg);">
+						<div elem="label">новинка</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Идеальный пол для любого помещения
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						3 минуты прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project2.jpg);">
+						<div elem="label">актуальное</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Блочные коттеджи по финской технологии
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						6 минут прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project3.jpg);">
+						<div elem="label">популярно</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Авторские обои для вашей квартиры
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						2 минуты на прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project1.jpg);">
+						<div elem="label">новинка</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Идеальный пол для любого помещения
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						3 минуты прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project2.jpg);">
+						<div elem="label">актуальное</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Блочные коттеджи по финской технологии
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						6 минут прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project3.jpg);">
+						<div elem="label">популярно</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Авторские обои для вашей квартиры
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						2 минуты на прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project3.jpg);">
+						<div elem="label">популярно</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Авторские обои для вашей квартиры
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						2 минуты на прочтение
+					</div>
+				</a>	
+
+			</div>
+		</div>	
+		<div elem="item" style="display: none;" data-type="commerce">
+			<div elem="block">
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project1.jpg);">
+						<div elem="label">новинка</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Идеальный пол для любого помещения
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						3 минуты прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project2.jpg);">
+						<div elem="label">актуальное</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Блочные коттеджи по финской технологии
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						6 минут прочтение
+					</div>
+				</a>	
+				<a href="#" block="b-product" >
+					<div elem="image" style="background-image: url(img/project3.jpg);">
+						<div elem="label">популярно</div>
+						<div elem="more">смотреть {{ _icon('arrow-green') }}</div>
+					</div>
+					<div elem="text">
+						Авторские обои для вашей квартиры
+					</div>
+					<div elem="time">
+						{{ _icon('clock') }}
+						2 минуты на прочтение
+					</div>
+				</a>	
+
+			</div>
+		</div>
+	</div>
+</div><!-- b-tabs -->
+
+{% include 'b-block.html' %}
+
+{% include 'b-conversion.html' %}
+
+{% include 'b-result.html' %}
+
+<div block="b-tabs" mods="tariffs">
+	<div elem="content" class="site-width">
+		<h3 elem="title">Наши тарифы</h3>
+		<div elem="list">
+			<div elem="list-wrap">
+				{{ _icon('arrow-d') }}
+				<div elem="list-title" data-type="applications" class="is-active">За заявки</div>
+				<div elem="list-title" data-type="unlimited">Безлимит</div>
+			</div>
+			<div elem="list-block">
+				<div elem="list-item" data-type="applications" class="is-active">За заявки</div>
+				<div elem="list-item" data-type="unlimited">Безлимит</div>
+			</div>	
+		</div>	
+		<div elem="item" data-type="applications" class="is-active">
+			<div elem="block">
+				<div elem="text">Платите только за заявки. Выберите свой тарифный план.</div>
+				{% include 'b-tariffs.html' %}
+			</div>
+		</div>	
+		<div elem="item" data-type="unlimited">
+			<div elem="block">
+				{% include 'b-tariffs.html' %}
+			</div>
+		</div>	
+	</div>
+</div><!-- b-tabs -->
+
+{% include 'b-quiz.html' %}
+
+{% endblock %}
+
+
+
+
+{% block main %}
+
+{% include 'b-setting.html' %}
+{% include 'b-text.html' %}
+
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+
+
+
+
+{% include 'b-tabs.html' %}
+{% include 'b-form.html' %}
+
+{% endblock %}

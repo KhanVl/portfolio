@@ -1,0 +1,484 @@
+.remodal-overlay.selection 
+    padding 0
+    background: $colorPrimary
+    .remodal-close
+        top 30px
+
+.remodal-overlay
+    @media (max-width 420px)
+        padding 12px
+
+.remodal
+    &.feedback
+        width 100%
+        max-width 625px
+        @media (max-width $appTabletWidth)
+            max-width 485px
+            background-position: 114% 114%
+    &.selection-container     
+        background: none
+        padding 0 0 80px 0
+        width 100%
+    &.type-2
+        background-image: url(../img/triangle3.svg)
+        background-position: 109% 109%
+        background-repeat no-repeat
+            
+    .form       
+        display flex
+        align-items center
+        
+        input,
+        textarea
+            background: none
+            width 100%
+        button 
+            width 100%  
+            max-width 178px
+        .remodal-close
+            width 157px 
+            display flex
+            align-items center
+            justify-content center
+        &__container
+            &--success  
+                display none
+    &.success
+        .form
+            &__container
+                display none
+                &--success
+                    display block       
+    @media (max-width $appTabletWidth)
+        padding 20px 30px 30px
+        &.type-2
+            padding 20px 30px 30px
+        > .remodal-close
+            top 10px 
+            right 10px
+            svg
+                display block
+            
+        &.selection-container 
+            padding-bottom 0
+            max-width 768px
+            .remodal-close
+                right 30px    
+            
+    @media (max-width 460px)
+        &.selection-container 
+            .remodal-close
+                top 20px
+                right 20px
+        
+    
+    @media (max-width 420px)
+        &-overlay
+            padding 10px 
+        &.type-2
+            padding 30px 20px 20px
+                
+.b-selection
+    &__in 
+        padding-top: 80px
+        padding-botom: 80px        
+    &__head
+        display flex
+        justify-content space-between
+        align-items center   
+    &__title,
+    &__info
+        margin-bottom 80px 
+    &__title 
+        font-weight 600
+    &__info
+        line-height 1.5
+        font-size 14px
+        max-width 384px
+        display flex
+        align-items center  
+        &-icon 
+            margin-right 31px
+            min-width 79px
+            position relative
+            &:after
+                content ""
+                position absolute
+                right -10px 
+                top 12px
+                width 35px
+                height 15px
+                background: url(../img/pro.svg) center center no-repeat
+                
+    &__items
+        display flex
+        flex-wrap wrap
+    &__size-line            
+        margin -30px 0 0
+        width 100%
+        height: 60px
+        background: url(../img/s-line.svg) center center no-repeat
+        background-size 100%
+    &__item
+        width 20%
+        padding 45px 0 30px
+        min-height 335px
+        &.type-2
+            & ^[0]            
+                &__item-sub-title
+                    color #AA7D27
+                    .ar 
+                        background: #AA7D27
+                        &:after
+                            border-right-color #AA7D27
+                &__item-text
+                    margin-bottom 16px
+
+
+        &:nth-child(1) 
+        &:nth-child(7) 
+            & ^[0]
+                &__item-sub-title
+                    padding-left 30px            
+            
+        &:nth-child(2),
+        &:nth-child(8)
+            & ^[0]
+                &__item-sub-title
+                    .ar 
+                        margin-right 20px
+                        &:after
+                            display none
+            
+        &:nth-child(3)
+            & ^[0]
+                &__item-sub-title
+                    margin-left 2px
+                    
+        &:nth-child(9)
+            & ^[0]
+                &__item-sub-title
+                    margin-left 39px
+
+            
+        &:nth-child(4),
+        &:nth-child(10)
+            & ^[0]
+                &__item-sub-title
+                    .ar
+                        margin-left:  30px
+                        &:after            
+                            display none      
+                    
+        &:nth-child(5),
+        &:nth-child(11)
+            & ^[0]
+                &__item-sub-title
+                    text-align: right
+                    padding-right 4px
+                    .tx
+                        margin-left: 14px 
+                        margin-right 20px
+                    .ar 
+                        &:after                   
+                            left auto 
+                            right -3px     
+                            border-right 0
+                            
+        &:nth-child(5)
+            & ^[0]
+                &__item-sub-title
+                    .ar 
+                        &:after                   
+                            border-left 10px solid #3E8F37    
+                            
+        &:nth-child(11)            
+            & ^[0]
+                &__item-sub-title
+                    .ar 
+                        &:after                   
+                            border-left 10px solid #AA7D27    
+    &__item
+        position relative
+        &:after
+            content ""
+            position absolute
+            left 0
+            top 0
+            right 0
+            bottom 0
+            z-index -1
+        &.hover
+            &:after
+                background: linear-gradient(#3e8f37, #1f6919);
+            & ^[0]
+                &__item-title, 
+                &__item-sub-title,
+                &__item-size
+                    color #fff
+                &__item-title
+                    span 
+                        color #043200      
+            .p-amount,
+            button 
+                opacity: 1
+                
+        &.type-2
+            padding-top 30px
+            &.hover 
+                &:after                     
+                    background: linear-gradient(#1f6919, #3e8f37);
+                    
+        &-title 
+            font-size 48px
+            font-weight 600
+            color #3E8F37
+            line-height 1
+            margin-bottom 32px
+            white-space nowrap 
+            span 
+                color #336B2E
+                font-size 20px
+                margin-left: 0
+        
+        &-title, 
+        &-size,
+        &-text,
+        &-price
+            padding-left 30px
+            padding-right 30px
+
+        &-sub-title,
+        &-size,
+        &-text
+            line-height 1.5
+            
+        &-sub-title 
+            font-size 20px
+            margin-bottom 22px
+            color #3E8F37
+            font-weight 600
+            white-space nowrap
+            height 35px
+            display flex
+            align-items center
+            br 
+                display none
+            .tx 
+                margin-right 20px
+            .ar    
+                height: 2px 
+                margin-top 4px
+                background: #3E8F37
+                flex 1
+                position relative
+                &:after
+                    content ""
+                    position absolute
+                    left -7px
+                    top -4px
+                    border 5px solid transparent 
+                    border-right 10px solid #3E8F37
+                    
+        &-size,
+        &-text
+            font-size 14px
+
+        &-size
+            font-weight 600
+            color #3E8F37
+            margin-bottom 8px
+            
+        &-text
+            font-size 14px
+            font-weight: normal
+        &-price
+            display flex
+            justify-content space-between
+            align-items center
+            margin-bottom 46px
+            span 
+                font-size 20px
+                font-weight 600
+        &-img 
+            position absolute
+            left 30px
+            bottom -22px
+        .p-amount 
+            opacity: 0
+            width 102px
+            &__control
+                height 27px
+                border-color #fff
+                &.minus
+                    margin-right 4px
+                &.plus
+                    margin-left 4px
+                &:hover 
+                    background: none
+                &:before,
+                &:after
+                    background: #fff
+                &:before
+                    top 12px
+                &:after
+                    top 8px
+            span 
+                width 50px        
+                border-color #fff
+                height: 27px
+                font-size 16px
+                input
+                    height: 27px            
+                    padding-bottom 4px        
+                    display block
+                    background: none
+                    min-height 0
+                    color #fff
+        button
+            width 100%
+            max-width: 171px 
+            padding-left 10px
+            padding-right 10px
+            background: none
+            border 1px solid #fff
+            margin 0 auto
+            display block
+            opacity: 0
+            transition all 0s ease
+            &:before
+                content ""
+                width: 16px 
+                height 16px
+                background: url(../img/cart-icon.svg) center center no-repeat
+                display inline-block
+                vertical-align middle
+                margin-right 16px
+            &:hover
+                background: #287421
+                
+    @media (max-width $appTabletWidth)        
+        &__in 
+            padding-top 80px
+            padding-bottom 30px
+        &__head 
+            display block
+        &__title 
+            line-height 1.2
+            padding-right 60px
+            br 
+                display none
+        &__info    
+            margin-bottom 50px
+            &-icon 
+                margin-right 20px
+                min-width 50px
+                width 50px
+                &:after
+                    top 0      
+
+        &__item 
+            padding-top 20px
+            padding-bottom 50px
+            min-height 260px
+            &.type-2
+                padding-top 18px
+            &-title,
+            &-size,
+            &-text,
+            &-price
+                padding-left 12px
+                padding-right 12px
+            &-title
+                font-size 20px
+                margin-bottom 20px
+                span 
+                    font-size 16px
+                    margin-left 5px
+                
+            &-sub-title
+                padding-left 0
+                margin-bottom 15px
+                font-size 15px
+                line-height 18px    
+                text-align center
+                br 
+                    display block
+            
+            &-text 
+                font-size 12px                
+            &-price
+                display block
+                margin-bottom 15px
+                span
+                    font-size 18px
+                    display block
+                    margin-bottom 10px
+
+            &-img 
+                left 12px
+
+            &:nth-child(1),        
+            &:nth-child(7)        
+                & ^[0]
+                    &__item-sub-title 
+                        padding-left 12px
+                        padding-right 0
+            &:nth-child(3)        
+                & ^[0]
+                    &__item-sub-title 
+                        padding-left 17px
+                        font-size 14px
+                        
+            &:nth-child(9)
+                & ^[0]
+                    &__item-sub-title 
+                        margin-left 12px
+                        font-size 14px
+                        
+            .img1
+                height: 22px                
+            .img2
+                height: 28px
+            .img3
+                height: 35px
+            .img4
+                height: 42px
+            .img5
+                height 50px            
+        &__size-line
+            height 30px            
+            margin-top -15px
+            margin-bottom 11px
+        .p-amount
+            margin-left auto                
+            margin-right auto      
+            width 120px          
+            justify-content space-between
+        button 
+            max-width 120px
+            font-size 14px
+            &:before 
+                margin-right 10px
+                
+    @media (max-width 760px)
+        &__in 
+            padding-bottom: 10px
+            padding-top 20px
+        &__title 
+            padding-right 60px
+        &__itemsw
+            overflow-x: auto
+            padding-bottom 20px
+        &__items
+            width 740px
+            padding-left 0
+            padding-right 20px
+
+    @media (max-width 460px)
+        &__in 
+            padding-top 20px
+            
+    @media (max-width 420px)
+        &__items 
+            padding-right 12px

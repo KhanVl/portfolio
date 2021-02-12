@@ -1,0 +1,224 @@
+= yaml =
+pageTitle: main
+bodyClasses: inner
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+<div block="b-stocks" mods="slider">
+	<div elem="inner" class="site-width">
+		<div elem="content">
+			<div elem="content-items">
+				<div elem="content-item">
+					<div elem="item-title">Влюбленным <br> в еду</div>
+					<div elem="item-img"><img src="img/img.svg"></div>
+				</div>
+				<div elem="content-item">
+					<div elem="item-title">Влюбленным <br> в еду</div>
+					<div elem="item-img"><img src="img/img.svg"></div>
+				</div>	
+				<div elem="content-item">
+					<div elem="item-title">Влюбленным <br> в еду</div>
+					<div elem="item-img"><img src="img/img.svg"></div>
+				</div>	
+			</div>	
+		</div>
+	</div>
+</div><!-- b-stocks -->
+
+<div block="b-docket" mods="folder">
+	<div block="b-filter">
+		<h1 elem="title" >ВСЕ ПОЗИЦИИ <span>(230)</span></h1>
+		<a elem="open" href="#">Фильтр{{ _icon('shape') }}</a>
+		<div elem="content" >
+			<a elem="close" href="#">{{ _icon('shape') }}</a>
+			<a elem="button" href='#' class="is-active">
+				Цена
+				{{ _icon('price') }}
+			</a>
+			<a elem="button" href='#'>
+				Рейтинг
+				{{ _icon('rating') }}
+			</a>
+			<a elem="button" href='#'>Акции</a>
+			<a elem="button" href='#'>Новинки</a>
+		</div>
+	</div>
+</div><!-- b-docket -->
+
+<div block="b-product">
+	<div elem="inner">
+		<div elem="items" mods="folder">
+			{% for i in range(0, 3) -%}
+			<div elem="item">
+				<div elem="img" style="background-image: url(img/pizza1.png)">
+					<img src="img/pizza1.png">
+					<div class="b-labels">
+						<div class="b-new">new</div>
+					</div>
+					<a href="#" class="b-fav">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z" />
+						</svg>
+					</a>
+				</div>
+				<div elem="header">
+					<div elem="description">Пармеджано</div>
+					<div elem="composition" >
+						<div elem="composition-title" data-open="Состав" data-close="Закрыть состав"></div>
+						<div elem="composition-block" >Баклажаны, моцарелла копченая, чеснок, моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное</div>
+					</div>
+				</div>
+				<div elem="products">
+					<div elem="product">
+						<div elem="product-text">
+							<div elem="product-img"><img src="img/pizza22.svg"></div>
+							22 см (500 гр)
+						</div>
+						<div elem="product-summ">500 ₽</div>
+						<a href="#" class="btn btn--1" elem="button">Добавить</a>
+					</div>	
+					<div elem="product">
+						<div elem="product-text">
+							<div elem="product-img"><img src="img/pizza30.svg"></div>
+							30 см (720 гр)
+						</div>
+						<div elem="product-summ">700 ₽</div>
+						<a href="#" class="btn btn--1" elem="button">Добавить</a>
+					</div>
+				</div>	
+				<a href="#" elem="topping"><span>+</span> добавить топпинг</a>	
+			</div>
+			<div elem="item">
+				<div elem="img" style="background-image: url(img/pizza2.png)">
+					<img src="img/pizza2.png">
+					<div class="b-labels">
+						<div class="b-new">new</div>
+					</div>
+					<a href="#" class="b-fav">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z" />
+						</svg>
+					</a>
+				</div>
+				<div elem="header">
+					<div elem="description">Пармеджано <span>/ 500 гр</span></div>
+					<div elem="composition" >
+						<div elem="composition-title" data-open="Состав" data-close="Закрыть состав"></div>
+						<div elem="composition-block" >Баклажаны, моцарелла копченая, чеснок, моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное</div>
+					</div>
+				</div>
+				<div elem="products">
+					<div elem="product">
+						<div elem="product-text">
+							<div elem="product-img"><img src="img/pizza22.svg"></div>
+							22 см (500 гр)
+						</div>
+						<div elem="product-summ">500 ₽</div>
+						<a href="#" class="btn btn--1" elem="button">Добавить</a>
+					</div>	
+					<div elem="product">
+						<div elem="product-text">
+							<div elem="product-img"><img src="img/pizza30.svg"></div>
+							30 см (720 гр)
+						</div>
+						<div elem="product-summ">700 ₽</div>
+						<a href="#" class="btn btn--1" elem="button">Добавить</a>
+					</div>
+				</div>	
+				<a href="#" elem="topping"><span>+ </span> добавить топпинг</a>	
+			</div>
+			<div elem="item">
+				<div elem="img" style="background-image: url(img/pizza3.png)">
+					<img src="img/pizza3.png">
+					<div class="b-labels">
+						<div class="b-new">new</div>
+					</div>
+					<a href="#" class="b-fav">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z" />
+						</svg>
+					</a>
+				</div>
+				<div elem="header">
+					<div elem="description">Пармеджано <span>/ 500 гр</span></div>
+					<div elem="composition" >
+						<div elem="composition-title" data-open="Состав" data-close="Закрыть состав"></div>
+						<div elem="composition-block" >Баклажаны, моцарелла копченая, чеснок, моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное</div>
+					</div>
+				</div>
+				<div elem="products">
+					<div elem="product">
+						<div elem="product-text">
+							<div elem="product-img"><img src="img/pizza22.svg"></div>
+							22 см (500 гр)
+						</div>
+						<div elem="product-summ">500 ₽</div>
+						<a href="#" class="btn btn--1" elem="button">Добавить</a>
+					</div>	
+					<div elem="product">
+						<div elem="product-text">
+							<div elem="product-img"><img src="img/pizza30.svg"></div>
+							30 см (720 гр)
+						</div>
+						<div elem="product-summ">700 ₽</div>
+						<a href="#" class="btn btn--1" elem="button">Добавить</a>
+					</div>
+				</div>	
+				<a href="#" elem="topping"><span>+</span> добавить топпинг</a>	
+			</div>
+			<div elem="item">
+				<div elem="img" style="background-image: url(img/pizza4.png)">
+					<img src="img/pizza4.png">
+					<div class="b-labels">
+						<div class="b-new">new</div>
+					</div>
+					<a href="#" class="b-fav">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z" />
+						</svg>
+					</a>
+				</div>
+				<div elem="header">
+					<div elem="description">Пармеджано</div>
+					<div elem="composition" >
+						<div elem="composition-title" data-open="Состав" data-close="Закрыть состав"></div>
+						<div elem="composition-block" >Баклажаны, моцарелла копченая, чеснок, моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное</div>
+					</div>
+				</div>
+				<div elem="products">
+					<div elem="product">
+						<div elem="product-text">
+							<div elem="product-img"><img src="img/pizza22.svg"></div>
+							22 см (500 гр)
+						</div>
+						<div elem="product-summ">500 ₽</div>
+						<a href="#" class="btn btn--1" elem="button">Добавить</a>
+					</div>	
+					<div elem="product">
+						<div elem="product-text">
+							<div elem="product-img"><img src="img/pizza30.svg"></div>
+							30 см (720 гр)
+						</div>
+						<div elem="product-summ">700 ₽</div>
+						<a href="#" class="btn btn--1" elem="button">Добавить</a>
+					</div>
+				</div>	
+				<a href="#" elem="topping"><span>+</span> добавить топпинг</a>	
+			</div>
+			{%- endfor %}
+		</div>	
+	</div>
+</div><!-- b-product -->
+
+{% endblock %}

@@ -1,0 +1,85 @@
+.checkblock
+	background-color #000
+	position relative
+	z-index 2
+	
+	&__inner
+		padding-bottom 45px
+	
+	&__items
+		display flex
+		
+	&__item
+		flex 0 0 25%
+		width 25%
+		max-width 25%
+		padding-right 20px
+		
+	&__item-check
+		border-radius 50%
+		width 24px
+		height 24px
+		margin-top -12px
+		background: linear-gradient(90deg, #DBFF00 0%, #EBFF71 100%), #AFCA0B;
+		position relative
+		
+		&:before
+			content ""
+			display block
+			position absolute
+			top 6px
+			left 6px
+			width 12px
+			height 7px
+			border-bottom 2px solid #000
+			border-left 2px solid #000
+			transform rotate(-50deg)
+			
+	&__item-title
+		margin-top 12px
+		font-size 24px
+		font-weight 700
+		line-height 1.5
+		color #fff
+		
+	&__item-description
+		font-size 16px
+		line-height 1.6
+		font-weight 600
+		color #d5d5d5
+		margin-top 5px
+		
+@media all and (max-width: 980px)
+	.checkblock
+		
+		&__item-title
+			font-size 20px
+			
+		&__item-description
+			font-size 14px
+			
+@media all and (max-width: 750px)
+	.checkblock
+		
+		&__items
+			flex-wrap wrap
+			
+		&__item
+			flex 0 0 50%
+			width 50%
+			max-width 50%
+			
+			&:nth-child(3),&:nth-child(4)
+				margin-top 30px
+				
+@media all and (max-width: 480px)
+	.checkblock
+		
+		&__item
+			padding-right 5px
+		
+		&__item-title
+			font-size 16px
+			
+		&__item-description
+			font-size 13px

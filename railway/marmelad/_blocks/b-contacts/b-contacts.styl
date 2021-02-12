@@ -1,0 +1,74 @@
+.b-contacts
+	
+	
+	&__title 
+		margin-bottom 64px
+		
+	&__container 
+		position relative
+		z-index 1
+		
+		
+	&__map 
+		iframe 
+			width 100%
+			border none 
+			min-height 642px 
+			
+	&__block 
+		position absolute
+		z-index 2
+		background #fff
+		border-radius 17px 
+		top 0
+		padding 85px 99px 85px 80px 
+		margin-top 108px
+		
+	&__item 
+		margin-bottom 10px
+		&:last-child 
+			margin-bottom 0
+	
+		
+	&__predtitle 
+		font-size 14px
+		line-height 25px
+		color #5A5A5A
+		padding-bottom 9px
+		img 
+			margin-right 7px
+		
+	&__text 
+		font-size 14px
+		line-height 25px
+		color #1A1A1A
+		font-weight 600
+		transition .4s ease all
+		span 
+			font-size 20px
+		
+	&__tel 
+		border 3px solid #3485FF
+		border-radius 50%
+		padding 2px 
+		
+	@media screen and (max-width: 1024px)
+		padding-bottom 20px
+		
+		&__block
+			position relative
+			order -1 
+			margin-top 20px
+			padding 50px 
+			
+	@media screen and (max-width: 480px)
+		&__text 
+			font-size 12px
+			line-height 1.5
+			
+		&__predtitle 
+			line-height 1.5
+			padding-bottom 5px
+			
+
+		

@@ -1,0 +1,55 @@
+= yaml =
+pageTitle: Мои отзывы
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="/cabinet.html">Личный кабинет</a>
+		<div elem="separator"> > </div>
+		<a href="#"> Мои отзывы</a>
+	</div>
+	<div block="b-personal">
+		<h1>Мои отзывы</h1>
+			<div elem="inner">
+				<div elem="left">
+					<div block="c-order">
+						<div elem="content">
+							<div elem="text">У вас ещё нет отзывов</div>
+						</div>
+					</div><!-- c-order -->
+				</div>
+
+				<div elem="column">
+					<a href="#" elem="item">
+						<span elem="img" href="#">{{ _icon('png2') }}</span>
+						<span href="#" elem="text">Мои заказы</span>
+					</a>
+					<a href="#" elem="item">
+						<span elem="img" href="#">{{ _icon('png3') }}</span>
+						<span href="#" elem="text">Избранное</span>
+					</a>
+					<a href="#" elem="item">
+						<span elem="img" href="#">{{ _icon('png4') }}</span>
+						<span href="#" elem="text">Корзина</span>
+					</a>
+				</div>
+			</div>
+		</div>
+
+{% endblock %}
+
+

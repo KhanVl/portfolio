@@ -1,0 +1,92 @@
+
+.b-stock
+	display flex
+	&-wrap 
+		margin-bottom 20px
+		flex none
+			
+	.b-title
+		padding 25px 30px
+		background: linear-gradient(61.3deg, #DC5306 8.43%, #FF8947 93.28%);
+		position relative
+		border-radius 10px 0 0 10px
+		
+		&__text
+			color #FFF
+			font-weight: 500;
+			font-size: 22px;
+			line-height: 1.18
+			letter-spacing: -1px;
+			text-transform: uppercase;
+			
+		&__circle
+			position absolute
+			width 34px
+			height 34px
+			right -15px
+			top 35px
+			
+	.b-text
+		background-color #292929
+		color #FFF
+		padding 25px 30px
+		flex 1
+		
+		&__title
+			font-size: 18px;
+			line-height: 1.33
+			letter-spacing: -0.5px;
+			margin-bottom 2px
+			
+		&__note
+			opacity: 0.6;
+			font-size: 13px;
+			line-height: 1.08
+			letter-spacing: -0.5px;	
+			
+	.b-date
+		padding 25px 30px
+		color #fff
+		border-radius 0 10px 10px 0
+		background-color #000
+		position relative
+		z-index 1
+		background #292929
+		
+		&:before
+			content ''
+			display block
+			position absolute
+			left 0
+			right 0
+			top 0
+			bottom 0
+			z-index -1
+			background: linear-gradient(180deg, rgba(225, 91, 16, 0) 0%, #E15B10 100%);
+			opacity: 0.4;
+			border-radius: 0 10px 10px 0;
+		
+		&__title
+			font-size: 18px;
+			line-height: 1.33
+			letter-spacing: -0.5px;
+			margin-bottom 2px
+			
+		&__end-date
+			display flex
+			
+		&__img
+			background-color #000
+			width 25px
+			height 25px
+			border-radius 100%
+			display flex
+			justify-content center
+			align-items center
+			margin-right 7px
+				
+		&__note
+			opacity: 0.6;
+			font-size: 13px;
+			line-height: 1.08
+			letter-spacing: -0.5px;				

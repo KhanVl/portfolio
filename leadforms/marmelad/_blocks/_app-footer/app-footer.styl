@@ -1,0 +1,128 @@
+.app-footer
+	flex none
+	background: #1C2736;
+	padding 95px 0 70px 
+	position relative
+	z-index 1
+	
+
+	&__content 
+		display flex
+		
+
+	.b-lk 
+		color: #4CC724; 
+	
+	&__part 
+		flex 1
+		
+		&--soc 
+			max-width 140px
+			display flex 
+			flex-direction column 
+			justify-content space-between
+		
+		&--logo 
+			max-width 312px
+		
+		&--menu 
+			max-width 208px
+		
+		&--links 
+			display flex
+			flex-direction column 
+			
+			a 
+				margin-bottom 24px
+				font-size: 13px;
+				line-height: 16px;
+				color: #6B809F;
+			
+
+	.b-menu 
+		
+		li 
+			display block
+			
+			& + li 
+				margin-top 24px
+		
+		a 
+			font-size: 13px;
+			line-height: 16px;
+			color: #6B809F;
+			transition .4s ease all
+			
+			&:hover, &.is-active 
+				color: #4CC724;				
+	
+	&__logo 
+		display flex
+		align-items center
+		margin-bottom 22px
+		
+		img 
+			&:first-child 
+				margin-right 8px
+				
+				& + img 
+					margin-right 2px
+	&__activity 
+		padding-left 32px
+		font-size: 13px;
+		max-width 230px
+		line-height: 16px;
+		color: rgba(107, 128, 159, 0.72);
+
+	
+	&__soc 
+		display flex
+		padding-top 54px
+		padding-bottom 30px
+		flex-direction column 
+		
+		a 
+			display inline-flex
+			align-items center
+			text-decoration none
+			font-weight: 600;
+			font-size: 12px;
+			line-height: 16px;
+			color: #FFFFFF;
+			margin-bottom 24px
+			
+			img 
+				margin-right 8px 
+	
+	&__mail 
+		margin-top auto
+		font-size: 13px;
+		line-height: 16px;
+		color: rgba(76, 199, 36, 0.64);
+		display inline-flex
+		
+		&:hover 
+			text-decoration underline
+	
+
+		
+	@media screen and (max-width: 1024px) 
+		
+		&__part 
+			display flex
+			flex-direction column 
+			align-items center
+			text-align center
+			
+			& + & 
+				padding-top 30px
+			
+			&--menu 
+				display none
+		
+		&__content 
+			flex-direction column 
+			align-items center
+
+		&__activity 
+			padding-left 0

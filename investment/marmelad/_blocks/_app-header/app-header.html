@@ -1,0 +1,31 @@
+<header block="app-header">
+    <div elem="content" class="site-width">
+		<a elem="button" href="#" class="is-mobile"><span></span></a>
+        <a block="b-logo" href="/">
+			<img src="img/logo.svg" alt="">
+			<span elem="part">
+				<span elem="name">{{ _icon('name') }}</span>
+				<span elem="activity">Инвестиционная платформа</span>
+			</span>
+		</a>
+		<div elem="part">
+    		<nav elem="menu">
+    			<ul>
+    				<li><a {% if href == 'investor' %}class="active"{% endif %} href="/investor.html">Инвестору</a></li>
+    				<li><a {% if href == 'borrower' %}class="active"{% endif %} href="/borrower.html">Заёмщику</a></li>
+    				<li><a {% if href == 'cabinet' %}class="active"{% endif %} href="/cabinet.html">Кабинет</a></li>
+    				<li><a {% if href == 'contacts' %}class="active"{% endif %} href="/contacts.html">Контакты</a></li>
+    			</ul>
+    		</nav>
+    		<a elem="link" href="#callback" class="btn btn--purple is-mobile">Оставить заявку</a>
+    		<div elem="lang">
+    			<a href="#" class="active">РУС</a>
+    			<a href="#">EN</a>
+    			<a href="#">中文</a>
+    		</div>
+		</div>
+		<a elem="callback" href="#callback" class="is-mobile">
+			{{ _icon('phone') }}
+		</a>
+    </div>
+</header>

@@ -1,0 +1,148 @@
+.b-reviews
+	&__title
+		color #403129
+		border-bottom 1px solid #EFEFEF
+		font-weight: 600;
+		font-size: 20px;
+		line-height: 1.2
+		padding-bottom 18px
+		margin-bottom 30px
+		
+	&__inner
+		display flex
+		
+	&__comments
+		display flex
+		flex-direction column
+		width 60%
+		margin-right 150px
+		
+	&__comment	
+		margin-bottom 50px
+		
+	&__user
+		display flex	
+		margin-bottom 25px
+		
+	&__user-avas
+		width 65px
+		height 65px
+		margin-right 30px
+		img
+			width 100%
+			
+	&__personal
+		display flex
+		flex-direction column
+		margin-right 30px
+		
+	&__user-name
+		color #403129
+		border-bottom 1px solid #A5A5A5
+		font-weight: 600;
+		font-size: 15px;
+		line-height: 1.2
+		padding-bottom 5px
+		
+	&__user-rating
+		a	
+			color #EFEFEF
+			text-decoration none
+			&:hover
+				text-decoration none
+				color #98B115
+				
+	&__date
+		color #A5A5A5
+		font-size: 14px;
+		line-height: 1.21
+		
+	&__text
+		color #857F71
+		font-size: 14px;
+		line-height: 1.21	
+		
+	.b-statistics
+		&__top
+			display flex
+			flex-direction column
+			border-bottom 1px solid #EFEFEF
+			padding-bottom 23px
+			margin-bottom 18px
+			
+		.btn--1
+			display inline-flex
+			color #98B115
+			border-color #98B115
+			margin-bottom 15px
+			&:hover
+				background-color #98B115
+				color #fff
+				
+		&__bottom
+			display flex
+			flex-direction column
+			
+		&__note
+			color #98B115
+			font-size: 14px;
+			line-height: 1.21
+			margin-left 20px
+			
+		&__number
+			color #C5C5C5
+			margin-left 20px
+			font-weight: 300;
+			font-size: 12px;
+			line-height: 1.17	
+			
+		&__rating
+			display flex
+			align-items center
+			margin-bottom 10px
+			
+			.svg-icon 
+				width 20px
+				height 20px
+				
+				&--star
+					fill #EFEFEF
+					
+					&-active
+						fill #98B115
+						
+	.b-discription
+		&__content
+			display none
+		&__nav
+			display flex
+			margin-bottom 30px
+			a
+				color #A5A5A5
+				font-weight: 600;
+				font-size: 15px;
+				margin-right 20px
+				line-height: 1.2
+				text-decoration none
+				&:hover
+					color #403129
+					text-decoration underline
+				
+		&__text
+			color #857F71
+			font-size: 14px;
+			
+		@media (max-width 768px)
+		
+			&__content
+				display block				
+						
+	@media (max-width 768px)
+
+		&__content
+			display none
+				
+			
+
+
+						

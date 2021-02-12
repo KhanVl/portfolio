@@ -1,0 +1,111 @@
+html,
+body
+  margin 0
+  padding 0
+
+html
+  min-height 100%
+  min-height 100vh
+
+.app
+  display flex
+  flex-direction column
+  min-width 320px
+  height 100%
+  height 100vh
+  &.main
+    background: #000
+    color #fff
+    input,
+    textarea
+      color #fff
+      &::placeholder 
+        color #646464
+    .b-news
+      &__item
+        &-title 
+          a 
+            color #fff
+            &:hover
+              color $colorAccent
+  &__overlay
+    position fixed
+    left 0
+    top 0
+    right 0
+    height 100vh
+    opacity 0
+    visibility hidden        
+    transition all .3s ease
+    background rgba(#000, 0.90)
+    z-index: 5
+    &.opened
+      opacity 1
+      visibility visible  
+  &__wrapper
+    display flex
+    flex-direction column
+    height 100%
+    height 100vh
+
+  &__content
+    flex 1 0 auto    
+    position relative
+    .content-bg
+      position absolute
+      left 0
+      right 0 
+      top 0
+      overflow hidden
+      z-index: -1
+      height 500px
+      background: url(../img/content-bg.svg) center top repeat-x        
+      &.main-page
+        left 0
+        right 0
+        height 588px
+        background: url(../img/bl-bg-r.svg) right top no-repeat
+        opacity: 0.04
+        &:before
+          display none
+          
+    @media (max-width $appTabletWidth) 
+      .content-bg
+        background-size: 1180px;
+        &.main 
+          background-size 317px
+      
+    @media (max-width 578px) 
+      .content-bg
+        &.main 
+          background-size 217px
+
+  &__main
+    flex 1
+    padding-top 100px
+    padding-bottom: 100px
+    &.inner-page 
+      padding-top: 61px
+      padding-bottom 147px
+    &.cart
+      padding-top 43px  
+      
+    @media (max-width $appTabletWidth) 
+      padding-top: 50px
+      padding-bottom: 50px  
+      &.inner-page 
+        padding-top 20px
+        padding-bottom 70px
+      
+    @media (max-width 540px) 
+      padding-top: 40px
+      padding-bottom: 40px
+    
+  &__aside
+        
+    &--left
+      order -1
+      flex 0 0 300px
+            
+    &--right
+      flex 0 0 300px

@@ -1,0 +1,101 @@
+.b-slider
+	flex none 
+
+	&__inner 
+		background #f6f6f6
+		border-radius 4px 
+		
+	&__container 
+		padding 80px 67px 60px 67px 
+		
+	&__items 
+		display flex
+		align-items center
+		justify-content space-between
+		
+	&__item 
+		display flex
+		justify-content center
+		
+	.owl-nav
+		display flex !important
+		
+
+		
+	.owl-next,
+	.owl-prev 
+		position absolute
+		z-index 3
+		outline none 
+		width 50px
+		height 50px
+		background #fff !important
+		box-shadow 0px 3px 6px #00000029
+		border none 
+		top 50% 
+		margin-top -25px
+		transition .4s ease all
+		
+		svg 
+			width 36px
+			height 36px
+			fill #455BA2
+			transition .4s ease all
+		
+		&:hover 
+			background #25629F !important
+			
+			svg 
+				fill #fff
+			
+	.owl-next
+		right -93px
+		
+	.owl-prev 
+		left -93px
+		
+	
+	.owl-stage
+		display flex 
+	
+	.owl-item 
+		display flex
+	
+	&__item 
+		display flex 
+		width 100%
+		background-size cover 
+		background-position 50% 50%
+		background-repeat no-repeat
+		
+		img 
+			opacity 0
+	
+	@media screen and (max-width: 1280px) 
+		&__container 
+			padding 20px 0 100px
+		
+		&__inner 
+			border-radius 0
+
+		.owl-next, 
+		.owl-prev 
+			top 100%
+			margin 20px 5px 0
+			 
+		.owl-next 
+			left 50%
+			right auto 
+			
+		.owl-prev 
+			right 50%
+			left auto 
+			
+
+			
+	@media (max-width 640px)
+		&__item 
+			display flex
+			justify-content center
+		
+

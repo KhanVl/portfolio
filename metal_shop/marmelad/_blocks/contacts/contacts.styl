@@ -1,0 +1,191 @@
+.contacts
+    margin-bottom 100px
+    &__title 
+        margin-bottom 89px
+    &__items
+        line-height: 1.4
+        display flex
+        flex-wrap wrap
+    &__item
+        // width 17%
+        padding-right 30px
+        flex 1
+        &-icon
+            margin-bottom: 33px
+            min-height 34px
+        &-title 
+            margin-bottom: 11px
+            font-size: 20px 
+            font-weight 600
+        .not-link   
+            color #fff
+            text-decoration none
+        &.dillers   
+            border 2px solid #000
+            padding 40px 23px 40px 38px
+            margin-top -15px
+            display flex
+            align-items center
+            flex none
+            a 
+                color #000
+                &:hover 
+                    text-decoration none 
+                    color $colorAccent
+            & ^[0]
+                &__item
+                    &-icon
+                        margin-left 21px
+                        margin-bottom 0
+                        padding-top 5px
+                    
+        &-in
+            border 1px solid #d7d7d7
+            padding 50px 16% 39px
+            height 100%
+            background: url(../img/bl-r-b-bg2.svg) right bottom no-repeat;
+        
+    &.type-2
+        margin-bottom 75px
+        & ^[0]
+            &__items
+                margin-left -15px
+                margin-right -15px
+                flex-wrap wrap
+                justify-content flex-start
+            &__item
+                padding-left 15px
+                padding-right 15px
+                margin-bottom 30px
+                width 25%
+                flex none
+                min-width 0
+                &-in 
+                    background: url(../img/bl-r-b-bg2.svg) right bottom no-repeat;
+                &-icon 
+                    margin-bottom 25px
+                &-title 
+                    margin-bottom 18px
+                    ~ div 
+                        margin-bottom: 10px    
+                a
+                    color #000
+                    text-decoration none
+    &__item                
+        &.production                
+            text-align center
+            & ^[0]                
+                &__item
+                    &-in 
+                        background: none
+                        border-width 2px 
+                        border-color #000
+                        padding-left 20px
+                        padding-top 40px
+                        padding-right 20px
+                    &-icon 
+                        width auto
+                        max-width 100% 
+                    &-title 
+                        margin-bottom 10px     
+                                             
+    @media (max-width $appTabletWidth)
+        margin-bottom 70px
+        &__title 
+            margin-bottom: 40px
+            font-size 32px          
+        // &__items 
+            // margin-bottom 20px
+        &__items            
+            justify-content space-between
+        &__item         
+            flex none
+            min-width 15%
+            &.dillers
+                margin-top 40px
+                width 100%
+                max-width 407px
+                padding: 15px 20px 20px 29px;
+            &-icon 
+                margin-bottom 15px  
+                
+        &.type-2
+            margin-bottom 40px
+            & ^[0]
+                &__item 
+                    width 33.33%
+                    &-in
+                        padding 20px 20px 15px
+                        
+    @media (max-width 760px)
+        &__item 
+            width 50%
+            margin-bottom 40px
+            &.dillers 
+                margin-top 0
+                margin-bottom 0
+        &.type-2
+            & ^[0]
+                &__item 
+                    width 50%
+                
+    @media (max-width 540px)
+        margin-bottom 50px
+        &__title 
+            font-size 24px
+        &__item 
+            &-icon
+                max-width 24px
+                margin-bottom 8px
+            &-title 
+                font-size 18px    
+                margin-bottom 9px
+            &.dillers
+                padding 20px 20px 25px 20px
+                max-width inherit
+                width: auto
+                & ^[0]  
+                    &__item 
+                        &-icon 
+                            max-width 100%
+
+    @media (max-width 460px)
+        &__items
+            display block
+        &__item
+            width auto
+            padding-right 0    
+            display flex       
+            &-icon 
+                margin-right:  15px
+            &-title 
+                margin-bottom: 6px 
+            &.dillers 
+                & ^[0]    
+                    &__item-icon 
+                        margin-right 0
+        &.type-2
+            margin-left: 0
+            & ^[0]
+                &__items 
+                    margin-left 0
+                    margin-right 0
+                &__item 
+                    width 100%
+                    display block
+                    padding-left 0
+                    padding-right 0
+                    &-in
+                        height auto            
+                        
+
+.map
+    padding-top: 4px
+    margin-bottom: 100px
+    height 600px
+    overflow hidden
+    @media (max-width $appTabletWidth)
+        margin-bottom 70px
+        height 400px
+    @media (max-width 440px)
+        height: 300px 

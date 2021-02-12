@@ -1,0 +1,87 @@
+.push-block
+	
+	&__layouts
+		background-color #000
+		padding 50px 158px 50px 128px
+		display flex
+		align-items center
+		
+	&__layout
+		flex 1 1 auto
+		
+		&--button
+			flex 0 0 313px
+			
+	&__title
+		font-weight 700
+		font-size 32px
+		line-height 1.3
+		color #fff
+		
+	&__description
+		margin-top 8px
+		font-weight 600
+		font-size 16px
+		line-height 1.6
+		color #fff
+		
+	&__button
+		
+		&.default-button
+			max-width 313px
+			
+@media all and (max-width: 1366px)
+	.push-block
+		
+		&__layouts
+			padding 40px 80px
+			
+		&__layout
+		
+			&--button
+				flex 0 0 260px
+				
+		&__button
+		
+			&.default-button
+				font-size 13px
+				padding 10px 5px
+				
+@media all and (max-width: 980px)
+	.push-block
+		&__layouts
+			flex-wrap wrap
+			
+		&__layout
+			flex 0 0 100%
+			width 100%
+			max-width 100%
+			
+			&--button
+				margin-top 30px
+				
+@media all and (max-width: 750px)
+	.push-block
+		
+		&__layouts
+			padding 40px
+		
+		&__title
+			font-size 26px
+			
+		&__description
+			font-size 14px
+			
+		&__button
+		
+			&.default-button
+				height 42px
+				
+@media all and (max-width: 400px)
+	.push-block
+		
+		&__layouts
+			padding 40px 15px
+			
+		&__title
+			font-size 22px

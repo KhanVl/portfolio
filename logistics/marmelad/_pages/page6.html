@@ -1,0 +1,64 @@
+= yaml =
+pageTitle: Авиационные перевозки
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block beforeMain %}
+<div block="b-first" mods="slider">
+	<div elem="inner">
+		<div elem="content" class="site-width">
+			<div elem="info">
+				<div block="b-path">
+					<a href="#">Главная</a>
+					<span elem="separator"> > </span>
+					<a href="#">Услуги</a>
+					<span elem="separator"> > </span>
+					<span>Авиационные перевозки</span>
+				</div>
+				<h1 elem="title">Авиационные перевозки</h1>
+				<div elem="text">
+					<p>
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean <br>euismod bibendum laoreet. Proin gravida dolor sit amet lacus <br>accumsan et viverra justo commodo. Proin sodales pulvinar
+					</p>
+				</div>	
+				<a elem="button" href="#" class="btn-2">Заказать <img src="img/arrow.svg"></a>
+			</div>
+			<div elem="part">
+				<div elem="image">
+					<img src="img/air_pic.png" alt="">
+				</div>
+			</div>	
+		</div>
+	</div>
+</div>
+
+{% endblock %}
+
+
+
+
+
+{% block main %}
+
+{% include 'b-airnews.html' %}
+
+{% endblock %}
+
+
+
+
+
+{% block afterMain %}
+
+{% include 'b-info.html' %}
+{% include 'b-confidence.html' %}
+{% include 'b-projects.html' %}
+
+{% endblock %}

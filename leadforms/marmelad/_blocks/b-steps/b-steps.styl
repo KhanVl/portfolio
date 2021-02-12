@@ -1,0 +1,207 @@
+.b-steps
+	flex none 
+	padding 136px 0
+	position relative
+	z-index 1
+	overflow hidden
+	
+	&:before,
+	&:after 
+		content ''	
+		z-index -1
+		position absolute
+		display block
+	
+	&:before 
+		background url(../img/pic1.png) 100% 100% no-repeat 
+		bottom 200px
+		left 0
+		right 50%
+		top 0
+		margin-right 490px
+	
+	&:after 
+		background url(../img/pic2.png) 0 100% no-repeat 
+		bottom 0px
+		right 0
+		left 50%
+		top 0
+		margin-left 205px
+
+	
+	&__content 
+		&:before
+			content ''	
+			z-index -1
+			position absolute
+			display block
+			background url(../img/pic3.png) 0 0 no-repeat 
+			top 72px
+			right 0
+			left 50%
+			bottom 0
+			margin-left 348px
+	
+	&__block 
+		margin-left -32px
+		display flex
+	
+	&__part 
+		margin-left 32px
+		width calc(33.33% - 32px)
+		
+		&--third
+			padding-top 160px
+	
+	&__item 
+		background: rgba(107, 128, 159, 0.06);
+		border-radius: 8px;
+		padding 92px 40px 48px 
+		position relative
+		overflow hidden
+		z-index 1
+		margin-bottom 32px
+		transition .4s ease all
+		
+		&:hover 
+			background: #4CC724;
+			box-shadow: 0px 24px 56px rgba(76, 199, 36, 0.56);
+			
+			.b-steps
+				&__item 
+					&-title 
+						color: #FFFFFF;
+				
+				&__number 
+					color: #90FF00;
+				
+				&__text 
+					color: rgba(255, 255, 255, 0.72);
+				
+				&__time 
+					color: #90FF00;
+		
+
+		&-title 
+			font-weight: 600;
+			font-size: 18px;
+			line-height: 24px;
+			color: #6B809F;
+			margin-bottom 24px
+			transition .4s ease all
+	
+	&__text 
+		margin-bottom 56px
+		font-size: 14px;
+		line-height: 24px;
+		color: rgba(107, 128, 159, 0.72);
+		transition .4s ease all
+
+	&__time 
+		display flex
+		align-items center
+		font-size: 14px;
+		line-height: 16px;
+		color: #4CC724;
+		transition .4s ease all
+		
+		.svg-icon 
+			width 11px
+			height 13px
+			margin-right 11px
+
+	
+	&__number 
+		position: absolute;
+		height: 88px;
+		left: 40px;
+		top: -28px;
+		font-weight: 800;
+		font-size: 72px;
+		line-height: 88px;
+		color: rgba(107, 128, 159, 0.12);
+		transition .4s ease all
+
+	&__title 
+		margin-bottom 104px
+		padding-top 24px
+		
+	@media screen and (min-width: 1025px) 
+		&--page 
+			padding-bottom 180px
+			.b-steps 
+				&__text 
+					min-height 152px
+					margin-bottom 0
+					padding-bottom 10px
+				
+				&__item 
+					&-title 
+						min-height 72px
+						margin-bottom 0
+				
+				&__title 
+					margin-bottom 80px
+					padding-top 0
+				
+				&__part 
+					&--second 
+						padding-top 95px
+					
+					&--third 
+						padding-top 0
+				
+				
+				&__content 
+					&:before 
+						margin-left 528px
+						top 122px
+			&:before 
+				bottom 30px
+			
+			&:after 
+				margin-left -170px
+				bottom -80px
+			
+	@media screen and (max-width: 1024px) 
+		padding  80px 0
+		&__block 
+			margin 0 auto 
+			max-width 480px
+			display block
+		
+		&__part 
+			padding 0
+			width 100%
+			margin 0 0 30px
+		
+		&__title 
+			margin-bottom 24px
+			text-align center
+		
+		&:before 
+			margin-right 100px
+			bottom 40%
+		
+		&:after 
+			margin-left 0
+		
+		&__content
+			&:before 
+				top 20%
+				margin-left 160px
+	
+	@media screen and (max-width: 480px) 
+		
+		&__item 
+			padding 62px 20px 28px 
+		
+		&:before 
+			margin-right 0
+		
+		&:after 
+			left 0
+		
+		&__content 
+			&:before 
+				margin-left 0

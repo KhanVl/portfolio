@@ -1,0 +1,56 @@
+.b-weHave
+	background-color #333333
+	position relative
+	z-index 1
+	
+	&:before 
+		content ''
+		display block
+		position absolute
+		left 0
+		top 0
+		right 0
+		bottom 0
+		background: linear-gradient(180deg, rgba(225, 91, 16, 0) 0%, #774225 100%);
+		z-index -1
+	&__content
+		padding 30px
+		
+	&__title
+		color #FFF
+		font-weight: 500;
+		font-size: 22px;
+		line-height: 1.23
+		letter-spacing: -1px;
+		position relative
+		padding-bottom 20px
+		margin-bottom 20px
+		&:after
+			content ''
+			bottom 0
+			left 0
+			width 40px
+			height 1px
+			border-bottom 1px solid #B3B3B3
+			position absolute
+			
+	&__items
+		display flex
+		flex-direction column
+		
+	&__item	
+		display flex
+		border-bottom 1px solid rgba(0,0,0,.2)
+		
+	&__item-title
+		color #FF8947
+		font-size: 15px;
+		line-height: 2.67
+		width 130px
+		
+	&__text
+		color #FFF
+		font-size: 15px;
+		line-height: 2.67
+						
+

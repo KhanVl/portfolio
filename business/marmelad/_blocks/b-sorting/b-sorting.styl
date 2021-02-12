@@ -1,0 +1,151 @@
+.b-sorting 
+	margin-bottom 30px 
+	background: #FFFFFF;
+	border: 1px solid #E4E4E4;
+	box-shadow: 0px 30px 25px rgba(220, 220, 220, 0.24);
+	border-radius: 5px;
+	display flex 
+	align-items center 
+	justify-content space-between 
+	padding 32px 50px
+	position relative 
+	z-index 2
+	font-size: 20px;
+	line-height: 24px;
+	color: #7A7A7A;
+	
+	&__amount 
+		display flex 
+		margin-right 10px
+		
+		&-in 
+			margin-left 35px 
+			color: #000000;
+	
+	&__items 
+		display flex 
+		align-items center 
+		
+	&__item 
+		position relative 
+		margin-left 100px 
+		
+
+		&.is-opened 
+			.b-sorting
+				&__item 
+					&-drop 
+						opacity 1 
+						visibility visible 
+					&-title 
+						&:before 
+							transform rotate(-45deg)
+
+
+						&:after 
+							transform rotate(45deg)
+						
+		
+		&-title 
+			padding-right 50px 
+			position relative 
+			cursor pointer
+			&:before,
+			&:after 
+				content ''
+				display block 
+				position absolute 
+				right 0
+				top 11px
+				width 10px
+				height 2px
+				border-radius 2px 
+				background: #7A7A7A;
+				transition .4s ease all 
+
+			&:before 
+				transform rotate(45deg)
+				margin-right 6px
+
+
+			&:after 
+				transform rotate(-45deg)
+		
+		&-drop
+			position absolute 
+			right 0 
+			top 100%
+			margin-top 13px
+			width 186px
+			background: #FFFFFF;
+			border: 1px solid #E4E4E4;
+			border-radius: 3px;
+			padding 25px 0 
+			transition .4s ease all 
+			opacity 0 
+			visibility hidden 
+			
+			a 
+				display flex 
+				padding 0 25px 
+				align-items center 
+				justify-content space-between 
+				font-size: 16px;
+				line-height: 19px;
+				color: #7A7A7A;
+				transition .4s ease all 
+				
+				& + a 
+					margin-top 20px
+			
+				.svg-icon 
+					width 8px
+					height 18px
+					fill #7A7A7A 
+					transition .4s ease all
+				
+				&.active,
+				&:hover  
+					color: #0494CF;
+					
+					.svg-icon 
+						fill #0494CF
+
+	@media screen and (max-width: 1280px) 
+		padding 20px
+		
+		&__amount 
+			&-in 
+				margin-left 10px
+			
+		&__item 
+			margin-left 50px
+	
+	@media screen and (max-width: 1024px) 
+		font-size 16px
+		
+		&__item 
+			&-drop 
+				margin-top 4px
+	
+	@media screen and (max-width: 640px) 
+		flex-wrap wrap 
+		padding 10px
+		
+		&__amount 
+			width 100%
+			margin-bottom 10px
+		
+		&__item 
+			margin-left 0 
+			margin-right 40px
+			
+			&-title 
+				padding-right 30px
+			
+			&-drop 
+				right auto 
+				left 0
+		
+		&__items 
+			flex-wrap wrap

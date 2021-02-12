@@ -1,0 +1,37 @@
+= yaml =
+pageTitle: Акции
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+			<h1>акции</h1>
+			<div block="b-path">
+				<a href="#">Главная</a>
+				<div class="b-path__separator">• </div>
+				Акции
+			</div>
+
+			
+{% include 'b-stocks.html' %}
+<div block="b-social">
+	<div elem="title">хотите всегда быть в курсе <br> наших акций и новостей?</div>
+	<div elem="list">
+		<a href="#"><img src="img/vk.svg"></a>
+		<a href="#"><img src="img/fb.svg"></a>
+		<a href="#"><img src="img/inst.svg"></a>
+	</div>
+</div>
+
+{% endblock %}
+

@@ -1,0 +1,176 @@
+.b-grap 
+	position relative
+	
+	&__title 
+		margin-bottom 46px
+		font-size: 48px;
+		line-height: 130%;
+		text-align: center;
+		
+	&__inner 
+		display: flex 
+		align-items center 
+	
+	&__info 
+		width 330px
+		padding-right 30px
+		
+		&-item 
+			font-size: 18px;
+			line-height: 150%;
+			padding: 24px 0
+			
+		&-summ
+			display: flex 
+			align-items center 
+			flex-wrap wrap 
+			font-weight: bold;
+			font-size: 24px;
+			line-height: 130%;
+			
+			img 
+				order 1 
+			
+			&:after 
+				margin: 0 14px 0 8px
+				
+	&__block 
+		flex 1
+		background: #FFFFFF;
+		box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.15);
+		border-radius: 3px;
+		padding 40px	
+	
+	&__footer 
+		display: flex 
+		flex-wrap wrap 
+		justify-content center 
+		margin: 0 -20px
+	
+	&__item 
+		font-size: 18px;
+		line-height: 150%;
+		text-align: center;
+		width 148px	
+		margin: 38px 20px 0
+		& > div 
+			margin 	0 auto 27px
+			width: 8px;
+			height: 8px;
+			border-radius 10px 
+			
+
+	
+	&__content 
+		padding-top 180px
+		padding-bottom 180px
+	
+	&__reload 
+		position absolute	
+		background: rgba(255, 255, 255, 0.9);
+		left 0
+		top 0
+		right 0
+		bottom 0
+		display: flex 
+		align-items center 
+		justify-content center 
+		text-align center
+		padding: 20px
+		
+		&-block
+			max-width: 620px;
+			width 100%
+			height: 340px;
+			background: #FFFFFF;
+			box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.15);
+			border-radius: 3px;
+			display: flex 
+			flex-direction column
+			align-items center 
+			justify-content center 
+			font-weight: bold;
+			font-size: 24px;
+			line-height: 130%;
+			text-align: center;
+			color: #000000;
+		
+		&-icon 
+			margin-bottom 32px
+	
+	@media screen and (max-width: 1024px) 
+		&__content 
+			padding-top 80px	
+			padding-bottom 80px	
+		
+		&__info 
+			width 220px	
+			padding-right 10px	
+			
+			&-item 
+				font-size 16px	
+			
+			&-summ 
+				font-size 18px		
+		
+		&__block 
+			padding 20px	
+		
+		
+		&__item 
+			font-size 16px	
+			margin: 30px 10px 0 
+			width 120px	
+			
+			& > div 
+				margin-bottom 10px	
+		
+		&__footer 
+			padding-top 10px	
+			 
+			
+	@media screen and (max-width: 768px)
+		&__content 
+			padding-top 80px
+			padding-bottom 80px
+		
+		&__block 
+			padding 10px
+		&__reload 
+			&-block 
+				height 280px
+		
+		&__inner 
+			display block	
+		
+		&__info 
+			padding 0	
+			width 100%	
+			display: flex 
+			justify-content space-around 
+			flex-wrap wrap
+			
+			&-item 
+				display inline-block	
+				vertical-align top	
+				padding-right 10px	
+		
+		&__title 
+			font-size 32px	
+			margin-bottom 24px	
+			
+		&__item 
+			width 100%	
+			display: 	flex 
+			align-items center 
+			text-align 	left 
+			margin:  10px 0 0
+			
+			& > div 
+				margin 	0 10px 0 0
+			
+			br 
+				display none	
+		
+		&__footer 
+			margin 0	

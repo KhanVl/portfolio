@@ -1,0 +1,62 @@
+= yaml =
+pageTitle: Контакты
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+
+
+<div block="b-contacts">
+	<div block="b-path">
+		<div elem="inner" class="site-width">
+			<a href="/index.html">Главная</a>
+			<span elem="separator"> I </span>
+			<span>Контакты</span>
+		</div>
+	</div>
+	<h1 elem="title" class="site-title">Контакты</h1>
+	<div elem="container">
+		<div elem="map" style="position:relative;overflow:hidden;"><a href="https://yandex.ru/maps/213/moscow/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:0px;border:none;width:100%;">Москва</a><a href="https://yandex.ru/maps/213/moscow/house/krasnoprudnaya_ulitsa_20/Z04YcAFjT0QGQFtvfXt2eXxjZQ==/?ll=37.663611%2C55.778001&utm_medium=mapframe&utm_source=maps&z=17.09" style="color:#eee;font-size:12px;position:absolute;top:14px;">Краснопрудная улица, 20 — Яндекс.Карты</a><iframe src="https://yandex.ru/map-widget/v1/-/CCUIUPg1TD" width="560" height="400" frameborder="1" allowfullscreen="true" style="position:relative;"></iframe></div>
+		<div elem="info" class="site-width">
+			<div elem="block">
+				<div elem="item">
+					<div elem="predtitle">
+						<img src="img/contacts/gps.svg">
+						Адрес:
+					</div>
+					<div elem="text">Москва, 107996, Краснопрудная улица, дом 20.</div>
+				</div>
+				<div elem="item">
+					<div elem="predtitle">
+						<img elem="tel" src="img/contacts/phone.svg">
+						Телефон приёмной Дорпрофжел:
+					</div>
+					<a href="+74992660617" elem="text">+7 (499) <span>266-06-17</span></a>
+				</div>
+				<div elem="item">
+					<div elem="predtitle">
+						<img elem="tel" src="img/contacts/phone.svg">
+						Факс:
+					</div>
+					<a href="+74992660745" elem="text">+7 (499) <span>266-07-45</span></a>
+				</div>
+				<div elem="item">
+					<div elem="predtitle">
+						<img src="img/contacts/mail.svg">
+						Эл. почта:
+					</div>
+					<a href="mailto:dprof.mzd@mail.ru" elem="text">dprof.mzd@mail.ru</a>
+				</div>
+			</div>	
+		</div>
+	</div>
+</div>
+
+
+{% endblock %}

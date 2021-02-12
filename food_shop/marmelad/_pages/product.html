@@ -1,0 +1,30 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="/page3.html">Овощи и зелень</a>
+		<div elem="separator"> > </div>
+		Огурцы кураж
+	</div>
+{% include 'b-product.html' %}
+{% include 'b-reviews.html' %}
+
+{% endblock %}
+
+{% block afterMain %}
+	{% include 'b-recomendet.html' %}
+{% endblock %}

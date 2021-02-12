@@ -1,0 +1,175 @@
+	
+.b-catalog
+	
+	&__inner
+		display flex
+	
+	&__column
+		width 25.67%
+		padding-right 20px
+		
+	&__btn-filter
+		display none	
+		
+	&__content
+		flex 1 
+	
+	&__items 
+		flex-wrap wrap
+		display flex 
+		margin-left -30px
+		
+		@media screen and (max-width: 768px) 
+			margin-left -10px
+		
+		@media (min-width 768px)
+			.p-item
+				width calc(33.33% - 30px)
+				
+		
+	&__btn
+		text-align center
+		a
+			display inline-block
+			border-radius 5px
+			border	1px solid #98B115
+			color #98B115
+			padding 11px 22px
+			transition .4s ease all 
+			
+			&:hover 
+				text-decoration none
+				background-color #98B115
+				color #fff
+
+			
+	.b-filter
+		display flex
+		flex-direction column
+		
+		&__close
+			display none
+		
+		&__content
+			margin-bottom 20px
+			
+		&__title
+			font-weight: 600;
+			font-size: 17px;
+			line-height: 1.18
+			color: #403129;
+			margin-bottom 17px
+			cursor pointer
+			img 
+				margin-right 10px	
+			
+		&__item
+			font-size: 12px;
+			line-height: 1.17
+			color: #A5A5A5;
+			
+			
+		.b-checkbox
+			display: flex
+			align-items center 
+			position relative
+			cursor pointer
+
+		&__block
+			position relative
+			margin-right 11px	
+			
+		.b-checkbox
+			margin-bottom 10px
+			&__block 
+				width: 18px;
+				margin-right 10px
+				height: 18px;
+				border: 1px solid #A5A5A5;
+				box-sizing: border-box;
+				border-radius: 5px;
+				position relative
+				transition .4s ease all
+				&:before 
+					content ''
+					display block
+					position absolute
+					left 0
+					right 0
+					top 0
+					bottom 0
+					background  url(../img/check.svg) 50% 50% no-repeat
+					transition .4s ease all
+			input
+				position absolute
+				left 0
+				top 0
+				opacity 0	
+				
+				&:checked + .b-checkbox__block 
+					background-color #98B115
+					border-color #98B115
+
+				&:before 
+					opacity 1
+				
+
+			
+
+			
+	@media (max-width 1024px)
+
+		&__inner
+			flex-direction column	
+
+		&__column
+			width 100%
+			padding 0
+			
+
+		&__btn-filter
+			display block
+			text-align center
+			
+			.btn-1
+				width 100%												
+				margin-bottom 30px
+				
+				&:before 
+					content attr(data-close)
+				
+				&.is-opened 
+				
+					&:before 
+						content attr(data-open)
+					
+		
+		.b-filter
+			padding: 15px
+			border: 1px solid #98B115;
+			margin-bottom -3px
+			border-radius: 5px 5px 0 0;
+			border-bottom none
+			background-color #fff
+			padding: 30px 20px
+			display none
+			transition .4s ease all 
+			
+			.b-checkbox
+				display: inline-flex 
+				width 160px
+				padding-right 10px
+
+			&.is-opened 
+				display block			
+			
+			&__close
+				position absolute
+				right 0
+				top 0
+				width 50px
+				height 50px
+				display: flex 
+				align-items center 
+				justify-content center 
+

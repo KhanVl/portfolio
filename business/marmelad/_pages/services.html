@@ -1,0 +1,37 @@
+= yaml =
+pageTitle: Услуги
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+	
+
+{% block beforeMain %}
+
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block main %}
+
+{% set path = 'Услуги'%}
+{% include 'b-path.html' %}
+
+{% include 'b-services.html' %}
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block afterMain %}
+
+
+
+{% endblock %}

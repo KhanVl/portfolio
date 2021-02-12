@@ -1,0 +1,300 @@
+<form block="order" action="#">
+	<div elem="container" class="total">
+		<div elem="total-in">			
+			<div elem="total-item">
+				<span>Товаров на:</span> 25 000 ₽
+			</div>
+			<div elem="total-item">
+				<span>Доставка:</span> 500 ₽
+			</div>
+			<div elem="total-item" class="price">
+				<span>Итого:</span> 25 500 ₽
+			</div>
+		</div>
+	</div>
+	<div elem="container">
+		<div elem="item" class="products opened">
+			<div elem="item-title">1. Товары в заказе <span></span></div>
+			<div elem="item-content">
+				<div elem="item-container">
+					<div block="o-products">
+						<div elem="item" class="head">
+							<div elem="item-container">Товар</div>
+							<div elem="item-container">Количество</div>
+							<div elem="item-container">Сумма</div>
+						</div>
+						<div elem="item">
+							<div elem="item-container">
+								<div elem="product">								
+									<div elem="product-image"><img src="img/p-cart-img1.jpg" alt=""></div>
+									<div elem="product-info">
+										<div elem="product-name">
+											<a href="#">Строительный механический степлер Gigant GCS 53 (тип 140)</a>
+										</div>
+										<div elem="product-params">
+											<div elem="product-param">
+												<span>Цвет:</span> оранжевый											
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div elem="item-container">
+								236 шт
+							</div>
+							<div elem="item-container">
+								325 999 ₽
+							</div>
+						</div>
+						<div elem="item">
+							<div elem="item-container">
+								<div elem="product">
+									<div elem="product-image"><img src="img/p-cart-img2.jpg" alt=""></div>
+									<div elem="product-info">
+										<div elem="product-name">
+											<a href="#">Гвозди</a>
+										</div>
+										<div elem="product-model">
+											№ 12
+										</div>
+										<div elem="product-params">
+											<div elem="product-param">
+												<span>Ширина:</span> 12,8 мм
+											</div>
+											<div elem="product-param">
+												<span>Высота:</span> 12 мм
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div elem="item-container">
+								5 шт
+							</div>
+							<div elem="item-container">
+								4 999 ₽
+							</div>
+						</div>
+						<div elem="item">
+							<div elem="item-container">
+								<div elem="product">
+									<div elem="product-image"><img src="img/p-cart-img3.jpg" alt=""></div>
+									<div elem="product-info">
+										<div elem="product-name">
+											<a href="#">Скоба А/80</a>
+										</div>
+										<div elem="product-model">
+											№ 12
+										</div>
+										<div elem="product-params">
+											<div elem="product-param">
+												<span>Ширина:</span> 12,8 мм
+											</div>
+											<div elem="product-param">
+												<span>Высота:</span> 12 мм
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div elem="item-container">
+								12 шт
+							</div>
+							<div elem="item-container">
+								325 999 ₽
+							</div>
+						</div>
+					</div>
+				</div>			
+			</div>			
+		</div>
+		<div elem="item" class="region opened">
+			<div elem="item-title">2. Регион доставки <span></span></div>
+			<div elem="item-content">				
+				<div elem="item-container">
+					<div elem="item-field" class="has-radio">
+						<div elem="item-field-title">Тип плательщика</div>				
+						<div><span class="radio"><input type="radio" checked name="aa"><span></span></span> Физическое лицо</div>
+						<div><span class="radio"><input type="radio" name="aa"><span></span></span> Юридическое лицо</div>
+					</div>
+					<div elem="item-field" class="location">
+						<div elem="item-field-title">Местоположение*</div>	
+						<div block="cities">		
+							<div elem="field">								
+								<input type="text" size="54" placeholder="Город">
+								<div elem="icon"></div>
+							</div>
+						</div>			
+					</div>
+					<div elem="item-field" class="index">
+						<div elem="item-field-title">Индекс*</div>				
+						<input type="text" placeholder="Почтовый индекс">
+					</div>
+					<div elem="item-field" class="text">
+						Выберите свой город в списке. Если вы не нашли свой город, выберите “другое местоположение”, а город 
+						<br>
+						впишите в поле “город”
+					</div>
+				</div>
+			</div>
+			<div elem="item-buttons">
+				<a href="#" class="button button--2 change">Изменить</a>
+				<a href="#" class="button button--2 back">Назад</a>
+				<a href="#" class="button button--1 next">Далее</a>
+			</div>
+		</div>
+		<div elem="item" class="delivery">
+			<div elem="item-title">3. Доставка <span></span></div>
+			<div elem="item-content">
+				<div elem="item-container">
+					<div elem="item-field">
+						<div block="delivery">
+							<div elem="item" class="checked">
+								<div elem="item-image"><img src="img/del-ico1.svg" alt=""></div>
+								<div elem="item-container">
+									<div elem="item-name">									
+										<span class="radio"><input type="radio" checked name="bb"><span></span></span> 
+										Доставка курьером
+									</div>
+									<div elem="item-price">500 ₽</div>
+								</div>
+							</div>
+							<div elem="item">
+								<div elem="item-image"><img src="img/del-ico2.svg" alt=""></div>
+								<div elem="item-container">
+									<div elem="item-name">									
+										<span class="radio"><input type="radio" name="bb"><span></span></span> 
+										Самовывоз
+									</div>
+									<div elem="item-price">Бесплатно</div>
+								</div>
+							</div>
+							<div elem="item">
+								<div elem="item-image"><img src="img/del-ico3.png" alt=""></div>
+								<div elem="item-container">
+									<div elem="item-name">									
+										<span class="radio"><input type="radio" name="bb"><span></span></span> 
+										Почта России
+									</div>
+									<div elem="item-price">630 ₽</div>
+								</div>
+							</div>
+							<div elem="item">
+								<div elem="item-image"><img src="img/del-ico4.png" alt=""></div>
+								<div elem="item-container">
+									<div elem="item-name">									
+										<span class="radio"><input type="radio" name="bb"><span></span></span> 
+										СДЭК
+									</div>
+									<div elem="item-price">1456 ₽</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div elem="item-field" class="coupon">
+						<input type="text" placeholder="Введите код купона для скидки">
+					</div>
+				</div>
+			</div>
+			<div elem="item-buttons">
+				<a href="#" class="button button--2 change">Изменить</a>
+				<a href="#" class="button button--2 back">Назад</a>
+				<a href="#" class="button button--1 next">Далее</a>
+			</div>
+		</div>
+		<div elem="item" class="payment">
+			<div elem="item-title">4. Оплата <span></span></div>
+			<div elem="item-content">
+				<div elem="item-container">
+					<div block="payment">
+						<div elem="item">
+							<div elem="item-icon">
+								<img src="img/pay-ico1.svg" alt="">
+							</div>
+							<span class="radio"><input type="radio" name="cc"><span></span></span> 
+							Наличные курьеру
+						</div>
+						<div elem="item">
+							<div elem="item-icon">
+								<img src="img/pay-ico2.svg" alt="">
+							</div>
+							<span class="radio"><input type="radio" name="cc"><span></span></span> 
+							Наложенный платеж
+						</div>
+						<div elem="item" class="checked">
+							<div elem="item-icon">
+								<img src="img/pay-ico3.svg" alt="">
+							</div>
+							<span class="radio"><input type="radio" checked name="cc"><span></span></span> 
+							Яндекс. Деньги
+						</div>
+						<div elem="item">
+							<div elem="item-icon">
+								<img src="img/pay-ico4.svg" alt="">
+							</div>
+							<span class="radio"><input type="radio" name="cc"><span></span></span> 
+							Банковская карта
+						</div>
+						<div elem="item">
+							<div elem="item-icon">
+								<img src="img/pay-ico5.svg" alt="">
+							</div>
+							<span class="radio"><input type="radio" name="cc"><span></span></span> 
+							Терминалы оплаты
+						</div>
+					</div>
+					<div elem="item-field" class="text">
+						Оплата производится Яндекс деньгами, через сервис Яндекс.Касса. Подтверждением вашей оплаты является электронное почтовое уведомление, пришедшее после оплаты.
+					</div>
+				</div>
+			</div>	
+			<div elem="item-buttons">
+				<a href="#" class="button button--2 change">Изменить</a>
+				<a href="#" class="button button--2 back">Назад</a>
+				<a href="#" class="button button--1 next">Далее</a>
+			</div>
+		</div>
+		<div elem="item" class="buyer">
+			<div elem="item-title">5. Покупатель <span></span></div>
+			<div elem="item-content">
+				<div elem="item-container">
+					<div elem="item-field" class="full-name">
+						<div elem="item-field-title">ФИО*</div>
+						<input type="text" placeholder="Фамилия Имя Отчество">
+					</div>
+					<div elem="item-field" class="email">
+						<div elem="item-field-title">Email*</div>
+						<input type="text" placeholder="Электронная почта">
+					</div>
+					<div elem="item-field" class="phone">
+						<div elem="item-field-title">Телефон</div>
+						<input type="tel" placeholder="+7(___) __ __ __">
+					</div>
+					<div elem="item-field">
+						<div elem="item-field-title">Адрес доставки*</div>
+						<textarea placeholder="Адрес доставки"></textarea>
+					</div>
+					<div elem="item-field">
+						<div elem="item-field-title">Комментарии к заказу:</div>
+						<textarea placeholder="Ваш комментарий"></textarea>
+					</div>
+					<div elem="item-field" class="fbtn">
+						<a href="#" class="button button--2">Назад</a>
+					</div>
+					<div elem="item-field" class="text agreement">
+		                <div class="checkbox">
+		                    <input type="checkbox" checked required="true">
+		                    <span></span>
+		                </div>
+						<span class="white">Нажимая кнопку «Оформить заказ», я даю свое согласие на обработку моих персональных данных, в соответствии с Федеральным законом от 27.07.2006 года №152-ФЗ «О персональных данных», на условиях и для целей, определенных в Согласии на обработку персональных данных</span>
+					</div>
+				</div>
+			</div>
+			<div elem="item-buttons">
+				<a href="#" class="button change send">Оформить заказ</a>	
+				<a href="order-completed.html" class="button send">Оформить заказ</a>
+				<!--<button class="button send">Оформить заказ</button>-->
+			</div>
+		</div>
+	</div>
+</form><!-- order -->

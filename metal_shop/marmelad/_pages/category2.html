@@ -1,0 +1,571 @@
+= yaml =
+pageTitle: Category2
+siteName: 'HARDWICK'
+bodyMods: ''
+bodyClasses: ''
+scrollFixClasses: ''
+contentClasses: 'site-width'
+asideLeft: false
+asideRight: false
+layout: !!map
+    header : true
+    footer : true
+    left : false
+    right : false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% set pageInClass = true %}
+{% set contentSiteWidthClass = false %}
+
+{% block beforeContentBlock %}
+{% endblock %}
+
+{% block contentBg %}
+
+{% endblock %}
+
+{% block main %}
+<div class="site-width">
+	<div block="paths">
+		<a href="/">Главная</a> {{ _icon('arrow-right', { tag: 'span' }) }} <a href="#">Крепеж</a> {{ _icon('arrow-right', { tag: 'span' }) }} <span>Скобы</span>
+	</div><!-- paths -->
+	<div class="d-t-box">
+		<h1>Скобы</h1>
+		<a href="#modal2" class="question"><span><img src="img/question-mark.svg" alt=""></span>Как выбрать скобу?</a>
+	</div>
+</div>
+
+<div block="folders" class="type-2">		
+	<div elem="list" class="site-width">
+		<a href="#" elem="item" data-index="1" class="is-active">
+			<div elem="item-icon">				
+				<svg width="40" height="34" viewBox="0 0 40 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path fill-rule="evenodd" clip-rule="evenodd" d="M0 5C0 2.23858 2.23858 0 5 0H35C37.7614 0 40 2.23857 40 5V27.0834L39.375 33.9584L38.75 27.0834V6.25C38.75 3.48858 36.5114 1.25 33.75 1.25H6.25C3.48858 1.25 1.25 3.48857 1.25 6.25V27.0834L0.625 33.9584L0 27.0834V5Z"/>
+				</svg>
+			</div>
+			<div elem="item-name" class="block-title">А/80</div>
+			<span>Обивочная скоба</span>
+		</a>
+		<a href="#" elem="item" data-index="2">
+			<div elem="item-icon">				
+				<svg width="40" height="52" viewBox="0 0 40 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path fill-rule="evenodd" clip-rule="evenodd" d="M0 5C0 2.23858 2.23858 0 5 0H35C37.7614 0 40 2.23857 40 5V44.5833L39.375 51.4584L38.75 44.5833V6.25C38.75 3.48858 36.5114 1.25 33.75 1.25H6.25C3.48858 1.25 1.25 3.48857 1.25 6.25V44.5833L0.625 51.4584L0 44.5833V5Z"/>
+				</svg>
+			</div>
+			<div elem="item-name" class="block-title">N/L</div>
+			<span>Каркасная скоба</span>
+		</a>
+	</div>
+	<div elem="desc">
+		<div elem="desc-items" class="site-width">			
+			<div elem="desc-content"  class="is-active" data-container-index="1">			
+				<div elem="desc-in">
+					<div elem="desc-container">
+						<div><span><img src="img/arrow.svg" alt=""></span> Ширина: 12,8 мм</div>
+						<div><span><img src="img/box.svg" alt=""></span> Количество в упаковке: 10 000 шт</div>		
+					</div>		
+					<div elem="desc-container">
+						Аналоги: 80, 380, А,
+						<br>
+						А233, 8, 81 000, 800
+					</div>		
+					<div elem="desc-container">
+						Подходит для инструментов:
+						<br>
+						T50, T50R.E.D., 5700, T50HS, T50X, T50PBN, HT55, HT55BL, T50DCD, T50ACD, T50AC, PT50
+					</div>		
+				</div>	
+			</div>
+			<div elem="desc-content" data-container-index="2">	
+				<div elem="desc-in">
+					<div elem="desc-container">
+						<div><span><img src="img/arrow.svg" alt=""></span> Ширина: 12,8 мм</div>
+						<div><span><img src="img/box.svg" alt=""></span> Количество в упаковке: 10 000 шт</div>		
+					</div>		
+					<div elem="desc-container">
+						Аналоги: 80, 380, А,
+						<br>
+						А233, 8, 81 000, 800
+					</div>		
+					<div elem="desc-container">
+						Подходит для инструментов:
+						<br>
+						T50, T50R.E.D., 5700, T50HS, T50X, T50PBN, HT55, HT55BL, T50DCD, T50ACD, T50AC, PT50
+					</div>		
+				</div>	
+			</div>	
+		</div>
+		<div elem="bg"></div>
+	</div>
+</div>
+<div block="product-list" class="site-width type-2 is-active" data-container-index="1">
+	<div elem="items">
+		<div elem="item" class="head">
+			<div elem="item-container">Модель</div>
+			<div elem="item-container">Ширина</div>
+			<div elem="item-container">Высота</div>
+			<div elem="item-container">В упаковке</div>
+			<div elem="item-container">Купить</div>
+		</div>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#" class="added">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#" class="added">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#" class="added">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+	</div>		
+</div><!-- product-list -->
+<div block="product-list" class="site-width type-2" data-container-index="2">
+	<div elem="items">
+		<div elem="item" class="head">
+			<div elem="item-container">Модель</div>
+			<div elem="item-container">Ширина</div>
+			<div elem="item-container">Высота</div>
+			<div elem="item-container">В упаковке</div>
+			<div elem="item-container">Купить</div>
+		</div>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+		<form elem="item" action="#">
+			<div elem="item-container"><span class="mb">Модель</span>№6</div>
+			<div elem="item-container"><span class="mb">Ширина</span>12,8 мм</div>
+			<div elem="item-container"><span class="mb">Высота</span>6 мм</div>
+			<div elem="item-container"><span class="mb">В упаковке</span>10 000</div>
+			<div elem="item-container" class="buttons">
+				<button elem="item-button" class="button button--2">В корзину</button>
+				<div class="amount-and-remove">
+					<div block="p-amount">
+						<div elem="control" class="minus disabled"></div>
+						<span><input type="text" value="1"></span>
+						<div elem="control" class="plus"></div>
+					</div>
+					<a href="#" class="remove-product"><img src="img/cross.svg" alt=""></a>
+				</div>
+			</div>		
+		</form>
+	</div>		
+</div><!-- product-list -->
+
+{% endblock %}
+
+{% block afterContentBlock %}
+{% endblock %}

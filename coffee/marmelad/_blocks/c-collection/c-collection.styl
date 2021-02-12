@@ -1,0 +1,100 @@
+.c-collection
+	padding  50px 0
+	overflow hidden
+	
+	&__title 
+		text-align: left !important
+		margin-bottom 35px
+	
+	&__part 
+		margin-right -21vw
+	
+	&__item 
+		margin-right -3vw
+	
+	&__list 
+		display: flex 
+		flex-wrap wrap 
+		padding-bottom 47px
+		
+		&-item 
+			height 116px
+			width 16%
+			min-width 130px
+			display: flex 
+			flex-direction column
+			justify-content center
+			text-decoration none
+			color #000
+			font-weight: 600;
+			font-size: 14px;
+			line-height: 160%;
+			position relative
+			z-index 1
+			strong 
+				font-weight: 800;
+				font-size: 16px;
+			
+			&:before 
+				content ''
+				display block
+				position absolute
+				left 0
+				top 0
+				right 0
+				bottom 0
+				background  url(../img/collectionbg.png) 50% 50% no-repeat
+				background-size 100% 100%
+				z-index -1
+				opacity 0
+				transform scale(.9)
+				max-width 200px
+				transition .4s ease all
+			
+			&:hover, &.active 
+				&:before 
+					transform scale(1)
+					opacity 1
+	
+	@media screen and (max-width: 1366px) 
+		
+		&__list 
+			&-item 
+				height 60px
+				padding-right 20px
+				font-size 13px
+				
+				&:before 
+					max-width 130px
+				
+				strong 
+					font-size 15px
+	
+	@media screen and (max-width: 1180px) 
+		
+		&__part 
+			margin 0
+			padding 0 40px
+	
+	@media screen and (max-width: 980px) 
+		
+		&__list 
+			
+			&-item 
+				width 25%
+				
+	
+	@media screen and (max-width: 750px) 
+		
+		&__list 
+			
+			&-item 
+				width 33.33%
+				
+	
+	@media screen and (max-width: 480px) 
+		
+		&__list 
+			
+			&-item 
+				width 50%

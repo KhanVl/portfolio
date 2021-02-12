@@ -1,0 +1,41 @@
+= yaml =
+pageTitle: Контакты
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<h1>Контакты</h1>
+		<div block="b-path">
+			<a href="#">Главная</a>
+			<div class="b-path__separator">• </div>
+			Контакты
+		</div>
+
+{% include 'b-form.html' %}
+
+{% include 'b-subscribe.html' %}
+
+{% include 'b-contacts.html' %}
+
+{% include 'b-maps.html' %}
+
+{% include 'b-collaboration.html' %}
+
+
+
+{% endblock %}
+
+{% block afterMain %}
+	{% include 'b-instagram.html' %}
+{% endblock %}

@@ -1,0 +1,54 @@
+.infoPage
+	margin-bottom 0
+
+.b-info
+	display flex
+	
+	p
+		margin-bottom 23px
+
+		
+	&__text
+		font-size: 15px;
+		line-height: 1.2
+		color: #857F71;
+		display flex
+		flex-direction column
+		justify-content center
+		margin-right 92px
+		width 573px	
+		
+	a	
+		color #98B115
+		text-decoration underline
+		&:hover
+			color #8BA313
+			text-decoration none
+		
+	img
+		border-radius 10px
+		width 445px	
+		
+	@media (max-width 1024px)
+	
+		&__text
+			margin-right 55px
+			
+	@media (max-width 768px)
+	
+		img
+			width 100%
+			margin-bottom 20px
+			
+		&__text
+			width 100%
+			margin-right 0
+			font-size 17px	
+				
+@media (max-width 768px)
+
+	.infoPage
+		margin-bottom 35px
+
+	.b-info
+		flex-direction column-reverse				

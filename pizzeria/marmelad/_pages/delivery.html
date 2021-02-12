@@ -1,0 +1,68 @@
+= yaml =
+pageTitle: Доставка
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+<h1>Доставка</h1>
+<div block="b-path">
+	<a href="#">Главная</a>
+	<div class="b-path__separator">• </div>
+	Доставка
+</div>
+{% include 'b-delivery.html' %}
+
+{% include 'b-steps.html' %}
+
+{% include 'b-region.html' %}
+<div block="b-working">
+	<div elem="content" class="site-width">
+		<div elem="items">
+			<div elem="item">
+				<div elem="item-title">
+					Горячие блюда, будто<br> 
+					только приготовлены!
+				</div>
+				<div elem="item-note">
+					Доставка осуществляется в термосумках,<br> которые сохранят тепло и вкусовые<br> 
+					качества блюда. 
+				</div>
+			</div>
+			<div elem="item">
+				<div elem="item-title">
+					Стартовая сумма заказа<br> 
+					всего 500 ₽!
+				</div>
+				<div elem="item-note">
+					Сумма бесплатной доставки от 500 рублей<br> 
+					с учётом всех скидок.  
+				</div>
+			</div>
+			<div elem="item">
+				<div elem="item-title">
+					Оплата онлайн<br> 
+					или при получении!
+				</div>
+				<div elem="item-note">
+					Оплата на сайте или наличными<br> 
+					курьеру при получении. 
+				</div>
+			</div>
+		</div>
+	</div>
+</div><!-- b-working -->
+<br>
+{% include 'b-payment.html' %}
+
+{% endblock %}

@@ -1,0 +1,58 @@
+.b-contacts
+	
+	&__map 
+		height 475px
+		margin-bottom 60px
+	
+	&__content 
+		display: flex 
+		justify-content space-between
+		
+	&__part 
+		width 48%
+	
+	&__title
+		margin-bottom 45px
+	
+	&__item 
+		font-size: 24px;
+		font-weight: 700;
+		color: #231f20;
+		line-height 1.2
+		margin-bottom 50px  
+		
+		a 
+			color #231f20
+			text-decoration none
+			
+			&:hover 
+				text-decoration underline
+		
+		&--mail 
+				font-weight 400
+				
+				a 
+					color: #0071bc;
+					text-decoration underline
+					
+					&:hover 
+						text-decoration none        
+	
+	p 
+		margin: 0 0 18px 
+	@media screen and (max-width: 1024px) 						
+		&__part 
+			width 100%
+		
+		&__content 
+			display block
+			text-align center
+	
+	@media screen and (max-width: 768px) 
+		&__map 
+			height 350px
+	
+	@media screen and (max-width: 560px) 
+		
+		&__item 
+			font-size 18px

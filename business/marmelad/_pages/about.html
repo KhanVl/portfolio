@@ -1,0 +1,39 @@
+= yaml =
+pageTitle: О компании 
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+{% block beforeMain %}
+
+
+
+{% include 'b-about.html' %}
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block main %}
+
+
+{% include 'b-advantages.html' %}
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block afterMain %}
+
+{% include 'a-gallery.html' %}
+{% include 'b-location.html' %}
+
+{% endblock %}
+

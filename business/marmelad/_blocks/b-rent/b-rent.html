@@ -1,0 +1,33 @@
+<div block="b-rent">
+	<h1 elem="title">Аренда офисов в ДЦ «Шереметьевский»</h1>
+	<div elem="content">
+		<div elem="left">
+			{% include 'b-filter.html' %}
+			<div block="b-application">
+				<div elem="note">Мы подберем для вас лучшие варианты</div>
+				<a href="#popup" elem="app-button">Оставить заявку</a>
+			</div>
+		</div>	
+		<div elem="container">
+			<a block="b-filter-button" class="btn-2" href="#filterRent">Фильтр</a>
+			{% include 'b-sorting.html' %}
+			<div elem="items">
+				{% include 'r-item.html' %}
+				{% include 'r-item.html' %}
+				{% include 'r-item.html' %}
+				{% include 'r-item.html' %}
+				{% include 'r-item.html' %}
+				{% include 'r-item.html' %}
+			</div>
+			{% include 'b-pagination.html' %}	
+		</div>
+	</div>
+</div><!-- b-items -->
+
+<div class="remodal" data-remodal-id="filterRent" data-remodal-options="hashTracking: true, closeOnOutsideClick: true">
+	<div data-remodal-action="close" class="remodal-close"></div>
+    <div class="remodal-content">
+    	<div class="remodal-title">Фильтр</div>
+		{% include 'b-filter.html' %}    	
+    </div>
+</div>

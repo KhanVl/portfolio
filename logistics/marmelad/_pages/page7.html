@@ -1,0 +1,40 @@
+= yaml =
+pageTitle: Новости
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block beforeMain %}
+<div block="b-first">
+	<div elem="inner">
+		<div elem="content" class="site-width">
+			<div elem="info">
+				<div block="b-path">
+					<a href="#">Главная</a>
+					<span elem="separator"> > </span>
+					<span>Новости</span>
+				</div>
+				<h1 elem="title">Новости</h1>
+			
+			</div>
+		</div>
+	</div>
+</div>
+
+{% endblock %}
+
+
+{% block main %}
+
+
+
+
+{% include 'b-news2.html' %}
+
+{% endblock %}

@@ -1,0 +1,66 @@
+.b-images
+	background-size cover
+	z-index 1
+	position relative
+	background-position 50% 50%
+	flex none 
+	
+	&:after
+		content ''
+		position absolute
+		right 0
+		top 0
+		bottom 0
+		left 0
+		z-index -1
+		background: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.5) 100%);
+	
+	&__content
+		height 504px
+		color #fff
+		padding-top 130px
+		padding-bottom 130px
+		
+		h1
+			font-weight: 600;
+			font-size: 32px;
+			line-height: 1.5
+	
+	.b-path
+		padding-bottom 90px
+		
+		a 
+			color currentColor
+	
+	
+		
+
+	@media (max-width 1024px)
+	
+		&__content
+			height 350px
+			
+		.b-path
+			padding-bottom 30px	
+			
+	@media (max-width 770px)		
+			
+		&__content	
+			height 350px
+			
+	@media (max-width 480px)			
+
+		&__content
+			height 260px
+			padding-top 80px
+			padding-bottom 80px
+			
+		h1
+			font-size 21px
+						
+
+	
+	
+		
+		
+		

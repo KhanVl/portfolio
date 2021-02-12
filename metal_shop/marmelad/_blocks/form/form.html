@@ -1,0 +1,28 @@
+<form block="form" action="#">
+    <div elem="content">        
+        <div elem="title">Заказ звонка</div>
+        <div elem="items">
+            <div elem="item">
+                <div elem="item-title">Контактное лицо</div>
+                <input type="text" placeholder="Имя и фамилия" required="true">
+            </div>
+            <div elem="item">
+                <div elem="item-title">Телефон</div>
+                <input type="tel" placeholder="+7 (___) __ __ __" required="true">
+            </div>
+            <div elem="item" mods="checkbox">
+                <div class="checkbox">
+                    <input type="checkbox" checked required="true">
+                    <span></span>
+                </div>
+                <span>Согласен на <a href="#">обработку персональных данных</a></span>
+            </div>
+        </div>
+        <button class="button button--1">Отправить</button>
+    </div>
+    <div elem="content" mods="success">
+        <div elem="title">Спасибо</div>
+        <div elem="success-text">Мы свяжемся с вами в ближайшее время</div> 
+        <a href="#" class="button button--1 done">Хорошо</a>        
+    </div>
+</form>

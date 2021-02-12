@@ -1,0 +1,192 @@
+.n-news
+	overflow hidden
+	
+	&__content 
+		display flex
+	
+	&-title 
+		margin-bottom 60px
+	
+	&__in 
+		display flex 
+		flex-direction column 
+		margin-right 30px
+		flex 1 
+	
+	&__items
+		display flex 
+		flex-wrap wrap 
+		justify-content space-between
+		
+	
+	&__item 
+		display flex
+		width 49%
+		align-items flex-start 
+		margin-bottom 30px
+		&-big 
+			width 100%
+			flex 1 
+			min-height 456px
+			display flex
+			align-items flex-end
+			background-size cover
+			background-repeat no-repeat
+			border-radius: 3px;
+		&-container 
+			background rgba(#FFFFFF, .9)
+			padding 43px 54px 
+			max-width 882px
+			
+			
+	&__container-title 
+		font-size 30px
+		line-height 42px
+		color #1C1C1C
+		font-weight 400
+		
+
+	&__title, 
+	&__text 
+		font-weight 600
+		color #1C1C1C 
+		padding-bottom 15px
+		
+	&__title 
+		font-size 18px
+		line-height 25px
+		transition .4s ease all
+		&:hover 
+			color #0494CF
+
+		
+	&__text 
+		font-weight 400
+		font-size 15px
+		line-height 21px
+		
+	&__date 
+		font-weight 500
+		font-size 13px
+		line-height 1
+		color #7A7A7A
+
+	&__img 
+		margin-right 21px
+		border-radius 3px
+		background-size cover
+		background-repeat no-repeat
+		background-position 50% 0
+		max-width 161px 
+		width 100%
+		img 
+			opacity 0
+			
+	&__info 
+		width 31.11%
+		&-item 
+			display block
+			border-bottom 1px solid #C4C4C4
+			margin-bottom 30px
+			padding-bottom 17px
+			
+			&:last-child 
+				margin-bottom 0
+	
+	&__more 
+		padding-top 40px
+		text-align center 
+	
+	&__button 
+		padding 23px 47px
+		
+			
+
+	@media screen and (max-width: 1280px)
+		&__content
+			flex-direction column
+			
+		&__in
+			width 100%
+			margin-right 0
+			margin-bottom 40px
+			
+		&__info 
+			width 100%
+			
+			&-items 
+				display flex 
+				flex-wrap wrap 
+				justify-content space-between
+					
+			&-item 
+				width 49%
+				
+		&__item 
+			&-big 
+				order -1
+				margin-bottom 40px
+				
+			&-container 
+				max-width none
+				
+
+			
+	@media screen and (max-width: 1024px)
+		padding-bottom 50px
+		
+		&-title 
+			margin-bottom 30px
+		
+		&__item 
+			width 100%
+			
+			&-container 
+				padding 20px
+				
+		&__info 
+			&-item 
+				width 100%
+				
+				&:first-child 
+					padding-top 17px
+					border-top 1px solid #C4C4C4
+			
+		&__container-title 
+			font-size 24px
+			line-height 1.2
+
+			
+	@media screen and (max-width: 768px)
+	
+		&__item-container 
+			height 100%
+			padding 20px 20px
+			
+		&__item-big 
+			min-height 1px
+			padding-top 50vw
+			
+	
+			
+			
+	@media screen and (max-width: 480px)
+		
+		&__button 
+			width 100% 
+			padding 23px 5px
+
+		&__container-title
+			font-size 18px 
+		&__item 
+			flex-direction column
+			
+			&-container 
+				padding 10px
+			
+		&__img 
+			max-width none
+			margin-bottom 20px
+			
+			img 
+				width 100%

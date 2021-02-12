@@ -1,0 +1,178 @@
+.app-footer
+	flex none
+	background-color #000
+	font-weight: 500;
+	font-size: 12px;
+	line-height: 1.58
+	color: #777777;
+	padding 40px 0
+	
+
+	
+	a 
+		color inherit  
+		text-decoration underline
+		
+		&:hover 
+			text-decoration none
+	
+	&__content.site-width 
+		display: flex 
+		max-width 1630px
+		
+		
+	&__contacts 
+		width 19.1%
+		padding-right 2%
+		font-weight: 600;
+		font-size: 10px;
+		line-height: 1.7
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		
+		&-text 
+			margin-bottom 20px
+		
+	&__links 
+		margin-bottom 22px
+		display: flex 
+		flex-direction column
+	
+	&__phone 
+		text-decoration none  !important
+		
+	&__time 
+		position relative
+		padding-left 18px
+		
+		.svg-icon 
+			position absolute
+			left 0
+			top 2px
+			width 13px
+			height 13px
+			fill #A2A2A2
+	
+	&__list 
+		width 17.06%
+		padding-right 2%
+		
+		
+		
+		ul 
+			padding 0
+			margin 0
+			list-style none
+			
+			li 
+				margin-bottom 16px
+			
+			a 
+				font-size: 14px;
+				line-height: 1
+				display inline-block
+				text-decoration none
+				
+				&:hover 
+					text-decoration underline
+	
+	&__social 
+		width 18.1%
+		margin-right 11%
+	
+	&__part 
+		flex 1 
+		max-width 426px
+		
+		&-title 
+			width 100%
+			color: #A2A2A2;
+			margin-bottom 20px
+			font-size 14px
+			line-height 1
+			
+		
+		&-item 
+			width 50%
+			padding-right 1%
+			display: flex 
+			margin-bottom 30px
+			align-items center 
+		
+		&-list 
+			display: flex 
+			align-items flex-start
+			flex-wrap wrap
+		
+		&-image 
+			margin-right 10px
+		
+		&-text 
+			flex 1 
+	
+	&__payment
+		margin-bottom 30px
+		display: flex 
+		flex-wrap wrap 
+		align-items center
+		
+
+
+	@media screen and (max-width: 1280px) 
+		
+		&__social 
+			margin-right auto
+			width auto
+			flex 1
+			max-width 290px
+			padding-right 4%
+	
+	@media screen and (max-width: 1024px) 
+		
+		&__list 
+			display none
+		
+		&__content.site-width
+			display block
+			max-width 480px
+			text-align center
+		
+		&__contacts 
+			width auto
+			margin-bottom 60px
+			
+			&-title 
+				
+				br 
+					display none
+		
+		&__time 
+			text-align: left 
+			max-width 120px
+			margin: 0 auto
+		
+		&__social 
+			width auto 
+			margin 0 0 60px
+			padding 0
+			max-width none
+		
+		&__part 
+			&-item 
+				text-align: left 
+			
+			&-list 
+				img 
+					max-width 50px
+		
+		&__payment 
+			justify-content center
+		
+			 
+	@media screen and (max-width: 480px) 
+		
+		&__part 
+			&-item 
+				width 100%
+				max-width 190px
+				margin: 0 auto 20px

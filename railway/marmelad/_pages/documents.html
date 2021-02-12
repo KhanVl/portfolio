@@ -1,0 +1,50 @@
+= yaml =
+pageTitle: Главная
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+
+<div block="b-list">
+	<div block="b-path">
+		<div elem="inner" class="site-width">
+			<a href="/index.html">Главная</a>
+			<span elem="separator"> I </span>
+			<span>Документы</span>
+		</div>
+	</div>
+	<h1 elem="title" class="site-title">Документы</h1>
+	<div elem="inner" class="site-width">
+		<div elem="items">
+			<a href="#" elem="item">
+				Конференции
+			</a>
+			<a href="#" elem="item">
+				Пленумы
+			</a>
+			<a href="#" elem="item">
+				Президиумы
+			</a>
+			<a href="#" elem="item">
+				ППО НА МЖД
+			</a>
+			<a href="#" elem="item">
+				Устав РОСПРОФЖЕЛ
+			</a>
+			<a href="#" elem="item">
+				Коллективные договора
+			</a>
+			<a href="#" elem="item">
+				ОТС
+			</a>
+		</div>	
+	</div>	
+</div>
+
+{% endblock %}

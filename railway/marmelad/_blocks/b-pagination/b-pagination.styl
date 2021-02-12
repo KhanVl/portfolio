@@ -1,0 +1,64 @@
+.b-pagination
+	flex none
+	margin 27px 0
+	
+	&__content
+		display flex
+		align-items center
+		justify-content center
+		flex-wrap wrap
+		
+	&__num
+		width: 55px;
+		height: 55px;
+		background-color #fff
+		display inline-flex
+		align-items center
+		justify-content center
+		border-radius: 9px;
+		margin 7px
+		font-weight 600
+		font-size 18px
+		color: #5A5A5A;
+		transition .5s ease all
+		
+		&:hover 
+			text-decoration none
+			background-color #3485FF
+			color #fff
+			
+		
+	&__strip 
+		width: 55px;
+		height: 55px;
+		display inline-flex
+		align-items center
+		justify-content center
+		border-radius: 9px;
+		margin 7px
+		font-weight 600
+		font-size 18px
+		color: #5A5A5A;
+		margin 7px	
+		font-size 18px
+		line-height 21px 
+		color #5A5A5A
+		font-weight 600
+		
+		&:hover 
+			text-decoration none
+			
+
+			
+	@media(max-width 480px)
+		&__num
+			width: 45px;
+			height: 45px;
+			font-size 16px
+			
+		&__strip 
+			width: 20px;
+			height: 20px;
+			margin 0px
+	
+	

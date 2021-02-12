@@ -1,0 +1,236 @@
+.b-first
+	position relative
+	z-index 1
+	 
+	
+	&:before 
+		content ''
+		display block
+		position absolute
+		right 0
+		top 0
+		bottom 0
+		z-index -1
+		background-color: #f4fbff;
+		border-radius: 0px 0px 0px 320px;
+		left 50%
+	
+	&:after 
+		content ''
+		display block
+		position absolute
+		right 0
+		top: 160px;
+		left: 50%;
+		margin-left: -64px;
+		height: 696px;
+		background url(../img/pic_banner_main.svg) 0 0 no-repeat 
+		background-size auto 100%
+		
+	
+	&__title 
+		max-width 590px
+		margin 0 0 36px
+		
+		span 
+			color: #00abd8;
+	
+	&__items 
+		flex-wrap wrap 
+		display flex 
+		max-width 550px
+		justify-content space-between
+		
+	&__item 
+		width 47%
+		margin-bottom 70px
+		padding-left 40px
+		position relative
+		
+		.svg-icon 
+			width 20px
+			height 20px
+			position absolute
+			left 0
+			top 0
+			fill #009b3a;
+	
+	&__form 
+		margin-bottom 90px
+		position relative
+		z-index 1
+	
+	&__bottom 
+		&:before,
+		&:after 
+			content ''
+			display block
+			width: 2px;
+			height: 55px;
+			background-color: #bacaee;
+			margin-left 5px
+	
+	&__button 
+		height 88px
+		display inline-flex
+		align-items center
+		color: black;
+		font-size: 10px;
+		font-weight: 500;
+		line-height: 1;
+		
+		.svg-icon 
+			width: 12px;
+			height: 23px;
+			fill: #134469;
+			margin-right 20px
+	
+	&__content 
+		position relative
+		z-index 1
+		padding-top 290px
+		
+		&:before 
+			content ''
+			display block
+			position absolute
+			background url(../img/pic_banner.svg) 0 0 no-repeat 
+			left 340px
+			bottom 0
+			width 219px
+			height 167px
+			z-index -1
+	
+	&__bg 
+		width: 1208px;
+		height: 1208px;
+		border-radius 50%
+		background-color: #def3fc;
+		position absolute
+		top -90px
+		left -1374px;
+		z-index -1
+		
+		&:before 
+			content ''
+			display block
+			width: 232px;
+			height: 268px;
+			position absolute
+			top 345px
+			right -68px
+			background url(../img/first_pic.png) 0 0 no-repeat
+			background-size 232px 268px
+			transform rotate(43.65deg) scale(-1, 1)
+			
+
+		
+	&:after,
+	&__title,
+	&__items,
+	&__form,
+	&__content:before,
+	&__bottom 
+		transition 1s ease all
+		opacity 0
+		
+
+		 
+	&:after,
+	&__title,
+	&__items,
+	&__form,
+	&__bottom,
+	&__content:before
+		transform translateY(40px)
+		
+	&:after
+		transition-delay: .3s;
+		
+	&__items
+		transition-delay: .6s;
+
+	&__form 
+		transition-delay: .9s;
+		
+	&__content:before
+		transition-delay: 1.2s;
+		
+	&__bottom
+		transition-delay: 1.7s;
+
+	&.is-visible
+		&:after 
+			opacity 1
+			transform translate(0)
+		.b-first
+			&__title,
+			&__items,
+			&__form,
+			&__content:before,
+			&__bottom
+				opacity 1
+				transform translate(0)
+			
+	
+	@media screen and (max-width: 1024px) 
+		
+		&__content 
+			padding-top 255px
+			&:before 
+				content none
+			
+		&:after 
+			right 0 
+			top 0 
+			bottom -45px
+			left 0
+			margin 0
+			height auto
+			background-position 60% 100%
+			background-size 63% auto
+		
+		&__button 
+			width 110px
+	
+	@media screen and (max-width: 640px) 
+		
+		&__title 
+			max-width 280px
+			margin-bottom 30px
+		
+		&__item 
+			width 100%
+			font-size 12px
+			padding-left 35px
+			margin-bottom 20px
+		
+		&__form 
+			padding-top 10px
+			margin-bottom 46px
+		
+		&__items 
+			max-width 260px
+		
+		&__button 
+			font-size 0
+			width 50px
+			height 50px
+				
+		&__bottom 
+			&:before,
+			&:after 
+				height: 50px;
+
+		&__content 
+			padding-top 95px
+			
+		&:after 
+			right 0 
+			top 0 
+			bottom 8px
+			left 0
+			margin 0
+			height auto
+			background-position 52% 100%
+			background-size 72% auto

@@ -1,0 +1,501 @@
+.app-header
+	flex none 
+	background #0D479E
+	box-shadow: 0px 3px 38px #00000017;
+	height 183px
+
+	
+	&__info 
+		display flex
+		padding-bottom 15px
+		padding-top 27px
+		position relative
+		
+
+	
+	&__logo
+		display flex
+		align-items center
+		padding-right 71px
+		&-text 
+			font-family 'Open Sans'
+			max-width 275px 
+			font-size 14px
+			line-height 18px
+			color #ffffff
+			font-weight bold
+			margin-left 18px
+			
+			
+	&__search 
+		margin-right 62px
+		flex 1 
+		position relative
+		display flex 
+		height 44px
+		border-radius 9px 
+		background #f3f4f6
+		margin auto 62px auto 0
+		input 
+			border none 
+			background transparent 
+			font-size 15px
+			line-height 26px
+			color #A8A8A8
+			outline none 
+			margin 0
+			flex 1 
+			padding 0 10px 0 0
+			&::placeholder
+				font-size 15px
+				line-height 26px
+				color #A8A8A8
+		
+		button 
+			width 40px 
+			padding 0
+			display flex 
+			align-items center 
+			justify-content center
+			border none 
+			background-color transparent 
+			outline none
+		
+		.svg-icon
+			fill #A8A8A8
+			width 18px
+			height 18px
+				
+		
+			
+	&__numbers
+		padding-right 33px
+		width 200px
+	
+	&__work 
+		width 240px
+			
+	&__call 
+		position relative
+		img 
+			&:nth-child(2)
+				position absolute
+				left 50%
+				top 61%
+				transform translate(-50%, -61%)
+				
+
+	&__title 
+		display flex
+		align-items center
+		font-size 14px
+		line-height 25px
+		color #ffffff
+		padding-bottom 3px
+		img 
+			padding-right 6px
+		
+	&__phone 
+		a 
+			display block
+			font-size 14px
+			line-height 22px
+			font-weight 600
+			color #fff
+			span 
+				font-size 20px
+			&:hover 
+				text-decoration none	
+				
+	&__text 
+		font-size 14px
+		line-height 19px
+		color #fff 
+		font-weight 600	
+		
+	&__list 
+		position relative
+		padding-top 1px
+		z-index 1
+		&:before 
+			content ''
+			position absolute
+			height 4px
+			background: transparent linear-gradient(90deg, #3485FF 0%, #6498E5 100%) 0% 0% no-repeat padding-box;
+			border-radius 2px 
+			top 0
+			left 0
+			right 0
+			
+		> ul 
+			height 64px
+			display flex
+			justify-content space-between
+			align-items center
+			> li 
+				position relative
+				flex 1 0 auto
+				> a 
+					font-size 16px
+					line-height 1.1	
+					color #fff 
+					font-weight 500
+					padding 5px 24px
+					height 64px
+					display flex 
+					align-items center 
+					justify-content center 
+					text-align center 
+					transition .4s ease all
+					position relative 
+
+					
+					@media screen and (max-width: 1280px) 
+						padding 5px 10px
+						
+				.active 
+					font-weight bold
+					background #6ba7ff
+				
+				> ul 
+					position absolute 
+					padding 0 0 10px
+					margin 0
+					list-style none 
+					left 0
+					top 100%
+					background #6BA7FF
+					width 200px
+					transition .4s ease all 
+					opacity 0 
+					
+					transform translateY(-5px)
+					visibility hidden
+					
+					@media screen and (max-width: 1280px) 
+						width 170px
+						
+						li 
+							a 
+								padding 5px 10px
+					
+					
+					li 
+						a 
+							display block 
+							padding 5px 24px 
+							text-decoration none
+							color #fff
+							line-height 1.2
+							font-weight 500
+							font-size 14px
+							
+							&:hover 
+								text-decoration underline
+				
+				&:hover 
+					> a 
+						text-decoration none
+						background #6BA7FF						
+					> ul 
+						opacity 1 
+						transform translateY(0)
+						visibility visible
+					
+	
+	&__icons
+		display none
+					
+
+	&.is-fixed 
+		.app-header 
+			&__list 
+				position fixed 
+				left 0 
+				right 0 
+				top 0
+				z-index 100
+				background #0D479E
+				
+				> ul 
+					max-width 1350px
+					padding 0 15px
+					margin 0 auto 
+
+
+	@media screen and (max-width: 1280px)
+		&__info 
+			padding-bottom 18px
+		&__numbers
+			width 180px
+			padding-right 10px
+		
+		&__phone 
+			a 
+				line-height 1.2 
+				span 
+					font-size 18px
+			
+		&__work 
+			width 230px
+			
+		&__logo 
+			padding-right 14px
+			&-text 
+				max-width 244px 
+				font-size 12px
+		
+		&__search
+			margin-right 20px
+	
+	@media screen and (max-width: 1024px) 
+		height auto
+		position fixed
+		left 0
+		right 0 
+		top 0
+		z-index 100
+		display flex 
+		align-items center
+		
+		&:before 
+			content ''
+			display block
+			position absolute 
+			left 0 
+			top 0 
+			right 0 
+			bottom 0 
+			background-color inherit
+		
+		&__numbers,
+		&__work,
+		&__list 
+			display none
+		
+		&__info 
+			padding 0
+			height 50px
+			
+		&__logo 
+			padding-right 10px
+			&-in 
+				width 50px
+				min-width 50px
+				
+			
+			&-text 
+				font-size 10px
+				line-height 1.3
+				max-width 340px
+				br
+					display none
+						
+		&__search 
+			position absolute 
+			top 100%	 
+			left -15px 
+			right -15px
+			margin 0
+			border-radius 0
+			transform translateY(-100%)
+			z-index -1
+			transition .4s ease all
+			
+			&.is-opened 
+				transform translateY(0)
+				
+			
+			input 
+				order -1 
+				padding 0 0 0 20px
+			
+			button 
+				width 50px
+		
+
+		&__icons 
+			display flex 
+			justify-content flex-end
+			flex 1	0 auto
+			margin-right -15px
+		
+		&__button 
+			width 50px
+			display flex 
+			align-items center 
+			justify-content center
+			color #fff
+			
+			&--menu 
+				.svg-icon 
+					width 32px
+					height 32px
+		
+			&.is-opened 
+				background-color #f3f4f6 
+				color #0d479e
+				
+	@media screen and (max-width: 480px) 
+		
+		&__logo 
+			&-text 
+				margin-left 10px
+				font-size 8px
+				font-weight normal
+		
+		&__button 
+			.svg-icon 
+				width 20px
+				height 20px
+			
+			&--menu 
+				.svg-icon 
+					width 28px
+					height 28px
+			
+
+.b-fixed
+	position fixed 
+	left 0
+	top 0
+	right 0
+	bottom 0
+	z-index 100
+	transition .4s ease all 
+	visibility hidden
+	opacity 0
+		
+	&.is-opened 
+		opacity 1
+		visibility visible 
+		
+		.b-fixed
+			&__aside 
+				transform translateX(0)
+		
+
+	&__shadow 
+		background rgba(0,0,0,.4)
+		position absolute 
+		left 0 
+		right 0 
+		top 0 
+		bottom 0 
+		
+	&__aside 
+		width 320px
+		background-color #0d479e 
+		position absolute 
+		left 0
+		top 0 
+		bottom 0 
+		transform translateX(-100%)
+		transition .4s ease all
+		
+		
+		
+		&-in 
+			position absolute 
+			left 0 
+			top 0 
+			right 0 
+			bottom 0 
+			overflow-y auto 
+	
+	&__close 
+		position absolute 
+		right 0 
+		top 0 
+		width 50px 
+		height 50px 
+		background-color #fff
+		border-radius 0 0 0 10px 
+		display flex 
+		align-items center 
+		justify-content center 
+		box-shadow 0 0 13px rgba(0,0,0,.2)
+		z-index 2
+		.svg-icon 
+			fill #0d479e
+		
+		
+	&__menu 
+		padding 0
+		margin 0 0 30px
+		list-style none 
+		
+		> li 
+			&:after 
+				content ''
+				display block 
+				margin -2px 5px 0
+				height 2px
+				background rgba(255,255,255,.5)
+		
+		a 
+			display block 
+			padding 13px 20px 
+			color #fff
+			position relative
+			z-index 1
+			
+			&.active 
+				background #6ba7ff
+				font-weight bold
+		
+		ul 
+			padding 0 0 16px 
+			margin 0 
+			list-style none 
+			display none
+			
+			a 
+				padding 3px 10px 3px 30px
+		
+		.is-child 
+			position relative
+			
+			> a 
+				padding-right 45px 
+			
+		.b-fixed__menu-button
+			width 50px
+			height 50px
+			position absolute 
+			right 0 
+			top 0 
+			z-index 2 
+			
+			&:before, 
+			&:after 
+				content ''
+				display block 
+				position absolute 
+				width 12px 
+				height 2px 
+				background #fff 
+				left 50%
+				top 50% 
+				margin -1px 0 0 
+				transition .4s ease all
+			
+			&:before 
+				transform rotate(45deg)
+				margin-left -9px
+			
+			&:after
+				margin-left -2px
+				transform rotate(-45deg)
+			
+			&.is-opened 
+				&:before 
+					transform rotate(-45deg)
+				
+				&:after
+					transform rotate(45deg)
+				
+		
+	&__work,
+	&__numbers 
+		padding 10px 20px

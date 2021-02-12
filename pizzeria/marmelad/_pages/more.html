@@ -1,0 +1,29 @@
+= yaml =
+pageTitle: Допольнительные блоки
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+{% include 'b-region.html' %}
+{% include 'b-circles.html' %}
+{% include 'b-confession.html' %}
+{% include 'b-images.html' %}
+{% include 'b-content.html' %}
+{% include 'b-card.html' %}
+{% include 'b-product.html' %}
+{% include 'b-docket.html' %}
+{% include 'b-meat-bird.html' %}
+
+{% endblock %}

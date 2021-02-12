@@ -1,0 +1,52 @@
+.b-stock
+	flex none 
+	
+	&__content 
+		margin-top -10px
+	
+	&__content-item 
+		border 1px solid #EBEBEB
+		box-sizing border-box
+		display flex 
+		padding 21px 30px 35px 110px
+		background #FCFCFC
+		align-items center
+		margin-bottom 60px
+		
+	&__item-title 
+		width 385px
+		font-size 42px
+		font-weight bold
+		padding-right 20px
+		
+	&__item-img 
+		flex 1
+	
+	img 
+		width 100%
+		
+
+	@media (max-width 1024px)
+		&__content-item 
+			flex-direction column
+			padding 21px 30px 55px 30px
+			margin-bottom 20px
+			
+		&__item-title 
+			margin-bottom 30px
+			font-size 30px
+			width auto 
+			padding-right 0
+			text-align center
+			line-height 1.2
+			
+	@media (max-width 680px)
+		&__content-item 
+			margin-bottom 10px
+			
+		&__item-title 
+			font-size 24px
+	
+		
+		
+		

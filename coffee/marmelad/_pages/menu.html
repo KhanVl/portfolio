@@ -1,0 +1,60 @@
+= yaml =
+pageTitle: Меню
+bodyClasses: 
+footermin: false
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+	<div block="about" mods="{{aboutMods}}">
+		<div elem="inner">
+			<div elem="layout" mods="content">
+				<div elem="content" class="container">
+					<div elem="content-inner">
+						<div elem="path">
+							<div block="site-path" mods="{{sitePathMods}}">
+								<div elem="inner">
+									<a href="/index.html" elem="item">
+										Главная
+									</a>
+									<span elem="separator">></span>
+									Персонал
+								</div>
+							</div><!-- b:site-path -->
+						</div>
+						<div elem="title">
+							<h1>
+								Ассортимент продукции
+							</h1>
+						</div>
+						<div elem="description">
+							Детальная инструкция по найму сотрудников, способы их мотивации, контроля качества их работы
+						</div>
+					</div>
+				</div>
+			</div>
+			<div elem="layout" mods="video">
+				<div elem="video-block" data-section-bg="img/menubg.jpg">
+					<img src="img/menubg.jpg" alt="">
+				</div>
+			</div>
+		</div>
+	</div><!-- b:about -->
+	{% include 'c-unique.html' %}
+	{% include 'c-collection.html' %}
+	{% include 'c-adds.html' %}
+	{% include 'c-products.html' %}
+	{% include 'push-block.html' %}
+
+{% endblock %}

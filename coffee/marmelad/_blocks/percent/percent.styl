@@ -1,0 +1,254 @@
+.percent
+	
+	&__layouts
+		margin-top 47px
+		display flex
+		
+	&__layout
+		flex 1 1 auto
+		
+		&--callback
+			flex 0 0 343px
+			padding-top 40px
+			
+		&--percent
+			padding-right 10px
+			
+	&__block
+		display flex
+		
+	&__block-item
+		flex 1 1 auto
+		
+		&--left
+			flex 0 0 238px
+			padding 30px 34px 0 0
+			
+		&--chart
+			flex 0 0 440px
+			padding 37px
+			position relative
+			
+			&:before
+				content ""
+				position absolute
+				top 0
+				right 0
+				bottom 0
+				left 0
+				border-radius 50%
+				border 2px solid #f8f8f8
+			
+		&--right
+			padding 30px 0 0 34px
+			
+			.percent__block-elem
+				justify-content flex-start
+				text-align left
+							
+				.percent__block-elem-circle
+					order -1
+					margin-left 0
+					margin-right 20px
+
+	&__chart-wrap
+		width 365px
+		height 365px
+		position relative
+		
+	&__chart-content
+		position absolute
+		width 224px
+		top 50%
+		left 50%
+		transform translate(-50%,-50%)
+		text-align center
+		
+	&__chart-content-description
+		font-size 14px
+		font-weight 600
+		line-height 1.6
+		color #999
+		
+	&__chart-content-title
+		color #000
+		font-size 24px
+		font-weight 700
+		line-height 1.5
+		
+	&__block-elem
+		display flex
+		align-items center
+		justify-content flex-end
+		font-size 16px
+		font-weight 600
+		color #000
+		text-align right
+		line-height 1.6
+		margin-top 32px
+	
+	&__block-elem-circle
+		flex 0 0 16px
+		height 16px
+		margin-left 20px
+		border-radius 50%
+		
+	&__calc
+		background-color #C5E311
+		padding 40px 40px 50px
+		
+	&__calc-icon
+		width 120px
+		height 120px
+		font-size 0
+		border-radius 50%
+		background-color #000
+		
+		img
+			margin-top -1px
+			
+	&__calc-title
+		font-size 20px
+		line-height 1.5
+		color #000
+		font-weight 700
+		margin-top 24px
+		
+	&__calc-button
+		margin-top 16px
+		
+		.default-button
+			background-color #000
+			color #fff
+			
+			&:hover
+				background-color #C5E311
+				color #000
+				
+@media all and (max-width: 1520px)
+	.percent
+		
+		&__layout
+			
+			&--callback
+				flex 0 0 290px
+				
+		&__calc
+			padding 20px
+			
+		&__block-item
+			
+			&--right
+				padding 30px 0 0 20px
+				
+			&--left
+				padding 30px 20px 0 0
+				
+			&--chart
+				flex 0 0 405px
+				padding 20px
+				
+@media all and (max-width: 1366px)
+	.percent
+		
+		&__layouts
+			flex-wrap wrap
+			justify-content center
+			
+		&__layout
+			
+			&--percent
+				padding-right 0
+				
+		&__block-item
+			
+			&--left
+				flex 0 0 295px
+			
+			&--right
+				flex 0 0 295px
+				
+				.percent__block-elem .percent__block-elem-circle
+					margin-right 10px
+					
+			&--chart
+				flex 0 0 350px
+				padding 0
+				
+				&:before
+					content none
+					
+		&__block-elem
+			font-size 14px
+			margin-top 20px
+
+		&__block-elem-circle
+			margin-left 10px
+			
+		&__chart-wrap
+			width 350px
+			height 350px
+			
+@media all and (max-width: 1080px)
+	.percent
+		
+		&__block-item
+			flex 0 0 33.33%
+			width 33.33%
+			max-width 33.33%
+			
+		&__chart-wrap
+			max-width 100%
+			max-height 100%
+			width auto
+			height auto
+			
+		&__chart-content-title
+			font-size 20px
+			
+@media all and (max-width: 980px)
+	.percent
+		
+		&__block
+			flex-wrap wrap
+			
+		&__block-item
+			
+			&--chart
+				flex 0 0 100%
+				max-width 100%
+				width 100%
+				order -1
+				
+			&--left,&--right
+				flex 0 0 50%
+				width 50%
+				max-width 50%
+				
+		&__chart-wrap
+			width 300px
+			height 300px
+			margin 0 auto
+			
+@media all and (max-width: 480px)
+	.percent
+		
+		&__layouts
+			margin-top 30px
+		
+		&__block-item
+			
+			&--left,&--right
+				flex 0 0 100%
+				width 100%
+				max-width 100%
+				padding 0
+				
+		&__block-elem
+			justify-content flex-start
+			margin-top 15px
+			
+		&__block-elem-circle
+			order -1
+			margin-left 0
+			margin-right 10px

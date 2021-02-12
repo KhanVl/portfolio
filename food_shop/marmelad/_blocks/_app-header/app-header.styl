@@ -1,0 +1,404 @@
+.app-header
+	flex none
+	z-index 10
+	position relative
+	
+
+
+	&__top 
+		background-color #FAFAFA
+		padding: 14px 0 16px 
+	
+	&__content 
+		display: flex 
+		align-items center 
+		justify-content space-between 
+	
+	&__list 
+		flex 1 
+		padding 0
+		margin 0
+		list-style none
+		display: flex 
+		align-items center 
+		
+		li 
+			margin-right 24px
+		
+		a 
+			font-size: 14px;
+			line-height: 17px;
+			color: #AE9D93;
+			transition .4s ease all 
+			
+			&:hover 
+				color: #98B115;
+				text-decoration none
+	
+	&__phone 
+		width 222px
+		display: flex 
+		align-items center 
+		padding: 0 10px 0 0
+		font-weight: 600;
+		font-size: 15px;
+		line-height: 18px;
+		color: #403129;
+		position relative
+		
+		a 
+			color: #403129;
+		
+		svg 
+			fill #E5546C
+			margin-right 10px
+
+	
+	&__bottom 
+		padding: 17px 0 18px 
+	
+	&__logo 
+		position relative
+		margin 4px 75px 0 -6px
+	
+	&__activity 
+		top 8px
+		margin-left 3px 
+		position absolute
+		font-weight: 300;
+		font-size: 12px;
+		line-height: 14px;
+		color: #B3C45F;
+		left 142px
+		white-space nowrap
+	
+
+	&__address 
+		font-size: 14px;
+		line-height: 17px;
+		color: #A5A5A5;
+
+	&__part
+		margin-top -5px
+		margin-right 2px 
+		display: flex 
+		justify-content flex-end 
+		align-items center 
+	
+	&__open 
+		display none
+		
+	&__link 
+		width: 52px;
+		height: 52px;
+		border-radius 100%
+		margin-left 32px
+		display: flex 
+		align-items center 
+		justify-content center 
+		position relative
+		transition .4s ease all
+		
+		&--search 
+			display none
+		
+		&--basket 
+			margin-left 37px
+		
+		&--fav 
+			margin-left 16px
+			
+			.svg-icon 
+				width 27px
+				height 25px
+		
+		&--user 
+			margin-left 9px
+		
+
+		.svg-icon 
+			fill #AC9A8F
+			transition .4s ease all
+		
+		&-text 
+			width: 23px;
+			height: 23px;
+			background: #E5546C;			
+			border-radius 100% 
+			display: flex 
+			align-items center 
+			justify-content center 
+			font-size: 15px;
+			line-height: 18px;
+			color: #FFFFFF;
+			top -7px
+			position absolute
+			right -3px
+			
+
+
+		&.active 
+			border: 1px solid #98B115;
+		
+		&.active, &:hover 
+			.svg-icon 
+				fill #98B115
+	
+	&__folder 
+		width 100%
+		display: flex 
+		height: 50px;
+		background: #98B115;
+		margin 0
+		list-style none
+		padding: 0
+		border-radius: 5px 5px 0px 0px;
+		
+		> li 
+			position relative
+			height 100%
+			display: flex 
+			
+			&:first-child
+				> a 
+					border-radius 5px 0 0 0
+					padding-left 23px
+			
+
+			
+			
+			& + li 
+				&:before 
+					content ''
+					display block
+					left -1px
+					top 50%
+					margin-top -11px
+					width 2px
+					height 22px
+					background-color #AAC227
+					position absolute
+			
+			> a 
+				display: flex 
+				align-items center 
+				justify-content center 
+				text-align center
+				font-weight: 500;
+				font-size: 14px;
+				line-height: 17px;
+				color: #FFFFFF;
+				padding: 0 10px 
+				transition .4s ease all
+				
+				&:hover 
+					background-color #B6D12A
+					text-decoration none
+			
+			&:hover 
+				> ul 
+					opacity 1
+					visibility visible
+			
+			&:nth-last-child(-n+3)
+				ul 
+					left auto 
+					right 0
+					border-radius: 5px 0px 5px 5px;
+			
+			ul 
+				width 360px
+				display: flex 
+				flex-wrap wrap 
+				padding 0
+				margin 0
+				list-style none
+				position absolute
+				left 0
+				top 100%
+				background: #B6D12A;
+				border-radius: 0px 5px 5px 5px;
+				opacity 0
+				visibility hidden
+				transition .4s ease all
+				
+				&:after 
+					box-shadow inset 1px 1px 0 0 #AAC227
+					flex 1
+					content ''
+					display block
+					
+				
+				li 
+					width 50%
+					border-left 1px solid #AAC227
+					border-top 1px solid #AAC227
+					
+					&:first-child,
+					&:first-child + li 
+						border-top none
+					
+					&:nth-child(odd)
+						border-left none
+				
+				a 
+					display flex 
+					align-items center 
+					text-decoration none
+					font-weight: 500;
+					font-size: 14px;
+					line-height: 17px;
+					color: #FFFFFF;
+					min-height 36px
+					padding: 5px 5px 5px 24px
+					
+					&:hover 
+						color #fff
+						text-decoration none
+						background-color #98B115
+	
+	&__logo-mobile 
+		display: none
+						
+
+	@media screen and (max-width: 1024px) 
+		&__list,
+		&__button,
+		&__logo,
+		.b-search,
+		&__address,
+		&__folder
+			display none
+		
+		&__phone,
+		&__open
+			width 40px 
+			height 40px
+			display: flex 
+			align-items center 
+			justify-content center 
+			font-size 0
+			padding 0
+			background: #98B115;
+			border-radius: 5px;
+			
+			svg 
+				fill #fff !important
+		
+		&__part 
+			margin: 0 auto
+			max-width 360px
+			width 100%
+			justify-content space-between
+			
+
+		&__phone
+			svg 
+				margin-right 0	
+		
+		&__link 
+			width 46px
+			height 46px
+			margin: 0
+			
+			&--search 
+				display: flex 
+				
+				.svg-icon 
+					fill #E5546C
+		
+		&__bottom 
+			padding: 20px 0
+		
+		&__top 
+			padding: 15px 0
+		
+		&__logo-mobile 
+			display: flex 
+			align-items center 
+			justify-content center 
+
+
+
+
+.b-search 
+	width 263px
+	padding: 0 25px 11px
+	display: flex 
+	align-items center 
+	position relative
+	&:before 
+		content ''
+		display block
+		position absolute
+		left 25px
+		right 25px
+		bottom 11px
+		border-bottom 1px solid #D0D0D0
+	
+	button 
+		width 22px
+		height 36px
+		display: flex 
+		align-items center 
+		justify-content center 
+		outline none
+		border none
+		background-color transparent
+		padding 0
+	
+	input 
+		flex 1 
+		margin-top 5px
+		background transparent
+		border none 
+		padding 0 10px 0 0
+		outline none
+		font-weight: 300;
+		font-size: 12px;
+		line-height: 14px;
+		color: #A5A5A5;
+
+	
+	&__block 
+		position absolute
+		left 10px
+		right 10px
+		top 100%
+		background-color #fff
+		border-radius 0 0 5px 5px 
+		z-index 4
+		padding: 0 12px
+		opacity 0
+		visibility hidden
+		transition .4s ease all 
+		
+		&.active 
+			opacity 1
+			visibility visible
+	
+	&__item 
+		display: flex 
+		align-items center 
+		text-decoration none
+		padding: 7px 0
+		font-weight: 300;
+		font-size: 12px;
+		line-height: 14px;
+		color: #857F71;
+		
+		&:hover 
+			color: #98B115;
+			text-decoration none
+		
+		& + & 
+			border-top 1px solid #D0D0D0;
+
+	
+	&__image 
+		width 35px
+		margin-right 14px
+	
+	&__text 
+		flex 1 
+		

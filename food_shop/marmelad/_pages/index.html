@@ -1,0 +1,173 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block beforemain %}
+{% include 'b-block1.html' %}
+{% endblock %}
+
+{% block main %}
+
+{% include 'b-popular.html' %}
+
+{% endblock %}
+
+{% block afterMain %}
+<div block="b-promotion" class="site-width">
+	<div elem="text">
+		<div elem="title-top">
+			Наши акции
+		</div>
+		<a href="#" class="link">Все акции</a>
+	</div>
+	<div elem="content">
+		<div elem="items">
+			<div elem="slider-item">
+				<div elem="item">
+					<div elem="item-img" style="background-image: url(img/p-img.png);">
+						<img src="img/p-img.png">
+					</div>
+					<div elem="title">
+						Летняя скидка на овощи
+					</div>
+					<div elem="note">
+						Только в первый месяц лета скидка
+						на овощи 5%
+					</div>
+					<div elem="info">
+						<div elem="date">
+							Время акции: <span style="color: #98B115">01.06-01.07</span>
+						</div>
+						<a href="#">
+							Ознакомиться
+						</a>
+					</div>
+				</div>	
+			</div>
+			<div elem="slider-item">
+				<div elem="item">
+					<div elem="item-img" style="background-image: url(img/p-img2.png);">
+						<img src="img/p-img2.png">
+					</div>
+					<div elem="title">
+						Ягодная неделя
+					</div>
+					<div elem="note">
+						Скидка на все виды ягод в размере
+						15% при заказе от 1000 ₽ 
+					</div>
+					<div elem="info">
+						<div elem="date">
+							Время акции: <span style="color: #98B115">14.06-21.07</span>
+						</div>
+						<a href="#">
+							Ознакомиться
+						</a>
+					</div>
+				</div>
+			</div>
+			<div elem="slider-item">
+				<div elem="item">
+					<div elem="item-img" style="background-image: url(img/p-img3.png);">
+						<img src="img/p-img3.png">
+					</div>
+					<div elem="title">
+						Яблочная скидка
+					</div>
+					<div elem="note">
+						Только в июне и июле скидка на красные
+						яблоки 5%
+					</div>
+					<div elem="info">
+						<div elem="date">
+							Время акции: <span style="color: #98B115">01.06-01.08</span>
+						</div>
+						<a href="#">
+							Ознакомиться
+						</a>
+					</div>
+				</div>
+			</div>
+			<div elem="slider-item">
+				<div elem="item">
+					<div elem="item-img" style="background-image: url(img/p-img.png);">
+						<img src="img/p-img.png">
+					</div>
+					<div elem="title">
+						Летняя скидка на овощи
+					</div>
+					<div elem="note">
+						Только в первый месяц лета скидка
+						на овощи 5%
+					</div>
+					<div elem="info">
+						<div elem="date">
+							Время акции: <span style="color: #98B115">01.06-01.07</span>
+						</div>
+						<a href="#">
+							Ознакомиться
+						</a>
+					</div>
+				</div>	
+			</div>
+			<div elem="slider-item">
+				<div elem="item">
+					<div elem="item-img" style="background-image: url(img/p-img2.png);">
+						<img src="img/p-img2.png">
+					</div>
+					<div elem="title">
+						Ягодная неделя
+					</div>
+					<div elem="note">
+						Скидка на все виды ягод в размере
+						15% при заказе от 1000 ₽ 
+					</div>
+					<div elem="info">
+						<div elem="date">
+							Время акции: <span style="color: #98B115">14.06-21.07</span>
+						</div>
+						<a href="#">
+							Ознакомиться
+						</a>
+					</div>
+				</div>
+			</div>
+			<div elem="slider-item">
+				<div elem="item">
+					<div elem="item-img" style="background-image: url(img/p-img3.png);">
+						<img src="img/p-img3.png">
+					</div>
+					<div elem="title">
+						Яблочная скидка
+					</div>
+					<div elem="note">
+						Только в июне и июле скидка на красные
+						яблоки 5%
+					</div>
+					<div elem="info">
+						<div elem="date">
+							Время акции: <span style="color: #98B115">01.06-01.08</span>
+						</div>
+						<a href="#">
+							Ознакомиться
+						</a>
+					</div>
+				</div>
+			</div>
+				
+			
+			
+		</div>
+	</div>	
+</div><!-- b-promotion -->
+{% include 'b-news.html' %}
+
+{% endblock %}

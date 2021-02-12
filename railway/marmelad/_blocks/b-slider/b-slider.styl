@@ -1,0 +1,124 @@
+.b-slider
+	position relative
+	&__item 
+		background-size cover
+		background-repeat no-repeat
+		background-position 50% 0
+		min-height 530px 
+		padding 40px 0
+		position relative
+		display flex !important
+		align-items flex-end
+		position relative
+		z-index 1
+		&:before 
+			content ''
+			position absolute
+			background-color rgba(0,0,0,.34)
+			top 0
+			bottom 0
+			left 0
+			right 0
+			z-index -1
+			
+			
+			
+	&__block 
+		max-width 585px
+		padding-left 60px
+		padding-right 60px
+		
+	&__title 
+		font-size 32px
+		line-height 39px
+		color #fff 
+		font-weight bold
+		padding-bottom 5px
+		
+	&__text 
+		font-size 16px
+		line-height 22px 
+		color #fff 
+		padding-bottom 25px
+	
+	&__item
+		outline none 
+	
+	&__arrows
+		position absolute
+		width 626px 
+		left 50%
+		bottom 150px
+		margin-left -660px
+		
+
+	.b-prev,
+	.b-next 
+		position absolute 
+		top 50%
+		transform translateY(-50%)
+		z-index 1
+		outline none 
+		background #f2f2f2
+		border-radius: 28px;
+		width 39px
+		height 39px
+		display flex 
+		align-items center 
+		justify-content center 
+		
+
+		svg 
+			width 24px
+			height 24px
+			padding-right 2px
+			fill #929292
+	.b-prev
+		left 0	 
+			
+	.b-next 
+		right 0
+		
+		svg 
+			transform: matrix(-1, 0, 0, -1, 0, 0);
+	
+	@media screen and (max-width: 1360px) 
+		
+		&__arrows 
+			left 20px
+			margin-left 0
+	
+	@media screen and (max-width: 1024px) 
+		
+		&__item 
+			min-height 380px
+		
+		&__title 
+			font-size 26px
+			line-height 1.2
+		
+		&__text 
+			font-size 14px
+			line-height 1.2
+	
+	@media screen and (max-width: 768px) 
+		
+		&__item 
+			padding-bottom 80px
+		
+		&__block 
+			padding 0
+		
+		&__arrows 
+			
+			width 90px
+			left 50%
+			margin-left -45px
+			bottom 40px
+		
+
+		
+
+		
+		
+		

@@ -1,0 +1,39 @@
+= yaml =
+pageTitle: Офис №384
+bodyMods: office
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+	
+
+{% block beforeMain %}
+
+{% include 'b-presentation.html' %}
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block main %}
+
+	{% include 'b-params.html' %}
+	{% include 'b-note.html' %}
+	{% include 'o-galery.html' %}
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block afterMain %}
+
+	{% include 'b-other.html' %}
+
+
+{% endblock %}

@@ -1,0 +1,39 @@
+= yaml =
+pageTitle: history
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+	<div block="b-path"><a href="/static/">Главная</a> — <a href="#">О компании</a> — Сертификаты</div><!-- /b-path -->
+	<div block="b-topMenu">
+		<nav elem="inner">
+			 <ul>
+			 	<li><a href="/static/about.html">О компании</a></li>
+			 	<li><a class="active" href="/static/history.html">История</a></li>
+			 	<li><a href="/static/production.html">Производство</a></li>
+			 	<li><a href="/static/laboratory.html">Лаборатория</a></li>
+			 	<li><a href="/static/achievements.html">Достижения</a></li>
+			 	<li><a href="/static/certificates.html">Сертификаты</a></li>
+			 </ul> 
+		</nav><!-- <= inner -->
+	</div><!-- b-topMenu -->
+
+	{% include 'b-history.html' %}
+	
+
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

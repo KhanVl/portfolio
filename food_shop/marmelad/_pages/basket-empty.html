@@ -1,0 +1,38 @@
+= yaml =
+pageTitle: Корзина
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="#">Корзина</a>
+	</div>
+
+<div block="b-basket">
+
+	<div elem="cart">
+		<h1>Корзина</h1>
+		<h2>Пока у Вас нет товаров в корзине.</h2>
+		<div elem="text">Вы можете исправить это, отправьтесь в наш каталог и выберете
+интересующие вас товары!</div>
+		<div elem="button">
+			<a href="#" class="btn">Перейти в каталог</a>
+		</div>
+	</div>
+
+</div><!-- b-basket -->
+
+{% endblock %}

@@ -1,0 +1,675 @@
+.app-header
+	flex none
+	z-index 10
+	position fixed
+	left 0
+	top 0
+	right 0
+	background-color #FFF
+	box-shadow 0 4px 0 0 rgba(0, 0, 0, 0.08);
+	display: flex 
+	justify-content space-between
+
+	&__content
+		display: flex 
+		justify-content space-between
+		flex 1
+		position relative
+	
+		
+	.btn&__button
+		border-radius 0
+		padding: 24px 20px 22px
+		.svg-icon 
+			margin: 0 5px
+			width 13px
+			height 12px
+			
+
+			&--cart
+				display none
+		
+	
+	&__menu 
+		margin-left auto
+		display: flex 
+		
+		ul 
+			display: flex 
+			padding 0
+			margin 0
+			list-style none
+			justify-content flex-end 
+		
+		
+		a 
+			display: flex 
+			height 100%
+			align-items center 
+			justify-content center 
+			text-decoration none
+			font-weight: 500;
+			font-size: 14px;
+			line-height: 1
+			color: #000000;
+			padding: 0 12px 
+			position relative
+			white-space: nowrap;
+			
+			&:before,
+			&:after 
+				content ''
+				display block
+				position absolute
+				left 0
+				width 0
+				transition .4s ease all
+				border-bottom 2px solid currentColor 
+			&:before
+				top 0
+
+			&:after
+				bottom 0
+
+
+			&:hover 
+				&:before,&:after
+					width 100%
+	
+	&__cabinet 
+		display: flex 
+		align-items center 
+		justify-content center 
+		width 10.4%
+		font-weight: 500;
+		font-size: 14px;
+		line-height: 1
+		text-decoration none
+		color #000
+		border-left 1px solid #EBEBEB
+		
+		.svg-icon 
+			display none
+	
+	&__button-search 
+		width 60px
+		display: flex 
+		align-items center 
+		justify-content center 
+		
+	
+	&__phone,
+	&__time 
+		position relative
+		padding: 14px 0 0 40px
+		width 200px
+		font-weight: bold;
+		font-size: 10px;
+		line-height: 1.7
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		color: #000000;
+		
+		.svg-icon 
+			position absolute
+			left 20px
+			top 20px
+			width 13px
+			height 13px
+			fill #A2A2A2
+		
+		a 
+			font-size 13px
+			text-transform uppercase
+			font-weight 600
+			color currentColor
+			
+			&:hover 
+				text-decoration none
+	
+	&__time 
+		font-size 13px
+		line-height 1.31
+		padding-top 18px
+		padding-left 30px
+		
+		.svg-icon 
+			left 11px
+	
+	&__logo 
+		width 148px
+		display: flex 
+		align-items center 
+		justify-content center 
+		border-right 1px solid #EBEBEB
+	
+	&__form 
+		position absolute
+		top 0
+		right 0
+		bottom 0
+		background #EBEBEB
+		overflow hidden
+		width 0
+		display: flex 
+		justify-content space-between 
+		align-items center 
+		transition .4s ease all 
+		
+		&.is-opened 
+			width 100%
+		
+		input 
+			height 100%
+			flex 1 
+			background transparent
+			border none 
+			outline none
+			padding: 0 23px 
+			font-weight: 500
+			font-size: 16px
+			line-height: 1
+			letter-spacing: 0.05em
+			text-transform: uppercase
+			color: #A2A2A2
+		
+		&-button 
+			width 32px
+			min-width 32px
+			height 32px
+			background: #FFFFFF;
+			border-radius 32px 
+			border none 
+			outline none
+			margin-right 14px
+			display: flex 
+			align-items center 
+			justify-content center 
+			
+
+			.svg-icon 
+				width 12px
+				height 12px
+				fill #000000
+
+		
+
+.b-column
+	z-index 10
+	position fixed
+	top 0
+	bottom 0
+	background-color #FFE527
+	transition .4s ease all 
+		
+	&--menu 
+		width 272px
+		left 0
+		border-right 1px solid #EBEBEB
+		transform translateX(-100%)
+	
+	&--cart 
+		width 351px
+		right 0
+		border-left 1px solid #EBEBEB
+		transform translateX(100%)
+	
+	&.is-opened 
+		transform translateX(0)
+	
+	&__cabinet
+		flex 1
+		display: flex 
+		align-items center 
+		justify-content center 
+		font-weight: 500;
+		font-size: 14px;
+		line-height: 1
+		text-decoration-line: underline;
+		color: #000000;
+		border-right 1px solid #EBD324
+		
+		.svg-icon 
+			display none
+		
+		&:hover 
+			text-decoration none
+
+
+	&__header 
+		display: flex 
+		justify-content space-between
+		border-bottom 4px solid rgba(0, 0, 0, 0.08)
+	
+	&__button.btn
+		border-radius 0
+		padding: 24px 20px 22px
+		.svg-icon 
+			margin: 0 5px
+			width 13px
+			height 12px
+	
+	&__logo 
+		padding: 0 23px
+		display: flex 
+		justify-content space-between 
+		align-items center
+	
+
+	&__content 
+		position absolute
+		left 0
+		right 0
+		bottom 0
+		top 74px
+		overflow-y auto
+		padding: 20px 0
+	
+	ul 
+		padding 0
+		margin 0 0 40px
+		list-style none
+		
+
+		
+		a 
+			display block
+			position relative
+			padding: 15px 23px 
+			font-weight: 500;
+			font-size: 14px;
+			line-height: 1
+			color: #000000;
+			text-decoration none
+			margin-bottom -1px
+			
+			&:after 
+				content ''
+				display block
+				position absolute
+				left 23px
+				top 0
+				bottom 0
+				border-top 1px solid #000;
+				border-bottom 1px solid #000;
+				transition .4s ease all 
+				width 0 
+				
+			&:hover 
+				z-index 1
+				&:after 
+					width calc(100% - 23px)
+				
+		
+		li + li 
+			
+			& > a 
+				&:before 
+					content ''
+					display block
+					position absolute
+					left 23px
+					top 0
+					right 0
+					border-top 1px solid #EBD324;
+					
+	.is-mobile
+		display none
+	
+	&__phone,
+	&__time 
+		padding: 0 30px 30px 50px 
+		position relative
+		font-weight 600
+		font-size 13px
+		color #000
+		
+		a 
+			color currentColor
+		
+		.svg-icon 
+			position absolute
+			left 22px
+			top 6px
+			width 13px
+			height 13px
+			fill #000
+				
+		
+@media screen and (max-width: 1380px) 
+	.app-header
+		&__menu 
+			display none
+		
+		&__button-search 
+			margin-left auto
+		
+
+
+	.is-mobile
+		display block !important
+			
+@media screen and (max-width: 1024px) 
+	.app-header
+		height 60px
+		.btn&__button
+			font-size 0
+			width 60px
+			padding 0
+
+			&--cart 
+				.svg-icon
+					display none
+					
+					&--cart
+						width 18px
+						height 18px
+						display block
+		
+		&__logo
+			width 100px
+			padding: 0 14px 
+		
+		&__phone,
+		&__time 
+			padding-bottom 10px
+	
+	.b-column 
+		&__button 
+			font-size 0
+			height 60px
+			width 60px
+			padding 0 !important
+			
+@media screen and (max-width: 768px) 
+	.app-header
+		height 40px
+		&__phone,
+		&__time 
+			display none
+		
+		&__cabinet
+			font-size 0
+			width 50px
+			
+			.svg-icon 
+				display block
+				width 14px
+				height 14px
+		
+		.btn&__button 
+			width 50px
+			
+		&__logo
+			width 120px
+			padding: 0 20px
+		
+		&__content 
+			position static
+		
+		&__form 
+			&-button 
+				margin-right 5px
+			
+			input 
+				padding: 0 10px
+				font-weight 400
+				font-size 14px
+		
+
+
+	.b-column 
+		width 320px
+		&__button 
+			height 40px
+			width 50px
+		
+		&__logo 
+			width 120px
+			padding: 0 20px
+		
+
+.b-amount
+	display: flex 
+	width 81px
+	align-items center
+	
+	&__number 
+		font-weight: 500;
+		font-size: 18px;
+		line-height: 1
+		letter-spacing: 0.08em;
+		color: #000000;
+		flex 1 
+		text-align center
+	
+	&__button 
+		width 26px
+		height 26px
+		border-radius 26px
+		border: 1px solid #EBEBEB;
+		background-color #fff
+		position relative
+		
+		&:before,
+		&:after 
+			content ''
+			display block
+			position absolute
+			left 50%
+			top 50%
+			width 12px
+			height 2px
+			background-color #000
+			margin: -1px 0 0 -6px 
+		
+		&--plus 
+			&:before 
+				transform rotate(90deg)
+	
+	&--light 
+		width 48px
+		.b-amount
+			&__button
+				width 12px
+				border-color transparent
+
+
+.c-cart 
+	&__title 
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 1.5
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		color: #000000;
+		padding: 3px 23px 24px
+	
+	&__price 
+		font-weight: 500;
+		font-size: 16px;
+		line-height: 24px;
+		text-align: right;
+		color: #000000;
+		margin-left 20px
+	
+	&__bonus 
+		width 100%
+		padding-top 10px
+		
+		&-title 
+			font-weight: 500;
+			font-size: 16px;
+			line-height: 24px;
+			color: #878787;
+		
+		&-in
+			display none
+			
+		&-block 
+			background-color #fff
+			padding 10px 0
+			display flex 
+			align-items center 
+		
+
+			input::-webkit-outer-spin-button,
+			input::-webkit-inner-spin-button
+				-webkit-appearance: none;
+				margin: 0;
+			input[type=number] 
+				-moz-appearance: textfield;
+			
+			input 
+				width: 131px;
+				height: 50px;
+				border: 1px solid #E9E9E9;
+				border-radius: 5px;
+				outline none
+				margin-right 25px
+				padding 0 20px 
+				font-weight: 500;
+				font-size: 16px;
+				line-height: 24px;
+				color: #A2A2A2;
+		
+		&-trigger--close 
+			width 50px
+			height 50px
+			display flex
+			align-items center 
+			justify-content center 
+			margin-left 10px
+			
+			.svg-icon 
+				width 20px
+				height 20px
+				fill #9E9E9E
+				transform rotate(45deg)
+				
+
+
+		
+		
+		
+	&__item 
+		background-color #fff
+		margin-bottom 3px
+		
+		&-title 
+			font-weight: 500;
+			font-size: 16px;
+			line-height: 1.5
+			color: #000000;
+			flex 1
+			
+			span 
+				font-size 14px
+				color: #A4A4A4;
+				margin-left 3px
+
+	
+	&__header,
+	&__part 
+		display: flex 
+		justify-content space-between 
+		padding: 20px 23px 
+		border-bottom 1px solid #EBEBEB
+		position relative
+		
+	&__header
+		align-items flex-start
+		
+		img 
+			margin-right 6px
+			
+
+	&__part 
+		&--param 
+			padding: 0 23px 
+			
+		&-right 
+			display: flex 
+			justify-content flex-end 
+			align-items center
+			font-weight: 500;
+			font-size: 16px;
+			line-height: 1.5
+			text-align: right;
+			color: #000000;
+		
+		&-left 
+			font-weight: 500;
+			font-size: 14px;
+			line-height: 1.57
+			color: #696969;
+			display: flex 
+			flex 1
+			align-items center
+
+	
+	&__edit 
+		text-align center
+		padding 10px
+	
+	&__add 
+		font-weight: 500;
+		font-size: 12px;
+		line-height: 1.58
+		text-align: right;
+		color: #000000;
+		padding-right 10px
+		border-right 1px solid #EBEBEB
+		margin-right 10px
+		min-height 39px
+		align-items center
+		display: flex
+		justify-content flex-end
+	
+	&__param 
+		font-size: 12px;
+		
+		&:before 
+			content ''
+			display block
+			width 4px
+			background-color #08CCC0
+			position absolute
+			left 0
+			top 0
+			bottom 0
+	
+	&__summ
+		padding: 24px 23px 
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 1.5
+		display: flex;
+		align-items: center;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		flex-wrap wrap
+		color: #000000;
+		border-bottom 1px solid #EBD324
+	
+	&__footer 
+		padding: 12px 23px 
+		text-align center
+		
+	.btn3 
+		width 100%
+	
+	&__code 
+		text-align: center;
+		font-weight: 500;
+		font-size: 12px;
+		line-height: 1
+		padding-bottom 40px
+		
+		a 
+			text-decoration-line: underline;
+			color: #000000;
+			
+			&:hover 
+				text-decoration none
+	

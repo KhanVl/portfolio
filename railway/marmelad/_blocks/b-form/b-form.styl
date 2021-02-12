@@ -1,0 +1,145 @@
+.b-form
+	flex none
+	background-size: cover;
+	background-position: 50% 50%
+	background-repeat: no-repeat;
+	
+	&__container 
+		padding-bottom 204px
+		
+	&__heading 
+		margin-bottom 73px
+	
+	&__content
+		margin 0 auto
+		max-width: 868px;
+		width 100%
+		padding 45px
+		background-color #fff
+		border-radius: 9px;
+		
+	&__title
+		text-align center
+		font-weight 800
+		font-size 28px
+		color: #1A1A1A;
+	
+	&__items
+		display flex
+		justify-content space-between
+		padding-top 40px
+	
+	&__part 
+		display inline-flex
+		flex-direction column
+		
+		input 
+			width: 302px;
+			height: 64px;
+			margin-top 17px
+			border: 1px solid #D8D8D8;
+			outline none
+			font-weight 400
+			font-size 16px
+			color: #5A5A5A;
+			padding-left 21px
+			padding-right 21px
+			background-color #F9F9F9
+			border-radius: 9px;
+			
+			&::placeholder
+				font-weight 400
+				font-size 16px
+				color: #5A5A5A;
+			
+			&:nth-child(1)
+				margin-top 0
+		
+	&__part_2
+		textarea
+			width: 452px;
+			height: 226px;
+			border: 1px solid #D8D8D8;
+			resize none
+			outline none
+			padding 20px
+			background-color #F9F9F9
+			border-radius: 9px;
+			
+			&::placeholder
+				font-weight 400
+				font-size 16px
+				color: #5A5A5A;
+				
+	&__send
+		display flex
+		align-items center
+		justify-content center
+		cursor pointer
+		max-width 360px 
+		margin 30px auto 18px 
+		
+		input 
+			color #fff
+		
+	&__text 
+		font-weight 400
+		font-size 14px
+		color: #5A5A5A;	
+		line-height 1.2
+		
+	&__button 
+		text-align center
+	.btn-1
+		width 100%
+		max-width 356px
+		
+
+	@media(max-width 1024px)
+		&__items
+			display flex
+			flex-direction column
+			padding-top 40px
+			
+		&__part 
+			input 
+				width 100%
+			
+		&__part_2
+			textarea
+				margin-top 17px
+				width 100%
+				
+		&__send
+			display flex
+			align-items center
+			justify-content flex-start
+			
+		&__btn 
+			display flex
+			justify-content flex-start
+				
+			
+	@media(max-width 480px)
+		&__content
+			padding 25px
+
+		&__title
+			font-size 19px
+
+		&__text 
+			font-size 12px
+
+		&__btn 
+			button 
+				padding 15px 100px
+				
+		&__part 
+			input 
+				height 45px
+				
+		&__part_2 
+			textarea 
+				height 120px
+				
+

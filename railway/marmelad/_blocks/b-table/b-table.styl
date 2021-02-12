@@ -1,0 +1,73 @@
+.b-table
+	padding-bottom 120px
+	background-size cover
+	background-repeat no-repeat
+	background-position 50% 50%
+	
+	&__title 
+		padding-bottom 72px
+		
+	&__map 
+		padding-bottom 84px
+		iframe 
+			width 100%
+			min-height 555px 
+			border none 
+			
+	&__predtitle 
+		font-size 16px
+		text-align center
+		line-height 21px
+		color #fff
+		font-weight 600
+		background #349AFF
+		border-radius 9px 
+		padding 20px 10px 
+		margin-bottom 30px
+		
+	&__item 
+		display flex
+		align-items center
+		width 50%
+		justify-content space-between
+		padding-bottom 40px
+		&:last-child 
+			padding-bottom 20px
+		
+	&__text,
+	&__note 
+		font-size 16px
+		line-height 21px
+		color #5A5A5A
+		font-weight 600
+		
+	&__text 
+		margin-left 116px
+		
+	&__note 
+		text-align left
+		
+	@media screen and (max-width: 1024px)
+		&__item
+			flex-direction column
+			width 100%
+			
+		&__text 
+			margin-left 0
+			padding-bottom 10px
+			text-align center
+			
+
+	@media screen and (max-width: 768px)
+		padding-bottom 20px
+
+		&__text 
+			font-size 14px
+			line-height 1.5
+			
+		&__predtitle 
+			font-size 14px
+			
+		&__map 
+			iframe 
+				min-height 200px 

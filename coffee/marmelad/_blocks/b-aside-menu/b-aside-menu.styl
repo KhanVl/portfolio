@@ -1,0 +1,510 @@
+.b-aside-menu
+	position fixed
+	z-index 1001
+	top 0
+	width 100%
+	height 100%
+	left 0  
+	pointer-events none
+	opacity 0
+
+	&.js-opening
+		pointer-events auto
+		opacity 1
+
+	&.js-animate
+		.b-aside-menu__overlay
+			opacity 1
+
+		.b-aside-menu__content
+			transform translateX(0)
+
+	&__content
+		position: absolute;
+		z-index: 25;
+		overflow: hidden;
+		top: 0;
+		right: 0;
+		left: auto;
+		width: 100%;
+		max-width: 100%;
+		height: 100%;
+		box-shadow: none;
+		box-sizing: border-box;
+		transform: translateX(0);
+		background url('../img/coffee-packaging.jpg') 100% 100% / 700px 700px no-repeat, linear-gradient(to right, #C5E311 0%, #C5E311 50%,#f8f8f8 50%, #f8f8f8 100%)	
+
+	&__layouts
+		display flex
+		height 100%	
+		max-width 1532px
+		padding-left 20px
+		padding-right 20px	
+		margin-left auto
+		margin-right auto
+		position relative
+		z-index 1
+		
+	&__layout
+		flex 0 0 50%
+		width 50%
+		max-width 50%	
+		padding 274px 0 0 0
+		
+		&--menu
+			padding 274px 50px 50px 0
+			
+		&--form
+			padding 274px 50px 50px 100px
+			
+	&__buttons
+		display none	
+		margin-top 100px	
+		
+	&__button
+		max-width 166px
+		margin-bottom 32px
+		margin-left auto
+		margin-right auto
+		
+		.default-button
+			height 42px	
+		
+		&:last-child
+			margin-bottom 0	
+			
+		&--download
+			.default-button
+				border 1px solid #000	
+				color #000
+				
+				.svg-icon
+					flex 0 0 12px
+					fill #000
+					width 12px
+					height 12px
+					margin-right 10px
+					
+		&--modal
+			.default-button
+				background-color #000
+				color #fff
+				padding 15px 20px
+
+	&__close
+		position: absolute;
+		top: 0;
+		right: 0;
+		z-index: 150;
+		padding: 10px;
+		cursor: pointer;
+		background-color: #fff;
+		border-radius: 0 0 0 16px;
+		box-shadow: 0 0 20px rgba(0,0,0,0.3);
+		
+		.svg-icon
+			fill #99ca3c
+		
+	&__back
+		position: absolute;
+		top: 0;
+		left: 0;
+		z-index: 150;
+		padding: 10px;
+		cursor: pointer;
+		background-color: #fff;
+		border-radius: 0 0 16px 0;
+		box-shadow: 0 0 20px rgba(0,0,0,0.3);
+
+	&__navs
+		padding 0
+
+	&__scroller
+		width 100%
+		height 100%
+		box-sizing border-box
+
+		&::-webkit-scrollbar
+			width 4px
+
+		&::-webkit-scrollbar-thumb
+			border-radius 0
+			background-color #b52028
+
+		&::-webkit-scrollbar-track
+			border-radius 0
+			background-color transparent
+
+	&__scroller-content
+		position relative
+		z-index 75
+					
+		.app-header__site-version
+			margin-top: 50px
+			max-width 60px
+			margin-left: auto   
+			display flex
+			
+		.app-header__site-version-item
+			background-color: #000
+			
+		.app-header__site-version-dropdown
+			z-index: 40 
+
+	&__foot
+		position relative
+
+	&__overlay
+		position: absolute;
+		z-index: 15;
+		top: 0;
+		right: 0;
+		bottom: 0;
+		left: 0;
+		background-color: rgba(0,0,0,0.5);
+		opacity: 0;
+		transition: opacity 0.15s linear;
+		
+	&__versions
+		position absolute
+		top 71px
+		left 0	
+		right 0
+		display none
+		align-items center
+		justify-content center
+		font-size 16px
+		font-weight 300
+		text-transform uppercase
+		margin 0
+		color: #010101
+		
+
+	&__versions-item
+		color #fff
+		text-decoration none
+			
+	&__versions-delimetr
+		margin 0 4px
+		color: #fff
+		
+	&__form
+		max-width 343px
+		
+	&__form-title
+		font-size 20px	
+		font-weight 700
+		line-height 1.5
+		color #000
+		
+		.green-text
+			color #AFCA0B
+			
+	&__fields
+		margin-top 24px
+		
+	&__field
+		
+		&--input
+			margin-top 10px
+			
+			&:first-child
+				margin-top 0
+				
+			input
+				border-color #000
+				color #000
+				
+		&--privacy
+			display flex
+			margin-top 22px	
+			
+			.jq-checkbox
+				flex 0 0 15px
+				
+			label
+				font-size 14px
+				font-weight 600
+				line-height 1.6
+				color #000	
+				
+		&--button
+			margin-top 32px	
+			
+			.default-button
+				background-color #000
+				color #fff
+
+
+.aside-nav-list
+	margin 10px 0 0 0
+	padding 10px 0 0 0
+	list-style-type none
+	background-color #transparent
+
+	&.aside-nav-list__app-header-menu
+		
+		& > nav > ul
+			padding 0 20px 0 0 
+			margin 0
+
+	li
+		position: relative;
+		padding-left: 0;
+		margin-top: 0;
+		margin-bottom 0
+		overflow hidden    
+		border-radius: 5px
+		text-align: right        
+
+		& > ul
+			position: relative;
+			z-index: 25;
+			margin: 0;
+			padding: 10px 0 10px 10px;
+			list-style-type: none;
+			display: none;
+
+		&.opened.is-has-child
+			& > ul
+				display block
+				box-shadow: inset 0 -20px 18px -28px rgba(51,51,51,0.7);
+				
+			& > a
+				color: #000
+				background-color: #fff
+				box-shadow: 0 6px 12px -9px rgba(51, 51, 51, 0.7)
+				
+			& > .sub-menu-trigger
+				fill #000
+
+		a
+			position: relative;
+			z-index: 35;
+			-ms-touch-action: manipulation;
+			touch-action: manipulation;
+			transition: background-color 0.3s linear;
+			padding 20px 20px 20px 0
+			display inline-block
+			color: #fff
+			border none
+			border-radius 0 
+			text-decoration none
+			text-transform uppercase
+			background-color transparent
+			
+			&:before
+				content ""
+				position absolute
+				left 0
+				right 0
+				width 0
+				bottom 0
+				height 1px
+				background-color #99ca3c
+				transition width ease-out .3s
+			
+			&:hover,&.active
+				color #99ca3c
+				
+				&:before
+					width 100%
+		
+		.sub-menu-trigger
+			width 30px
+			height 30px
+			position absolute
+			top 5px
+			right 10px
+			margin-top 0
+			z-index 35
+			cursor pointer
+			
+			.svg-icon
+				width 30px
+				height 30px
+				fill #f37e7a
+				
+.aside-nav-list li.opened.is-has-child > .sub-menu-trigger,
+.aside-nav-list li.opening.is-has-child > .sub-menu-trigger {
+	-webkit-transform: rotate(180deg);
+	-ms-transform: rotate(180deg);
+	-o-transform: rotate(180deg);
+	transform: rotate(180deg);
+}
+
+.aside-nav-list li.opened.is-has-child > .sub-menu-trigger .svg-icon,
+.aside-nav-list li.opening.is-has-child > .sub-menu-trigger .svg-icon {
+	fill: #fff;
+}
+
+.aside-nav-list li.opened.is-has-child > a,
+.aside-nav-list li.opening.is-has-child > a {
+	color: #fff;
+	background-color: #d43443;
+	-webkit-box-shadow: 0 6px 12px -9px rgba(51, 51, 51, 0.7);
+	box-shadow: 0 6px 12px -9px rgba(51, 51, 51, 0.7);
+}
+
+.aside-nav-list li.opened.is-has-child > ul,
+.aside-nav-list li.opening.is-has-child > ul {
+	display: block;
+	border-bottom: 1px solid rgba(212,52,67,0.5);
+	-webkit-box-shadow: inset 0 -20px 18px -28px rgba(51, 51, 51, 0.7);
+	box-shadow: inset 0 -20px 18px -28px rgba(51, 51, 51, 0.7);
+}
+
+
+.b-aside-menu-all
+	ul
+		padding 0
+		margin 0
+		list-style-type none
+		
+	& > ul
+		
+		& > li
+			margin-bottom 32px
+			
+			&:last-child
+				margin-bottom 0
+						
+			& > a
+				color #000
+				font-size 48px
+				font-weight 900
+				line-height 1.3
+				text-decoration none
+				transition color ease-out 0.2s
+		
+				&:hover
+					color #fff
+							
+@media all and (max-width: 1600px)
+	.b-aside-menu
+		
+
+		&__layout
+			
+			&--menu
+				padding 150px 50px 50px 0
+				
+			&--form
+				padding 150px 50px 50px 60px
+				
+@media all and (max-width: 1520px)
+	.b-aside-menu
+		
+		&__content
+			background url("../img/coffee-packaging.jpg") 100% 100%/500px 500px no-repeat, linear-gradient(to right, #c5e311 0%, #c5e311 50%, #f8f8f8 50%, #f8f8f8 100%)
+			
+@media all and (max-width: 1366px)
+	.b-aside-menu
+		
+		&__layouts
+			max-width 1000px
+			padding-left 30px
+			padding-right 30px
+			
+		&__content
+			background url("../img/coffee-packaging.jpg") 100% 100%/400px 400px no-repeat, linear-gradient(to right, #c5e311 0%, #c5e311 50%, #f8f8f8 50%, #f8f8f8 100%)
+			
+	.b-aside-menu-all 
+		> ul 
+			> li 
+				> a
+					font-size 32px
+					
+@media all and (max-width: 980px)
+	.b-aside-menu
+		
+		&__content
+			background #c5e311
+			padding-top 80px
+			padding-bottom 20px
+			
+		&__layouts
+			overflow-y scroll
+			
+			&::-webkit-scrollbar
+				width 10px
+			
+			&::-webkit-scrollbar-thumb
+				background-color #fff
+				border-radius 0
+				
+			&::-webkit-scrollbar-track
+				background-color transparent
+				border-radius 0
+
+		
+		&__layout
+			
+			&--menu
+				padding 80px 0 20px 0
+				flex 0 0 100%
+				width 100%
+				max-width 100%
+			
+			&--form
+				display none
+				
+		&__buttons
+			display block
+				
+	.b-aside-menu-all 
+		> ul 
+			> li 
+				text-align center
+				> a
+					font-weight 700
+
+@media all and (max-width: 750px)
+	.b-aside-menu
+		
+		&__content
+			padding-top 60px
+			
+		&__layout
+			
+			&--menu
+				
+				.app-header
+					&__socials
+						justify-content center
+						margin 45px auto 0
+						max-width 168px
+						
+					&__socials-item
+						flex 0 0 32px	
+						margin-right 20px
+						
+						a
+							width 32px
+							height 32px
+							
+							.svg-icon
+								width 32px
+								height 32px
+						
+		&__button
+			margin-bottom 16px
+
+@media all and (max-width: 480px)
+	.b-aside-menu
+		
+		&__layout
+			&--menu
+				padding-top 32px
+				
+		&__buttons
+			margin-top 45px
+				
+	.b-aside-menu-all 
+		> ul 
+			> li 
+				margin-bottom 8px
+				
+				> a
+					font-size 20px
+					line-height 1.5

@@ -1,0 +1,302 @@
+.b-basket
+	flex none 
+	
+	&__inner 
+		padding-bottom 48px
+	
+	h1 
+		margin-bottom 11px
+		@media screen and (max-width: 1024px) 
+			margin-bottom 16px		
+			
+	&__discription 
+		display flex 
+		justify-content flex-end
+		padding-bottom 17px
+		a 
+			
+			font-size 14px
+			line-height 1.21
+			text-decoration underline
+			color #98B115
+			transition .4s ease all
+			&:last-child 
+				color #A5A5A5
+				padding-left 81px
+				&:hover 
+					color #98B115
+
+	
+		
+	&__item 
+		display flex 
+		align-items center
+		border 1px solid #D1D1D1
+		box-sizing border-box
+		padding 17px 0 16px 17px 
+		min-height 130px
+		justify-content space-between
+		margin-bottom -1px
+		&:first-child
+			border-radius 5px 5px 0px 0px
+		&:last-child
+			border-radius 0px 0px 5px 5px
+	
+	&__items
+		margin-bottom 40px
+
+			
+	&__img 
+		max-width 137px
+		width 100%
+		text-align center
+			
+
+	&__title 
+		font-weight 600
+		font-size 16px
+		line-height 1.19
+		color #403129
+		flex 1
+		padding-left 50px
+		
+	.b-amount 
+		display flex 
+		align-items center
+		
+		&__number 
+			border 1px solid #EFEFEF
+			padding 11px 14px 11px 15px
+			font-size 14px
+			line-height 1.21
+			text-align center
+			color #403129
+		
+	button 
+		background #98B115
+		border-radius 5px 0px 0px 7px
+		border none 
+		display flex 
+		align-items center
+		padding 19px 17px 18px 18px 
+		outline none 
+		&:last-child 
+			background #98B115
+			border-radius 0px 5px 5px 0px
+			padding 13px 17px 12px 18px
+			
+	&__sum 
+		width 218px
+			
+	&__price 
+		font-weight bold
+		font-size 17px
+		line-height 1.18
+		text-align right
+		color #403129
+		padding-bottom 5px
+		
+	&__thing 
+		font-size 14px
+		line-height 1.21
+		text-align right
+		color #A5A5A5
+		
+	&__trash
+		width 159px
+		text-align right
+		padding-right 23px
+		
+	&__bottom 
+		display flex 
+		justify-content space-between
+		
+	&__left 
+		padding-top 14px
+		
+	&__total 
+		font-size 14px
+		line-height 1.21
+		color #857F71
+		
+	&__pay 
+		font-size 14px
+		line-height 1.21
+		text-align right
+		color #403129
+		padding-bottom 10px
+		span 
+			font-weight bold
+			font-size 17px
+			line-height 1.18
+			text-align right
+			color #98B115
+			
+	&__delivery 
+		font-weight 300
+		font-size 12px
+		line-height 14px
+		text-align right
+		color #A5A5A5
+		
+	&__container 
+		padding-right 85px
+		
+	&__right 
+		display flex 
+		padding-top 12px
+		
+	&__btn 
+		padding 12px 40px 
+		margin-left 8px
+		
+	@media (max-width 1024px)
+		&__sum 
+			flex 1
+			width auto
+		
+		&__trash
+			width 60px
+		
+		&__title 
+			padding-left 10px
+			
+	@media (max-width 768px)
+		
+		&__back 
+			display none
+	
+		&__discription
+			justify-content flex-end
+	
+		&__item 
+			margin-bottom 10px
+			padding-left 133px
+			padding-right 30px
+			position relative
+			flex-direction column 
+			align-items flex-start
+		
+		&__trash
+			width auto
+			position absolute
+			right 10px
+			top 50%
+			transform translateY(-50%)
+			
+		&__img 
+			width 100px
+			height 75px
+			position absolute
+			left 10px
+			top 50%
+			padding 0
+			display: flex 
+			align-items center 
+			justify-content center
+			transform translateY(-50%)
+			
+		&__title 
+			padding-left 0
+			font-size 15px
+			padding-bottom 20px
+			order -1
+			
+		.b-amount 
+			padding-bottom 20px
+			
+		&__sum 
+			padding-bottom 10px
+			order -1
+			
+			
+		&__trash 
+			padding-right 0
+			
+	
+		&__inner
+			padding-bottom 30px
+
+		&__bottom 
+			flex-direction column
+		
+		&__price 
+			text-align: left
+			
+			
+		&__container 
+			padding-right 0
+			
+			
+		&__delivery
+			padding-bottom 20px
+			
+		&__left 
+			padding-top 0
+			
+		&__right 
+			flex-direction column
+			align-items flex-start
+		
+		&__pay
+			text-align: left
+			
+		&__btn 
+			margin-left 0
+			max-width 360px
+			width 100%
+			
+
+
+	h2 
+		margin-top 23px
+		margin-bottom 15px
+		
+	&__text 
+		font-size: 14px;
+		line-height: 1.21
+		color: #A5A5A5;
+		max-width 433px
+		width 100%
+		padding-bottom 25px
+		
+	&__button 
+		margin-bottom 50px
+
+		
+
+		
+	@media screen and (max-width: 480px) 
+		
+		&__item 
+			padding-left 80px
+		
+		&__img 
+			width 60px
+			left 10px
+			height 40px
+			
+			img 
+				max-height 100%
+		
+		&__title 
+			padding-bottom 10px
+		
+		button
+			padding: 15px 12px
+			
+			&:last-child
+				padding: 9px 12px 9px 12px
+		
+		.b-amount__number
+			padding: 7px 12px 8px
+				
+		
+
+			
+
+			
+
+		
+		
+	

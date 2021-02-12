@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="ru">
+
+    <head>
+
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <meta name="theme-color" content="">
+
+        <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+        <meta name="format-detection" content="telephone=no">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<link type="image/png" href="favicon.png" rel="icon">
+
+        <meta name="msapplication-tap-highlight" content="no">
+
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+
+        <meta name="MobileOptimized" content="320">
+        <meta name="HandheldFriendly" content="True">
+
+        
+        <!-- Primary Meta Tags -->
+        <meta name="title" content="Допольнительные блоки - Marmelad v6.10.4 / develop">
+        <meta name="description" content="Заготовка фронтенд проекта для продвинутых и начинающих 🤘">
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://github.com/solversgroup/marmelad">
+        <meta property="og:title" content="Допольнительные блоки">
+        <meta property="og:description" content="Заготовка фронтенд проекта для продвинутых и начинающих 🤘">
+        <meta property="og:image" content="https://github.com/solversgroup/marmelad/blob/master/marmelad.svg?sanitize=true">
+
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary_large_image">
+        <meta property="twitter:url" content="https://github.com/solversgroup/marmelad">
+        <meta property="twitter:title" content="Допольнительные блоки">
+        <meta property="twitter:description" content="Заготовка фронтенд проекта для продвинутых и начинающих 🤘">
+        <meta property="twitter:image" content="https://github.com/solversgroup/marmelad/blob/master/marmelad.svg?sanitize=true">
+        
+
+        <title>Допольнительные блоки - Marmelad v6.10.4 / develop</title>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/plugins.min.css">
+        <link rel="stylesheet" href="css/app.css">
+
+
+        
+	
+
+
+    </head>
+
+    <body class="app home">
+
+		<svg class="main-svg-sprite main-svg-sprite--icons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><symbol viewBox="0 0 450.391 450.391" id="cart" xmlns="http://www.w3.org/2000/svg"><path d="M143.673 350.322c-25.969 0-47.02 21.052-47.02 47.02 0 25.969 21.052 47.02 47.02 47.02 25.969 0 47.02-21.052 47.02-47.02.001-25.968-21.051-47.02-47.02-47.02zm0 73.143c-14.427 0-26.122-11.695-26.122-26.122s11.695-26.122 26.122-26.122 26.122 11.695 26.122 26.122c.001 14.427-11.695 26.122-26.122 26.122zM342.204 350.322c-25.969 0-47.02 21.052-47.02 47.02 0 25.969 21.052 47.02 47.02 47.02s47.02-21.052 47.02-47.02c0-25.968-21.051-47.02-47.02-47.02zm0 73.143c-14.427 0-26.122-11.695-26.122-26.122s11.695-26.122 26.122-26.122 26.122 11.695 26.122 26.122c.001 14.427-11.695 26.122-26.122 26.122zM448.261 76.037a13.064 13.064 0 00-8.359-4.18L99.788 67.155 90.384 38.42C83.759 19.211 65.771 6.243 45.453 6.028H10.449C4.678 6.028 0 10.706 0 16.477s4.678 10.449 10.449 10.449h35.004a27.17 27.17 0 0125.078 18.286l66.351 200.098-5.224 12.016a50.154 50.154 0 004.702 45.453 48.588 48.588 0 0039.184 21.943h203.233c5.771 0 10.449-4.678 10.449-10.449s-4.678-10.449-10.449-10.449H175.543a26.646 26.646 0 01-21.943-12.539 28.733 28.733 0 01-2.612-25.078l4.18-9.404 219.951-22.988c24.16-2.661 44.034-20.233 49.633-43.886L449.83 84.917a8.882 8.882 0 00-1.569-8.88zm-43.885 109.191c-3.392 15.226-16.319 26.457-31.869 27.69l-217.339 22.465-48.588-147.33 320.261 4.702-22.465 92.473z"></path></symbol><symbol viewBox="0 0 11 12" id="close" xmlns="http://www.w3.org/2000/svg"><path d="M1.414.697l9.192 9.192-1.414 1.414L0 2.111z"></path><path d="M0 9.889L9.192.697l1.415 1.414-9.193 9.192z"></path></symbol><symbol viewBox="0 0 13 12" id="menu" xmlns="http://www.w3.org/2000/svg"><path d="M0 5h13v2H0zM0 0h13v2H0zM0 10h13v2H0z"></path></symbol><symbol viewBox="0 0 13 13" id="phone" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M.722 0C.322 0 0 .323 0 .722 0 7.502 5.498 13 12.278 13c.4 0 .722-.323.722-.722V9.75a.721.721 0 00-.722-.722 8.276 8.276 0 01-2.58-.41.72.72 0 00-.733.177l-1.59 1.59A10.892 10.892 0 012.617 5.63l1.588-1.594a.722.722 0 00.177-.733 8.283 8.283 0 01-.41-2.58c0-.4-.323-.722-.722-.722H.722zM13 0v5.056h-1.444V2.438l-3.1 3.1-1.022-1.02 3.073-3.074H7.944V0H13z"></path></symbol><symbol viewBox="0 0 12 10" id="price" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M0 0h4v2H0V0zM0 4h8v2H0V4zM0 10V8h12v2H0z"></path></symbol><symbol viewBox="0 0 12 10" id="rating" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M0 10h4V8H0v2zM0 2h8V0H0v2zM0 4v2h12V4H0z"></path></symbol><symbol viewBox="0 0 14 14" id="search" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M5.69 8.276a3.602 3.602 0 115.093-5.094 3.602 3.602 0 01-5.094 5.094zM4.565 2.059a5.19 5.19 0 11.604 7.859l-3.509 3.509-1.123-1.124 3.51-3.509a5.192 5.192 0 01.518-6.735z"></path></symbol><symbol viewBox="0 0 20 20" id="shape" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M18.81 10.89V8.91h-7.92V.99H8.91v7.92H.99v1.98h7.92v7.919h1.98v-7.92h7.92z"></path></symbol><symbol viewBox="0 0 13 13" id="time" xmlns="http://www.w3.org/2000/svg"><path clip-rule="evenodd" d="M6.5 0a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM1.05 6.5a5.45 5.45 0 1110.9 0 5.45 5.45 0 01-10.9 0zm5.69-4.224H5.69v5.318h5.034v-1.05H6.74V2.276z"></path></symbol><symbol viewBox="0 0 512 512" id="user" xmlns="http://www.w3.org/2000/svg"><path d="M437.02 330.98c-27.883-27.882-61.071-48.523-97.281-61.018C378.521 243.251 404 198.548 404 148 404 66.393 337.607 0 256 0S108 66.393 108 148c0 50.548 25.479 95.251 64.262 121.962-36.21 12.495-69.398 33.136-97.281 61.018C26.629 379.333 0 443.62 0 512h40c0-119.103 96.897-216 216-216s216 96.897 216 216h40c0-68.38-26.629-132.667-74.98-181.02zM256 256c-59.551 0-108-48.448-108-108S196.449 40 256 40s108 48.448 108 108-48.449 108-108 108z"></path></symbol></svg><svg class="main-svg-sprite main-svg-sprite--colored" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><symbol id="marmelad" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><style>.ast6{fill:#fff}</style><path fill="#f7e018" d="M272 274.8c-37.5 0-67.9-30.4-67.9-67.9 0-31.4-25.6-57-57-57-37.5 0-67.9-30.4-67.9-67.9s30.4-67.9 67.9-67.9c106.3 0 192.8 86.5 192.8 192.8 0 37.5-30.4 67.9-67.9 67.9z"></path><path fill="#1988c6" d="M243.8 394.9c0-37.5 30.4-67.9 67.9-67.9 31.4 0 57-25.6 57-57 0-37.5 30.4-67.9 67.9-67.9s67.9 30.4 67.9 67.9c0 106.3-86.5 192.8-192.8 192.8-37.5 0-67.9-30.4-67.9-67.9z"></path><path fill="#f16524" d="M133.5 200.3c31.3 20.7 39.9 62.8 19.2 94.1-17.3 26.2-10.1 61.6 16.1 79 31.3 20.7 39.9 62.8 19.2 94.1s-62.8 39.9-94.1 19.2C5.2 427.9-19.2 308.1 39.4 219.5c20.7-31.3 62.8-39.9 94.1-19.2z"></path><path fill="#e5cd1a" d="M234.1 206.9c0-31.4-25.6-57-57-57-37.5 0-67.9-30.4-67.9-67.9 0-33.7 24.5-61.7 56.7-67-6.2-.6-12.5-.9-18.8-.9-37.5 0-67.9 30.4-67.9 67.9s30.4 67.9 67.9 67.9c31.4 0 57 25.6 57 57 0 37.5 30.4 67.9 67.9 67.9 5.2 0 10.2-.6 15-1.7-30.3-6.8-52.9-33.8-52.9-66.2z"></path><path fill="#1c73ba" d="M273.8 394.9c0-37.5 30.4-67.9 67.9-67.9 31.4 0 57-25.6 57-57 0-32.3 22.6-59.4 52.9-66.2-4.8-1.1-9.8-1.7-15-1.7-37.5 0-67.9 30.4-67.9 67.9 0 31.4-25.6 57-57 57-37.5 0-67.9 30.4-67.9 67.9s30.4 67.9 67.9 67.9c6.4 0 12.6-.3 18.8-.9-32.1-5.3-56.7-33.3-56.7-67z"></path><path fill="#e54c21" d="M123.9 486.6C35.2 427.9 10.8 308.1 69.4 219.5c10.1-15.2 25.2-25.1 41.7-28.8-26.8-6.1-55.7 4.5-71.7 28.8C-19.2 308.2 5.2 428 93.9 486.6c16.1 10.6 35 13.5 52.4 9.6-7.8-1.8-15.4-5-22.4-9.6z"></path><path d="M347.4 206.9c0-110.4-89.8-200.3-200.3-200.3-41.6 0-75.4 33.8-75.4 75.4s33.8 75.4 75.4 75.4c27.3 0 49.5 22.2 49.5 49.5 0 41.6 33.8 75.4 75.4 75.4 41.6 0 75.4-33.8 75.4-75.4zm-135.8 0c0-35.6-28.9-64.5-64.5-64.5-33.3 0-60.4-27.1-60.4-60.4s27.1-60.4 60.4-60.4c102.2 0 185.3 83.1 185.3 185.3 0 33.3-27.1 60.4-60.4 60.4s-60.4-27.1-60.4-60.4z"></path><path d="M120.7 82h-15c0 22.9 18.6 41.4 41.4 41.4 17.7 0 34.7 5.5 49 15.9l8.8-12.1c-16.9-12.3-36.9-18.8-57.8-18.8-14.5.1-26.4-11.8-26.4-26.4zm186.7 80.2c-12.8-45.8-44.8-84.1-87.7-105l-6.6 13.5c39.1 19 68.2 53.8 79.8 95.5l14.5-4zM190.9 62.1c4.5 1.4 9.1 3 13.5 4.8l5.7-13.9c-4.8-2-9.8-3.8-14.8-5.3l-4.4 14.4zM185.2 45c-5.1-1.2-10.3-2.2-15.5-2.9l-2 14.9c4.7.6 9.4 1.5 14.1 2.6l3.4-14.6z" class="ast6"></path><path d="M436.6 194.7c-41.6 0-75.4 33.8-75.4 75.4 0 27.3-22.2 49.5-49.5 49.5-41.6 0-75.4 33.8-75.4 75.4s33.8 75.4 75.4 75.4c110.4 0 200.3-89.8 200.3-200.3 0-41.6-33.8-75.4-75.4-75.4zM311.7 455.3c-33.3 0-60.4-27.1-60.4-60.4s27.1-60.4 60.4-60.4c35.6 0 64.5-28.9 64.5-64.5 0-33.3 27.1-60.4 60.4-60.4S497 236.7 497 270c0 102.2-83.1 185.3-185.3 185.3z"></path><path d="M407.5 312.4l14.1 5.1c1.8-5.1 3.3-10.3 4.3-15.6l-14.7-2.8c-.9 4.6-2.1 9-3.7 13.3zm-10.7 20.3l12.2 8.7c3.1-4.4 5.9-9.1 8.3-13.9l-13.4-6.6c-2 4.1-4.4 8-7.1 11.8z"></path><path d="M363.3 326.9c-14.2 12.9-32.5 19.9-51.6 19.9-26.5 0-48.1 21.6-48.1 48.1h15c0-18.2 14.8-33.1 33.1-33.1 22.8 0 44.7-8.5 61.6-23.8l-10-11.1z" class="ast6"></path><path d="M365.6 418.5l5.1 14.1c4.9-1.8 9.8-3.8 14.5-6l-6.4-13.6c-4.3 2.1-8.7 3.9-13.2 5.5zm-22.9 6.4l2.9 14.7c5.1-1 10.2-2.3 15.2-3.8l-4.3-14.4c-4.5 1.5-9.2 2.6-13.8 3.5zm-23.7 2.9l.7 15c5.2-.2 10.5-.7 15.6-1.4l-2-14.9c-4.8.7-9.5 1.1-14.3 1.3z"></path><path d="M481.9 254.1l-14.1 5c1.2 3.5 1.9 7.2 1.9 11 0 32.2-9.7 63.3-28 89.7l12.3 8.5c20.1-29 30.7-63 30.7-98.3 0-5.4-1-10.8-2.8-15.9zM454 225.3c-5.5-2.2-11.4-3.3-17.4-3.3v15c4.1 0 8.1.8 11.9 2.2l5.5-13.9zm10.2 26.5l12.5-8.3c-3.3-5-7.4-9.2-12.3-12.7l-8.7 12.2c3.4 2.5 6.2 5.4 8.5 8.8z" class="ast6"></path><path d="M172.9 367c-22.8-15-29-45.8-14-68.6 11.1-16.8 15-36.9 11-56.6-4-19.7-15.5-36.7-32.3-47.8-16.8-11.1-36.9-15-56.6-11-19.7 4-36.7 15.5-47.8 32.3-60.9 92.1-35.5 216.6 56.6 277.5 12.5 8.3 26.8 12.5 41.4 12.5 5.1 0 10.2-.5 15.2-1.5 19.7-4 36.7-15.5 47.8-32.3s15-36.9 11-56.6c-4-19.8-15.5-36.8-32.3-47.9zm8.8 96.2c-8.9 13.5-22.5 22.6-38.3 25.9-15.8 3.2-31.9.1-45.4-8.8C12.8 424-10.7 308.8 45.7 223.6c8.9-13.5 22.5-22.6 38.3-25.9 4.1-.8 8.1-1.2 12.2-1.2 11.7 0 23.2 3.4 33.2 10 13.5 8.9 22.6 22.5 25.9 38.3 3.2 15.8.1 31.9-8.8 45.4-19.6 29.7-11.4 69.7 18.2 89.4 13.5 8.9 22.6 22.5 25.9 38.3 3.1 15.8 0 31.9-8.9 45.3z"></path><path d="M116.8 452C100.1 441 86 427.1 75 410.8l-12.4 8.4c12.2 18 27.6 33.2 45.9 45.3 6.9 4.5 14.7 6.9 22.8 6.9 2.8 0 5.6-.3 8.4-.9l-3-14.7c-7 1.5-14.1.1-19.9-3.8zm5.1-200.4c.4 1.8.5 3.6.5 5.4 0 5.1-1.5 10.2-4.4 14.5-10.7 16.2-16.3 34.8-16.3 54.1 0 6.6.7 13.3 2 19.9l14.7-3c-1.1-5.6-1.7-11.3-1.7-16.9 0-16.3 4.8-32.1 13.8-45.8 4.5-6.8 6.9-14.7 6.9-22.8 0-2.8-.3-5.6-.8-8.4-.3-1.3-.6-2.6-1-3.9l-14.3 4.4c.3.8.5 1.7.6 2.5zm-3.9-9.5l12.4-8.4c-3-4.5-6.9-8.3-11.5-11.4-.6-.4-1.1-.7-1.7-1.1l-7.7 12.9c.4.2.7.5 1.1.7 3 2 5.4 4.4 7.4 7.3zm-15.7-10.9l3.6-14.6c-5.9-1.5-12.1-1.6-18.2-.3l3 14.7c3.9-.8 7.9-.7 11.6.2z" class="ast6"></path></symbol></svg>
+
+
+        <!--[if lte IE 9]>
+            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+        <![endif]-->
+
+        <div class="app__wrapper">
+
+            <header class="app-header">
+    <a href="#" class="app-header__button app-header__button--menu btn js-column" data-type="menu">
+    	
+      <div class="svg-icon svg-icon--menu" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#menu"></use>
+        </svg>
+      </div>
+    
+    	МЕНЮ
+    </a>
+    <a href="#" class="app-header__logo">
+    	<img src="img/logo.svg" alt="">
+    </a>
+    <div class="app-header__content">
+    	<div class="app-header__phone">
+    		
+      <div class="svg-icon svg-icon--phone" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#phone"></use>
+        </svg>
+      </div>
+    
+    		<a href="tel:+78126550077">+7 (812) 655-00-77</a>
+    		БЕСПЛАТНАЯ ДОСТАВКА*
+    	</div>
+    	<div class="app-header__time">
+    		
+      <div class="svg-icon svg-icon--time" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#time"></use>
+        </svg>
+      </div>
+    
+    		9:00-00:00 <br>
+			9:00-2:00 (ПТ-СБ)
+    	</div>
+    	<nav class="app-header__menu">
+    		<ul>
+    			<li><a href="#">Каталог</a></li>
+    			<li><a href="#">Акции</a></li>
+    			<li><a href="#">Доставка</a></li>
+    			<li><a href="#">О нас</a></li>
+    			<li><a href="#">Контакты</a></li>
+    		</ul>
+    	</nav>
+    	<a href="#" class="app-header__button-search is-search">
+    		<img src="img/search.svg" alt="">
+    	</a>
+    	<form action="#" class="app-header__form">
+    		<input type="text" placeholder="введите запрос">
+    		<button type="submit" class="app-header__form-button">
+    			<img src="img/search.svg" alt="">
+    		</button>
+    		<a href="#" class="app-header__form-button is-search">
+    			
+      <div class="svg-icon svg-icon--close" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#close"></use>
+        </svg>
+      </div>
+    
+    		</a>
+    	</form>
+    </div>	
+    <a href="#" class="app-header__cabinet">
+    	Войти
+    	
+      <div class="svg-icon svg-icon--user" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#user"></use>
+        </svg>
+      </div>
+    
+    </a>
+    <a href="#" class="app-header__button app-header__button--cart btn js-column" data-type="cart">
+    	КОРЗИНА
+    	
+      <div class="svg-icon svg-icon--cart" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#cart"></use>
+        </svg>
+      </div>
+    
+    	
+      <div class="svg-icon svg-icon--menu" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#menu"></use>
+        </svg>
+      </div>
+    
+    </a>
+</header><!-- b:app-header -->
+<nav class="b-column b-column--menu">
+	<div class="b-column__header">
+		<a href="#" class="b-column__button btn js-column" data-type="menu">
+			
+      <div class="svg-icon svg-icon--close" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#close"></use>
+        </svg>
+      </div>
+    
+			МЕНЮ
+		</a>
+		<a href="#" class="b-column__logo">
+			<img src="img/logo.svg" alt="">
+		</a>
+	</div>
+	<div class="b-column__content">
+		<!-- меню сайта вставляется через js -->
+		<ul>
+			<li><a href="#">Пицца и фокачча</a></li>
+			<li><a href="#">Комбо-наборы</a></li>
+			<li><a href="#">Суши и роллы</a></li>
+			<li><a href="#">Горячие блюда</a></li>
+			<li><a href="#">Салаты</a></li>
+			<li><a href="#">Десерты</a></li>
+			<li><a href="#">Напитки</a></li>
+		</ul>
+	</div>
+</nav>	
+
+<nav class="b-column b-column--cart">
+	<div class="b-column__header">
+		<a href="#" class="b-column__cabinet">
+			Войти
+	    	
+      <div class="svg-icon svg-icon--user" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#user"></use>
+        </svg>
+      </div>
+    
+		</a>
+		<a href="#" class="b-column__button btn js-column" data-type="cart">
+			КОРЗИНА
+			
+      <div class="svg-icon svg-icon--close" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#close"></use>
+        </svg>
+      </div>
+    
+		</a>
+	</div>
+	<div class="b-column__content">
+		<div class="c-cart">
+			<div class="c-cart__title">ваш заказ</div>
+			<div class="c-cart__item">
+				<div class="c-cart__header">
+					<div class="c-cart__item-title">Пармеджано</div>
+					<div class="b-amount">
+						<a href="#" class="b-amount__button b-amount__button--minus"></a>
+						<div class="b-amount__number">1</div>
+						<a href="#" class="b-amount__button b-amount__button--plus"></a>
+					</div>	
+				</div>
+				<div class="c-cart__part c-cart__part--param">
+					<div class="c-cart__part-left">
+						<div class="c-cart__param">+ Шампиноны</div>
+					</div>
+					<div class="c-cart__part-right">
+						<div class="c-cart__add">69 ₽</div>
+						<div class="b-amount b-amount--light">
+							<a href="#" class="b-amount__button b-amount__button--minus"></a>
+							<div class="b-amount__number">1</div>
+							<a href="#" class="b-amount__button b-amount__button--plus"></a>
+						</div>	
+					</div>
+				</div>		
+				<div class="c-cart__part">
+					<div class="c-cart__part-left">
+						500 гр, 22 см
+					</div>
+					<div class="c-cart__part-right">
+						315 ₽
+					</div>
+				</div>	
+				<div class="c-cart__edit">
+					<a href="#" clasS="btn2">Редактировать блюдо</a>
+				</div>		
+			</div>	
+			<div class="c-cart__item">
+				<div class="c-cart__header">
+					<div class="c-cart__item-title">С говядиной и халапенью</div>
+					<div class="b-amount">
+						<a href="#" class="b-amount__button b-amount__button--minus"></a>
+						<div class="b-amount__number">1</div>
+						<a href="#" class="b-amount__button b-amount__button--plus"></a>
+					</div>	
+				</div>
+				<div class="c-cart__part">
+					<div class="c-cart__part-left">
+						500 гр, 22 см
+					</div>
+					<div class="c-cart__part-right">
+						315 ₽
+					</div>
+				</div>	
+				<div class="c-cart__edit">
+					<a href="#" clasS="btn2">Редактировать блюдо</a>
+				</div>		
+			</div>	
+			<div class="c-cart__item">
+				<div class="c-cart__header">
+					<div class="c-cart__item-title">
+						<img src="img/cutlery.svg" alt="">
+						Столовые приборы
+					</div>
+					<div class="b-amount">
+						<a href="#" class="b-amount__button b-amount__button--minus"></a>
+						<div class="b-amount__number">0</div>
+						<a href="#" class="b-amount__button b-amount__button--plus"></a>
+					</div>	
+				</div>	
+			</div>	
+			<div class="c-cart__summ">
+				сумма заказа – <span class="c-cart__summ-price">1 500</span> ₽
+			</div>
+			<div class="c-cart__footer">
+				<div class="c-cart__code">
+					<a href="#extendedCode">Есть промокод?</a>
+				</div>
+				<a class="c-cart__button btn3" href="#">ОФОРМИТЬ заказ</a>
+			</div>
+		</div>	
+	</div>
+</nav>	
+
+
+            
+
+            <div class="app__content">
+
+                <main class="app__main">
+                    
+
+<div class="b-region">
+	<script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU"></script>
+    
+	<div class="b-region__inner site-width">
+		<div class="b-region__controls">
+			<a href="#" data-type="region" class="b-region__button is-active">районы доставки</a>
+			<a href="#" data-type="points" class="b-region__button">пункты самовывоза</a>
+		</div>	
+		<div data-type="region" class="b-region__content is-active">
+			<div id="mapRegion" class="b-region__map">
+				
+			</div>
+			<div class="b-region__content-title">Доставка осуществляется бесплатно <br> во все районы Санкт-Петербурга!</div>
+			<div class="b-region__content-items">
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Адмиралтейский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Красносельский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Центральный</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Кировский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Василеостровский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Московский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Фрунзенский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Невский</div>
+				</div>
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Авиагородок</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Шушары</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Рыбацкое</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Выборгский</div>
+				</div>
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Калининский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Петроградский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Приморский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Красногвардейский</div>
+				</div>
+			</div>	
+		</div>	
+		<div data-type="points" class="b-region__content">
+			<div class="b-region__map">
+				
+			</div>
+			<div class="b-region__content-items">
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Адмиралтейский</div>
+				</div>	
+				<div class="b-region__content-item">
+					<div class="b-region__content-img"><img src="img/ok.svg"></div>
+					<div class="b-region__content-text">Красносельский</div>
+				</div>	
+			</div>	
+		</div>	
+	</div>
+</div><!-- b-region -->
+
+
+<div class="b-circles">
+	<div class="b-circles__inner site-width">
+		<div class="b-circles__content">
+			<div class="b-circles__content-main">
+				<div class="b-circles__main-title">Начало отличной карьеры</div>
+				<img src="img/circle-img.svg" class="b-circles__main-img1">
+				<img src="img/circle-img2.svg" class="b-circles__main-img2">
+			</div>
+			<div class="b-circles__content-text">
+				Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать несколько абзацев более менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить навык публичных выступлений в домашних условиях. 
+			</div>
+		</div>	
+	</div>
+</div><!-- b-circles -->
+<div class="b-confession">
+	<div class="b-confession__content site-width">
+		<div class="b-confession__title">
+			признание
+		</div>
+		<div class="b-confession__text">
+			Неудивительно, что с таким подходом постепенно о нас стали узнавать все больше и больше людей. Огромную роль в этом сыграли рекомендации благодарных клиентов своим друзьям, знакомым, родным, коллегам. Под влиянием магического действия силы небезызвестного «сарафанного радио» расширение нашего ассортимента и зоны доставки явилось неизбежностью. 
+		</div>
+		<a href="#" class="b-confession__c-btn">Читать отзывы</a>
+	</div>
+</div><!-- confession -->
+<div style="background-image: url(img/image-bg.png);" class="b-images">
+	<div class="b-images__content site-width">
+		<div class="b-path">
+			<a href="#">Главная</a>
+			<div class="b-path__separator">•</div>
+			О компании
+		</div>
+		<h1>о компании</h1>
+	</div>
+</div><!-- b-images -->
+<div class="b-content">
+	<div class="b-content__inner site-width">
+		<div class="b-content__time">10.10.2020</div>
+		<h2 class="b-content__title">Подзаголовок статьи в одну или несколько строк</h2>
+		<p>Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать несколько абзацев более менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить навык публичных выступлений в домашних условиях. При создании генератора мы использовали небезизвестный универсальный код речей. Текст генерируется абзацами случайным образом от двух до десяти предложений в абзаце, что позволяет сделать текст более привлекательным и живым для визуально-слухового восприятия.</p>
+
+		<p>
+			<img src="img/content-img1.png">
+			Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать несколько абзацев более менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить навык публичных выступлений в домашних условиях. При создании генератора мы использовали небезизвестный универсальный код речей. Текст генерируется абзацами случайным образом от двух до десяти предложений в абзаце, что позволяет сделать текст более привлекательным и живым для визуально-слухового восприятия. Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать несколько абзацев более менее 
+			осмысленного текста рыбы на русском языке, а начинающему оратору отточить навык публичных выступлений в домашних условиях. При создании генератора мы использовали небезизвестный универсальный код речей. Текст генерируется абзацами случайным образом от двух до десяти предложений в абзаце, что позволяет сделать текст более привлекательным и живым для визуально-слухового восприятия.</p>
+
+		<p>
+			<img src="img/content-img2.png">
+			Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать несколько абзацев более менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить навык публичных выступлений в домашних условиях. При создании генератора мы использовали небезизвестный универсальный код речей. Текст генерируется абзацами случайным образом от двух до десяти предложений в абзаце, что позволяет сделать текст более привлекательным и живым для визуально-слухового восприятия.
+		</p>
+
+		<p>
+			<img src="img/content-img3.png">
+			Сайт рыбатекст поможет дизайнеру, верстальщику, вебмастеру сгенерировать несколько абзацев более менее осмысленного текста рыбы на русском языке, а начинающему оратору отточить навык публичных выступлений в домашних условиях. При создании генератора мы использовали небезизвестный универсальный код речей. Текст генерируется абзацами случайным образом от двух до десяти предложений в абзаце, что позволяет сделать текст более привлекательным и живым для визуально-слухового восприятия.
+		</p>
+
+		<img src="img/content-img4.png">
+	</div>
+</div><!-- b-content -->
+<div class="b-card">
+	<div class="b-card__inner site-width">
+		<div class="b-card__content">
+			<div class="b-card__img">
+				<img src="img/pizza.png">
+				<div class="b-card__new"><img src="img/new.svg"></div>
+				<a href="#" class="b-card__favorites"><img src="img/stroke.svg"></a>
+			</div>
+			<div class="b-card__container">
+				<div class="b-card__container-title">
+					пармеджано <span class="weight">/ 500 гр, 22 см</span>
+				</div>
+				<div class="b-card__container-text">
+					Любите остренькое? Хочется побаловать себя пикантным вкусом? Мы рады представить Вашему вниманию нашу «жаркую» новинку! Маринованная говядина, итальянская колбаска «Пепперони», ветчина, маринованные огурчики и перчик «Халапеньо» - это все она! Скорее спешите попробовать ее у нас – подарите себе жаркое настроение!
+				</div>
+				<div class="b-card__container-edit">
+					<div class="b-card__container-composition">
+						<h2>Состав</h2>
+						<a href="#" class="b-card__edit">Отредактируй под себя!</a>
+					</div>
+					<div class="b-card__container-text icon">
+						Баклажаны, моцарелла копченая, чеснок  <span><img src="img/iconX.svg"></span> , моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное <span><img src="img/iconX.svg"></span>
+					</div>
+				</div>
+				<div class="b-card__container-parameters">
+					<h2>Пищевая ценность</h2>
+					<div class="b-card__parameters">
+						<div class="b-card__parameter">
+							<div class="b-card__parameter-text">кКал –</div>
+							<input type="number" min="1" value="8888">
+						</div>	
+						<div class="b-card__parameter">
+							<div class="b-card__parameter-text">Жиры –</div>
+							<input type="number" min="1" value="8888">
+						</div>
+						<div class="b-card__parameter">
+							<div class="b-card__parameter-text">Белки –</div>
+							<input type="number" min="1" value="8888">
+						</div>
+						<div class="b-card__parameter">
+							<div class="b-card__parameter-text">Углеводы –</div>
+							<input type="number" min="1" value="8888">
+						</div>
+					</div>	
+				</div>
+				<div class="b-card__container-size">
+					<h2>Выберите диаметр</h2>
+					<div class="b-card__buttons">
+						<a href="#" class="b-card__button-active">22 см (500 гр)</a>
+						<a href="#" class="b-card__button-no-active">30 см (720 гр)</a>
+					</div>
+				</div>
+				<div class="b-card__container-taste">
+					<h2>Добавьте на свой вкус</h2>
+					<div class="b-card__items">
+						<div class="b-card__item">
+							<div class="b-card__item-img"><img src="img/icon1.svg"></div>
+							<div class="b-card__item-text">Мясные добавки</div>
+							<a href="#" class="b-card__item-icon"><img src="img/arrow2.svg"></a>
+						</div>	
+						<div class="b-card__item">
+							<div class="b-card__item-img"><img src="img/icon4.svg"></div>
+							<div class="b-card__item-text">Морепродукты</div>
+							<a href="#" class="b-card__item-icon"><img src="img/arrow2.svg"></a>
+						</div>
+						<div class="b-card__item">
+							<div class="b-card__item-img"><img src="img/icon2.svg"></div>
+							<div class="b-card__item-text">Грибы</div>
+							<a href="#" class="b-card__item-icon"><img src="img/arrow2.svg"></a>
+						</div>
+						<div class="b-card__item">
+							<div class="b-card__item-img"><img src="img/icon5.svg"></div>
+							<div class="b-card__item-text">Сыры</div>
+							<a href="#" class="b-card__item-icon"><img src="img/arrow2.svg"></a>
+						</div>
+						<div class="b-card__item">
+							<div class="b-card__item-img"><img src="img/icon3.svg"></div>
+							<div class="b-card__item-text">Овощи и фрукты</div>
+							<a href="#" class="b-card__item-icon"><img src="img/arrow2.svg"></a>
+						</div>
+						<div class="b-card__item">
+							<div class="b-card__item-img"><img src="img/icon6.svg"></div>
+							<div class="b-card__item-text">Соусы</div>
+							<a href="#" class="b-card__item-icon"><img src="img/arrow2.svg"></a>
+						</div>
+					</div>	
+				</div>
+				<div class="b-card__container-order">
+					<div class="b-card__container-summ">500 ₽</div>
+					<a href="#" class="b-card__button btn btn--1">ЗАКАЗАТЬ</a>
+				</div>	
+			</div>	
+		</div>	
+	</div>
+</div><!-- b-card -->
+<div class="b-product">
+	<div class="b-product__title">вам также могут понравиться</div>
+	<div class="b-product__inner">
+		<div class="b-product__items">
+			<div class="b-product__item">
+				<div style="background-image: url(img/pizza1.png)" class="b-product__img">
+					<img src="img/pizza1.png">
+					<div class="b-labels">
+						<div class="b-new">new</div>
+					</div>
+					<a href="#" class="b-fav">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z"></path>
+						</svg>
+					</a>
+				</div>
+				<div class="b-product__header">
+					<div class="b-product__description">Пармеджано</div>
+					<div class="b-product__composition">
+						<div data-open="Состав" data-close="Закрыть состав" class="b-product__composition-title"></div>
+						<div class="b-product__composition-block">Баклажаны, моцарелла копченая, чеснок, моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное</div>
+					</div>
+				</div>
+				<div class="b-product__products">
+					<div class="b-product__product">
+						<div class="b-product__product-text">
+							<div class="b-product__product-img"><img src="img/pizza22.svg"></div>
+							22 см (500 гр)
+						</div>
+						<div class="b-product__product-summ">500 ₽</div>
+						<a href="#" class="b-product__button btn btn--1">Добавить</a>
+					</div>	
+					<div class="b-product__product">
+						<div class="b-product__product-text">
+							<div class="b-product__product-img"><img src="img/pizza30.svg"></div>
+							30 см (720 гр)
+						</div>
+						<div class="b-product__product-summ">700 ₽</div>
+						<a href="#" class="b-product__button btn btn--1">Добавить</a>
+					</div>
+				</div>	
+				<a href="#" class="b-product__topping"><span>+</span> добавить топпинг</a>	
+			</div>
+			<div class="b-product__item">
+				<div style="background-image: url(img/pizza2.png)" class="b-product__img">
+					<img src="img/pizza2.png">
+					<div class="b-labels">
+						<div class="b-new">new</div>
+					</div>
+					<a href="#" class="b-fav">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z"></path>
+						</svg>
+					</a>
+				</div>
+				<div class="b-product__header">
+					<div class="b-product__description">Пармеджано</div>
+					<div class="b-product__composition">
+						<div data-open="Состав" data-close="Закрыть состав" class="b-product__composition-title"></div>
+						<div class="b-product__composition-block">Баклажаны, моцарелла копченая, чеснок, моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное</div>
+					</div>
+				</div>
+				<div class="b-product__products">
+					<div class="b-product__product">
+						<div class="b-product__product-text">
+							<div class="b-product__product-img"><img src="img/pizza22.svg"></div>
+							22 см (500 гр)
+						</div>
+						<div class="b-product__product-summ">500 ₽</div>
+						<a href="#" class="b-product__button btn btn--1">Добавить</a>
+					</div>	
+					<div class="b-product__product">
+						<div class="b-product__product-text">
+							<div class="b-product__product-img"><img src="img/pizza30.svg"></div>
+							30 см (720 гр)
+						</div>
+						<div class="b-product__product-summ">700 ₽</div>
+						<a href="#" class="b-product__button btn btn--1">Добавить</a>
+					</div>
+				</div>	
+				<a href="#" class="b-product__topping"><span>+ </span> добавить топпинг</a>	
+			</div>
+			<div class="b-product__item">
+				<div style="background-image: url(img/pizza3.png)" class="b-product__img">
+					<img src="img/pizza3.png">
+					<div class="b-labels">
+						<div class="b-new">new</div>
+					</div>
+					<a href="#" class="b-fav">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z"></path>
+						</svg>
+					</a>
+				</div>
+				<div class="b-product__header">
+					<div class="b-product__description">Пармеджано</div>
+					<div class="b-product__composition">
+						<div data-open="Состав" data-close="Закрыть состав" class="b-product__composition-title"></div>
+						<div class="b-product__composition-block">Баклажаны, моцарелла копченая, чеснок, моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное</div>
+					</div>
+				</div>
+				<div class="b-product__products">
+					<div class="b-product__product">
+						<div class="b-product__product-text">
+							<div class="b-product__product-img"><img src="img/pizza22.svg"></div>
+							22 см (500 гр)
+						</div>
+						<div class="b-product__product-summ">500 ₽</div>
+						<a href="#" class="b-product__button btn btn--1">Добавить</a>
+					</div>	
+					<div class="b-product__product">
+						<div class="b-product__product-text">
+							<div class="b-product__product-img"><img src="img/pizza30.svg"></div>
+							30 см (720 гр)
+						</div>
+						<div class="b-product__product-summ">700 ₽</div>
+						<a href="#" class="b-product__button btn btn--1">Добавить</a>
+					</div>
+				</div>	
+				<a href="#" class="b-product__topping"><span>+</span> добавить топпинг</a>	
+			</div>
+			<div class="b-product__item">
+				<div style="background-image: url(img/pizza4.png)" class="b-product__img">
+					<img src="img/pizza4.png">
+					<div class="b-labels">
+						<div class="b-new">new</div>
+					</div>
+					<a href="#" class="b-fav">
+						<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+						<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z"></path>
+						</svg>
+					</a>
+				</div>
+				<div class="b-product__header">
+					<div class="b-product__description">Пармеджано</div>
+					<div class="b-product__composition">
+						<div data-open="Состав" data-close="Закрыть состав" class="b-product__composition-title"></div>
+						<div class="b-product__composition-block">Баклажаны, моцарелла копченая, чеснок, моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное</div>
+					</div>
+				</div>
+				<div class="b-product__products">
+					<div class="b-product__product">
+						<div class="b-product__product-text">
+							<div class="b-product__product-img"><img src="img/pizza22.svg"></div>
+							22 см (500 гр)
+						</div>
+						<div class="b-product__product-summ">500 ₽</div>
+						<a href="#" class="b-product__button btn btn--1">Добавить</a>
+					</div>	
+					<div class="b-product__product">
+						<div class="b-product__product-text">
+							<div class="b-product__product-img"><img src="img/pizza30.svg"></div>
+							30 см (720 гр)
+						</div>
+						<div class="b-product__product-summ">700 ₽</div>
+						<a href="#" class="b-product__button btn btn--1">Добавить</a>
+					</div>
+				</div>	
+				<a href="#" class="b-product__topping"><span>+</span> добавить топпинг</a>	
+			</div>
+		</div>	
+	</div>
+</div><!-- b-product -->
+<div class="b-docket">
+	<div class="b-docket__back-arrow">
+		<a href="#"><img src="img/arrow-icon.svg"></a>
+	</div>
+	<div class="b-path">
+		<a href="#">Главная</a>
+		<div class="b-path__separator">• </div>
+		<a href="#">Каталог</a>
+		<div class="b-path__separator">• </div>
+		<a href="#">Комбо-наборы</a>
+		<div class="b-path__separator">• </div>
+		Пармеджано
+	</div>
+</div><!-- b-docket -->
+<div class="p-card">
+	<div class="p-card__content site-width">
+		<div class="p-card__food-img">
+			<img src="img/parmejano.png">
+			<div class="b-labels">
+				<div class="b-new">new</div>
+			</div>
+			<a href="#" class="b-fav">
+				<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+				<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z"></path>
+				</svg>
+			</a>
+		</div>
+		<div class="p-card__food-info">
+			<div class="p-card__title">
+				<h1>MEATS VS BIRD</h1>
+				/ 500 гр,
+			</div>
+			<div class="p-card__note">
+				Любите остренькое? Хочется побаловать себя пикантным вкусом? Мы рады представить Вашему вниманию нашу «жаркую» новинку! Маринованная говядина, итальянская колбаска «Пепперони», ветчина, маринованные огурчики и перчик «Халапеньо» - это все она! Скорее спешите попробовать ее у нас – подарите себе жаркое настроение!
+			</div>
+			<div class="consist">
+				<div class="consist__title">
+					<h1>СОСТАВ НАБОРА</h1>
+				</div>
+				<div class="consist__complect">
+					<p>
+						Пицца «Капрезе» 30 см – 1 шт.
+					</p>
+					<p>
+						Салат «С куриной печенью» – 1 шт.
+					</p>
+					<p>
+						Салат «Со сливочным сыром» – 1 шт.
+					</p>
+					<p>
+						<strong>
+							+2 морса 0,5 л в подарок
+						</strong>
+					</p>
+				</div>
+			</div>
+			<div class="p-card__food-value">
+				<div class="p-card__component">
+					<div class="h1">Пищевая ценность</div>
+				</div>
+				<div class="p-card__note">
+					<div class="p-card__item">
+						кКал - 
+						<div class="p-card__item-text">8888</div>
+					</div>
+					<div class="p-card__item">
+						Жиры - 
+						<div class="p-card__item-text">8888</div>
+					</div>
+					<div class="p-card__item">
+						Белки –
+						<div class="p-card__item-text">8888</div>
+					</div>
+					<div class="p-card__item">
+						Углеводы – 
+						<div class="p-card__item-text">8888</div>
+					</div>
+				</div>
+			</div>
+			<div class="description">
+				<div class="h1">ОПИСАНИЕ НАБОРА</div>
+				<div class="description__items">
+					<div class="description__item">
+						<div class="description__item-title">Пицца «Капрезе» 30 см (420 г)</div>
+						<div class="description__item-text">
+							Неповторимый вкус сыра «Моцарелла» в рассоле, сладких помидоров Черри, соуса Песто и бальзамического соуса с тонкими нотками орегано и свежими листиками базилика на традиционном итальянском тесте.
+						</div>
+					</div>
+					<div class="description__item">
+						<div class="description__item-title">Салат «С куриной печенью» (250 г)</div>
+						<div class="description__item-text">
+							Сытный теплый салат с нежной куриной печенью под соусом демиглас, золотистым картофелем Стоун, помидорами Черри и свежими листьями салата (рукола, фриллис, Ромейн). Подается с маринованным красным луком и перепелиным яйцом.
+						</div>
+					</div>
+					<div class="description__item">
+						<div class="description__item-title">Салат «Со сливочным сыром» (175 г)</div>
+						<div class="description__item-text">
+							Оригинальное сочетание нежного сливочного сыра, консервированных персиков и помидоров Черри. Подается со свежими листьями салата (рукола, фриллис, Ромейн) и сладким малиновым соусом.
+						</div>
+						<div class="description__item-title">Два морса 0,5 л на выбор в подарок!</div>
+					</div>
+				</div>
+			</div>
+			<div class="p-card__buy-btn">
+				<div class="p-card__price">999 ₽</div>
+				<button class="btn btn--1 btn--big">ЗАКАЗАТЬ</button>
+			</div>
+		</div>
+	</div>
+</div><!-- p-card -->
+
+
+                </main><!-- e:main -->
+
+            </div><!-- b:m-content -->
+
+            
+
+            <footer class="app-footer">
+	<div class="app-footer__content site-width">
+		<div class="app-footer__contacts">
+			<div class="app-footer__contacts-text">Бесплатная доставка <br>во все районы СПБ</div>
+			<div class="app-footer__links">
+				<a href="tel:+78126550077" class="app-footer__phone">+7 (812) 655-00-77</a>
+				<a href="#">заказать звонок</a>
+			</div>
+			<div class="app-footer__time">
+				
+      <div class="svg-icon svg-icon--time" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#time"></use>
+        </svg>
+      </div>
+    
+				9:00-00:00 <br>
+				9:00-2:00 (ПТ-СБ)
+			</div>
+		</div>
+		<nav class="app-footer__list">
+			<ul>
+				<li><a href="#">Каталог</a></li>
+				<li><a href="#">Акции</a></li>
+				<li><a href="#">Доставка</a></li>
+				<li><a href="#">О нас</a></li>
+				<li><a href="#">Работа в ЛАКИ ЛАКИ</a></li>
+				<li><a href="#">Отзывы</a></li>
+				<li><a href="#">Блог</a></li>
+				<li><a href="#">Партнерам</a></li>
+				<li><a href="#">Контакты</a></li>
+			</ul>
+		</nav>
+		<div class="app-footer__social">
+			
+			
+<div class="b-subscribe b-subscribe--light">
+	<div class="b-subscribe__inner">
+		<div class="b-subscribe__title">Подпишитесь на рассылку</div>
+		<form action="#" class="b-subscribe__form">
+			<input type="text" placeholder="E-mail">
+			<button class="b-subscribe__button btn btn--1" type="submit"><img src="img/arrow.svg"></button>
+		</form>
+		<div class="b-subscribe__text">Подписываясь на рассылку, вы соглашаетесь <br>
+		<span>с Политикой обработки персональных данных «ЛАКИ ЛАКИ»</span></div>
+		<div class="b-social">
+			<div class="b-social__list">
+				<a href="#"><img src="img/vk.svg"></a>
+				<a href="#"><img src="img/fb.svg"></a>
+				<a href="#"><img src="img/inst.svg"></a>
+			</div>
+		</div>
+	</div>
+</div><!-- b-subscribe -->
+
+
+		</div>
+		<div class="app-footer__part">
+			<div class="app-footer__part-title">Способы оплаты</div>
+			<div class="app-footer__payment">
+				<div class="app-footer__part-image">
+					<img src="img/pay1.svg" alt="">
+				</div>
+				<div class="app-footer__part-image">
+					<img src="img/pay2.svg" alt="">
+				</div>
+			</div>
+			<div class="app-footer__part-title">Способы оплаты</div>
+			<div class="app-footer__part-list">
+				<div class="app-footer__part-item">
+					<div class="app-footer__part-image">
+						<img src="img/qr.svg" alt="">
+					</div>
+					<div class="app-footer__part-text">Get it on <br>Google Play</div>
+				</div>
+				<div class="app-footer__part-item">
+					<div class="app-footer__part-image">
+						<img src="img/qr.svg" alt="">
+					</div>
+					<div class="app-footer__part-text">Download <br>on the App Store</div>
+				</div>
+			</div>
+			<div class="app-footer__part-list">
+				<div class="app-footer__part-item">
+					<div class="app-footer__part-text">© 2019, ИП Келль С.Н., <br>ИНН 780150903026</div>
+				</div>
+				<div class="app-footer__part-item">
+					<div class="app-footer__part-text">Дизайн сайта – Prohorov.net <br>Разработка – <a href="https://dolinger-web.ru/" target="_blank">Dolinger.web</a></div>
+				</div>
+			</div>
+		</div>	
+	</div>
+</footer><!-- b:app-footer -->
+
+
+        </div><!-- b:wrapper -->
+
+        <button type="button" class="page-scroller">
+    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20" class="page-scroller__ctrl">
+        <path d="M2.582 13.891c-0.272 0.268-0.709 0.268-0.979 0s-0.271-0.701 0-0.969l7.908-7.83c0.27-0.268 0.707-0.268 0.979 0l7.908 7.83c0.27 0.268 0.27 0.701 0 0.969s-0.709 0.268-0.978 0l-7.42-7.141-7.418 7.141z"></path>
+    </svg>
+</button><!-- b:m-page-scroller -->
+
+
+        <script src="js/vendors/jquery-3.4.1.min.js"></script>
+        <script src="js/plugins.min.js"></script>
+        <script src="js/app.js"></script>
+
+    </body><!-- b:w-page -->
+</html>

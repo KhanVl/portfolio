@@ -1,0 +1,35 @@
+= yaml =
+pageTitle: companysNews
+bodyClasses: companysNews
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+<div block="b-path"><a href="/static/">Главная</a> — <a href="/static/InformationNews.html">Информация</a> — Новости компании</div><!-- /b-path -->
+<div block="b-topMenu">
+	<nav elem="inner">
+		 <ul>
+		 	<li><a href="/static/InformationNews.html">Информация</a></li>
+		 	<li><a class="active" href="/static/companysNews.html">Новости компании</a></li>
+		 	<li><a href="#">Советы по уходу</a></li>
+		 	<li><a href="#">Союз пчеловодов</a></li>
+		 </ul> 
+	</nav><!-- <= inner -->
+</div><!-- b-topMenu -->
+	{% include 'b-companysNews.html' %}
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

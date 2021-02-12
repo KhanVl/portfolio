@@ -1,0 +1,101 @@
+.development
+	padding 240px 0 170px
+	
+	&__content
+		max-width 855px
+		
+	&__title
+		&.default-title
+			text-align left
+	
+	&__description
+		font-size 24px
+		font-weight 600
+		line-height 1.5
+		color #000
+		margin-top 24px
+		
+	&__img-block
+		display flex
+		align-items flex-end
+		margin-top -188px
+		
+	&__img-content
+		flex 0 0 383px
+		padding-right 39px
+		
+	&__img
+		flex 1 1 auto
+		font-size 0
+		pointer-events none
+		
+		img
+			max-width 100%
+		
+	&__img-rocket
+		font-size 0
+		margin-bottom 32px
+		
+		img
+			max-width 100%
+			
+	&__img-text
+		font-weight 700
+		font-size 20px
+		line-height 1.5
+		color #000	
+		
+@media all and (max-width: 1520px)
+	.development
+		
+		&__img-block
+			margin-top -120px
+			
+@media all and (max-width: 1366px)
+	.development
+		
+		&__img-block
+			margin-top 40px
+			flex-wrap wrap
+			align-items flex-start
+			
+		&__img
+			margin-top -180px
+			
+@media all and (max-width: 750px)
+	.development
+		padding 100px 0
+		
+		&__description
+			margin-top 10px
+			font-size 20px
+			
+		&__img-block
+			margin-top 20px
+			
+		&__img-text
+			font-size 16px
+			
+		&__img
+			margin-top -120px
+			
+		&__img-content
+			flex 0 0 300px
+			padding-right 0
+			
+@media all and (max-width: 480px)
+	.development
+		padding 60px 0
+		
+		&__title
+			br
+				display none
+				
+		&__description
+			font-size 16px
+		
+		&__img
+			margin-top 20px
+			
+		&__img-content
+			flex 1 1 auto

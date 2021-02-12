@@ -1,0 +1,74 @@
+= yaml =
+pageTitle: Регистрация
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+<div block="b-cabinet">
+	<div elem="content" class="site-width">
+		<div elem="title">регистрация</div>
+		<form action="#">
+			<input type="text"  required=""  placeholder="E-mail">
+			<input type="password" required="" placeholder="Задайте пароль">
+			<button class="btn btn--1 btn--big">регистрация</button>
+		</form>
+		<div elem="b-text">Нажимая кнопку «Регистрация», я даю согласие 
+с <a href="#" elem="standart-a">Политикой обработки персональных данных «Лаки-Лаки».</a></div>
+		<a href="#" elem="button">У меня уже есть аккаунт</a>
+	</div>
+</div><!-- b-cabinet -->
+
+<div block="b-cabinet">
+	<div elem="content" class="site-width">
+		<img src="img/emoji.png">
+		<div elem="title">
+			<span>осталось совсем немного...</span>
+			чтобы завершить регистрацию,
+			проверьте почту
+		</div>
+	</div>
+</div><!-- b-cabinet -->
+
+<div block="b-cabinet">
+	<div elem="content" class="site-width">
+		<img src="img/emoji.png">
+		<div elem="title">
+			поздравляем с успешной регистрацией!
+		</div>
+		<div elem="note">Теперь у вас есть возможность:</div>
+		<div elem="items">
+			<div elem="item">
+				<div elem="item-img">
+					<img src="img/ok-icon.svg">
+				</div>
+				<div elem="item-text">
+					заказывать более 200 вкусных блюд 
+					из <a href="#" elem="standart-a">нашего каталога</a>
+				</div>
+			</div>
+			<div elem="item">
+				<div elem="item-img">
+					<img src="img/ok-icon.svg">
+				</div>
+				<div elem="item-text">
+					экономить, используя <a href="#" elem="standart-a">бонусную программу</a>
+				</div>
+			</div>
+		</div>
+		<a elem="button" href="#">Начать покупки!</a>
+		<a elem="button" href="#">Перейти в профиль</a>
+	</div>
+</div><!-- b-cabinet -->
+
+{% endblock %}

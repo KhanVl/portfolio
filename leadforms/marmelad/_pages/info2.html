@@ -1,0 +1,292 @@
+= yaml =
+pageTitle: Примеры квизов
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+
+{% block beforeMain %}
+
+
+	<div block="b-first" mods="info">
+		<div elem="content" class="site-width">
+			<div block="b-path">
+				<a href="№">Главная</a>
+				{{ _icon('arrow-r') }}
+				Примеры
+			</div><!-- b-path -->
+			<h1 elem="title">Примеры квизов</h1>
+		</div>
+	</div><!-- b-first -->
+
+
+{% endblock %}
+
+
+
+
+{% block main %}
+
+	<div class="b-tabs b-tabs--list">
+	   <div class="b-tabs__content">
+	      <div class="b-tabs__list">
+	         <div class="b-tabs__list-wrap">
+	            <div class="svg-icon svg-icon--arrow-d" aria-hidden="true">
+	               <svg class="svg-icon__link">
+	                  <use xlink:href="#arrow-d"></use>
+	               </svg>
+	            </div>
+	            <a href="#" class="b-tabs__list-title">Услуги</a>
+	            <a href="#" class="b-tabs__list-title ">Развлечения</a>
+	            <a href="#" class="b-tabs__list-title is-active">Строительство и ремонт</a>
+	            <a href="#" class="b-tabs__list-title ">e-commerce</a>
+	         </div>
+	         <div class="b-tabs__list-block">
+	            <a href="#" class="b-tabs__list-item">Услуги</a>
+	            <a href="#" class="b-tabs__list-item ">Развлечения</a>
+	            <a href="#" class="b-tabs__list-item is-active">Строительство и ремонт</a>
+	            <a href="#" class="b-tabs__list-item ">e-commerce</a>
+	         </div>
+	      </div>
+	      <div class="b-tabs__item" >
+	         <div class="b-tabs__block">
+	            <a href="#" class="b-product">
+	               <div style="background-image: url(img/project1.jpg);" class="b-product__image">
+	                  <div class="b-product__label">новинка</div>
+	                  <div class="b-product__more">
+	                     смотреть 
+	                     <div class="svg-icon svg-icon--arrow-green" aria-hidden="true">
+	                        <svg class="svg-icon__link">
+	                           <use xlink:href="#arrow-green"></use>
+	                        </svg>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="b-product__text">
+	                  Идеальный пол для любого помещения
+	               </div>
+	               <div class="b-product__time">
+	                  <div class="svg-icon svg-icon--clock" aria-hidden="true">
+	                     <svg class="svg-icon__link">
+	                        <use xlink:href="#clock"></use>
+	                     </svg>
+	                  </div>
+	                  3 минуты прочтение
+	               </div>
+	            </a>
+	            <a href="#" class="b-product">
+	               <div style="background-image: url(img/project2.jpg);" class="b-product__image">
+	                  <div class="b-product__label">актуальное</div>
+	                  <div class="b-product__more">
+	                     смотреть 
+	                     <div class="svg-icon svg-icon--arrow-green" aria-hidden="true">
+	                        <svg class="svg-icon__link">
+	                           <use xlink:href="#arrow-green"></use>
+	                        </svg>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="b-product__text">
+	                  Блочные коттеджи по финской технологии
+	               </div>
+	               <div class="b-product__time">
+	                  <div class="svg-icon svg-icon--clock" aria-hidden="true">
+	                     <svg class="svg-icon__link">
+	                        <use xlink:href="#clock"></use>
+	                     </svg>
+	                  </div>
+	                  6 минут прочтение
+	               </div>
+	            </a>
+	            <a href="#" class="b-product">
+	               <div style="background-image: url(img/project3.jpg);" class="b-product__image">
+	                  <div class="b-product__label">популярно</div>
+	                  <div class="b-product__more">
+	                     смотреть 
+	                     <div class="svg-icon svg-icon--arrow-green" aria-hidden="true">
+	                        <svg class="svg-icon__link">
+	                           <use xlink:href="#arrow-green"></use>
+	                        </svg>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="b-product__text">
+	                  Авторские обои для вашей квартиры
+	               </div>
+	               <div class="b-product__time">
+	                  <div class="svg-icon svg-icon--clock" aria-hidden="true">
+	                     <svg class="svg-icon__link">
+	                        <use xlink:href="#clock"></use>
+	                     </svg>
+	                  </div>
+	                  2 минуты на прочтение
+	               </div>
+	            </a>
+	            <a href="#" class="b-product">
+	               <div style="background-image: url(img/project1.jpg);" class="b-product__image">
+	                  <div class="b-product__label">новинка</div>
+	                  <div class="b-product__more">
+	                     смотреть 
+	                     <div class="svg-icon svg-icon--arrow-green" aria-hidden="true">
+	                        <svg class="svg-icon__link">
+	                           <use xlink:href="#arrow-green"></use>
+	                        </svg>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="b-product__text">
+	                  Идеальный пол для любого помещения
+	               </div>
+	               <div class="b-product__time">
+	                  <div class="svg-icon svg-icon--clock" aria-hidden="true">
+	                     <svg class="svg-icon__link">
+	                        <use xlink:href="#clock"></use>
+	                     </svg>
+	                  </div>
+	                  3 минуты прочтение
+	               </div>
+	            </a>
+	            <a href="#" class="b-product">
+	               <div style="background-image: url(img/project2.jpg);" class="b-product__image">
+	                  <div class="b-product__label">актуальное</div>
+	                  <div class="b-product__more">
+	                     смотреть 
+	                     <div class="svg-icon svg-icon--arrow-green" aria-hidden="true">
+	                        <svg class="svg-icon__link">
+	                           <use xlink:href="#arrow-green"></use>
+	                        </svg>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="b-product__text">
+	                  Блочные коттеджи по финской технологии
+	               </div>
+	               <div class="b-product__time">
+	                  <div class="svg-icon svg-icon--clock" aria-hidden="true">
+	                     <svg class="svg-icon__link">
+	                        <use xlink:href="#clock"></use>
+	                     </svg>
+	                  </div>
+	                  6 минут прочтение
+	               </div>
+	            </a>
+	            <a href="#" class="b-product">
+	               <div style="background-image: url(img/project3.jpg);" class="b-product__image">
+	                  <div class="b-product__label">популярно</div>
+	                  <div class="b-product__more">
+	                     смотреть 
+	                     <div class="svg-icon svg-icon--arrow-green" aria-hidden="true">
+	                        <svg class="svg-icon__link">
+	                           <use xlink:href="#arrow-green"></use>
+	                        </svg>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="b-product__text">
+	                  Авторские обои для вашей квартиры
+	               </div>
+	               <div class="b-product__time">
+	                  <div class="svg-icon svg-icon--clock" aria-hidden="true">
+	                     <svg class="svg-icon__link">
+	                        <use xlink:href="#clock"></use>
+	                     </svg>
+	                  </div>
+	                  2 минуты на прочтение
+	               </div>
+	            </a>
+	            <a href="#" class="b-product">
+	               <div style="background-image: url(img/project1.jpg);" class="b-product__image">
+	                  <div class="b-product__label">новинка</div>
+	                  <div class="b-product__more">
+	                     смотреть 
+	                     <div class="svg-icon svg-icon--arrow-green" aria-hidden="true">
+	                        <svg class="svg-icon__link">
+	                           <use xlink:href="#arrow-green"></use>
+	                        </svg>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="b-product__text">
+	                  Идеальный пол для любого помещения
+	               </div>
+	               <div class="b-product__time">
+	                  <div class="svg-icon svg-icon--clock" aria-hidden="true">
+	                     <svg class="svg-icon__link">
+	                        <use xlink:href="#clock"></use>
+	                     </svg>
+	                  </div>
+	                  3 минуты прочтение
+	               </div>
+	            </a>
+	            <a href="#" class="b-product">
+	               <div style="background-image: url(img/project2.jpg);" class="b-product__image">
+	                  <div class="b-product__label">актуальное</div>
+	                  <div class="b-product__more">
+	                     смотреть 
+	                     <div class="svg-icon svg-icon--arrow-green" aria-hidden="true">
+	                        <svg class="svg-icon__link">
+	                           <use xlink:href="#arrow-green"></use>
+	                        </svg>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="b-product__text">
+	                  Блочные коттеджи по финской технологии
+	               </div>
+	               <div class="b-product__time">
+	                  <div class="svg-icon svg-icon--clock" aria-hidden="true">
+	                     <svg class="svg-icon__link">
+	                        <use xlink:href="#clock"></use>
+	                     </svg>
+	                  </div>
+	                  6 минут прочтение
+	               </div>
+	            </a>
+	            <a href="#" class="b-product">
+	               <div style="background-image: url(img/project3.jpg);" class="b-product__image">
+	                  <div class="b-product__label">популярно</div>
+	                  <div class="b-product__more">
+	                     смотреть 
+	                     <div class="svg-icon svg-icon--arrow-green" aria-hidden="true">
+	                        <svg class="svg-icon__link">
+	                           <use xlink:href="#arrow-green"></use>
+	                        </svg>
+	                     </div>
+	                  </div>
+	               </div>
+	               <div class="b-product__text">
+	                  Авторские обои для вашей квартиры
+	               </div>
+	               <div class="b-product__time">
+	                  <div class="svg-icon svg-icon--clock" aria-hidden="true">
+	                     <svg class="svg-icon__link">
+	                        <use xlink:href="#clock"></use>
+	                     </svg>
+	                  </div>
+	                  2 минуты на прочтение
+	               </div>
+	            </a>
+	         </div>
+	      </div>
+	   </div>
+	</div>
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+
+
+
+
+{% include 'b-form.html' %}
+
+{% endblock %}

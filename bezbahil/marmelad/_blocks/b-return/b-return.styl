@@ -1,0 +1,133 @@
+.b-return
+	text-align center
+	background #dde8fe url(../img/pic_city_1.svg) 50% 90px no-repeat
+	position relative
+	overflow hidden
+	
+	&__content 
+		padding-top 150px
+		padding-bottom 170px 
+		position relative
+		z-index 1
+	
+	&__title 
+		margin 0 0 40px 
+	
+	&__text 
+		color: black;
+		font-size: 22px;
+		font-weight: 700;
+		line-height: 32px;
+		margin 0 auto 40px
+		max-width 740px
+	
+	&__link
+		padding-top 87px
+		font-size: 14px;
+		font-weight: 400;
+		line-height: 1
+		
+		a 
+			color: black;
+			text-decoration: underline;
+			
+			&:hover 
+				text-decoration none
+				color: #134469;
+	
+	&__block 
+		position relative
+		z-index 1
+		.b-form
+			margin 0 auto
+	
+	&__image 
+		position absolute
+		bottom 120px
+		font-size 0
+		line-height 0
+		z-index -1
+		opacity 0
+		transition 1.4s ease all
+		transition-delay: .5s;
+		img 
+			max-height 100%
+		
+		&--left 
+			left -390px
+			width 625px
+			height 376px
+			text-align left
+			transform translateX(-100px)
+		
+		&--right 
+			right -330px
+			width 547px
+			height 376px
+			text-align right
+			transform translateX(100px)
+	
+	&__title,
+	&__text,
+	&__block,
+	&__link 
+		opacity 0
+		transition 1.4s ease all
+		transform translateY(-100px)
+		
+		
+	&.is-visible
+		.b-return
+			&__image,
+			&__title,
+			&__text,
+			&__block,
+			&__link 
+				opacity 1
+				transform translate(0)
+	
+	@media screen and (max-width: 1024px) 
+		background-position 50% 0
+		&__content
+			padding-top 65px
+			padding-bottom 172px 
+		
+		&__image 
+			bottom 82px
+			height 156px
+			width auto
+			
+			img 
+				height 100%
+			
+
+			
+			&--left 
+				left 25px
+			
+			&--right 
+				right 25px
+	
+	@media screen and (max-width: 640px) 
+		background-position 50% 90px
+		background-size auto 173px
+		
+		&__text 
+			font-size 16px
+			line-height: 20px;
+			margin-bottom 25px
+		
+		&__title 
+			margin-bottom 18px
+		
+		&__content 
+			padding-top 50px
+		
+		&__link 
+			padding-top 33px
+			font-size 12px
+		
+		&__image 
+			bottom 55px
+			height 95px
+		

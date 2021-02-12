@@ -1,0 +1,101 @@
+.c-map
+	height 435px
+	
+	&__inner 
+		height 100%
+	
+	@media screen and (max-width: 750px) 
+		height 300px
+		
+.c-contacts 
+	padding: 100px 0 150px
+	color #000
+	
+	&__inner 
+		display: flex 
+	
+	&__info
+		flex 1 
+		padding-right 40px
+	&__item 
+		padding-bottom 24px
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 160%;
+	
+	&__title 
+		margin-bottom 18px
+		font-weight: 800;
+		font-size: 24px;
+		line-height: 150%;
+		
+	&__form 
+		width 470px
+	
+	&__socials
+		padding-top 20px
+		display: flex 
+		flex-wrap wrap 
+		font-size 0
+		
+		a 
+			margin-right 32px
+			display inline-block
+	
+	@media screen and (max-width: 980px) 
+		padding 60px 0
+		&__form 
+			width auto
+	
+	@media screen and (max-width: 750px) 
+		
+		&__inner
+			display block
+			
+.c-form 
+	&__title 
+		margin-bottom 18px
+		font-weight: 800;
+		font-size: 24px;
+		line-height: 150%;
+	
+	&__text 
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 160%;
+		margin-bottom 24px
+		max-width 343px
+	
+	&__item 
+		margin-bottom 10px
+		max-width 343px
+		
+		&--submit 
+			padding-top 22px
+		
+		&--privacy
+			display: flex
+			
+	
+	input[type=text], input[type=tel], input[type=email], input[type=password], input[type=url], input[type=search]
+		border: 1px solid #E1E1E1;
+		padding 0 20px
+		border-radius 0
+	
+	a 
+		color #000
+	
+	.jq-checkbox
+		width 20px
+		height 20px
+		border: 1px solid #E1E1E1;
+		margin-right 10px
+	
+	.jq-checkbox.checked .jq-checkbox__div
+		margin: 6px 0 0 5px
+	
+	@media screen and (max-width: 750px) 
+		&__item,
+		&__text
+			max-width none
+		

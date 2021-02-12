@@ -1,0 +1,192 @@
+.b-question
+	position relative
+	margin-bottom 95px
+	z-index 1
+	min-height 650px
+	overflow hidden
+	
+	&:before 
+		content ''
+		display block
+		width: 903px;
+		height: 874px;
+		background url(../img/pic_left_1.svg) 0 0 no-repeat 
+		position absolute
+		left -649px
+		top -127px
+		z-index -1
+	
+	&__title 
+		margin 0 0 60px 
+	
+	&__content 
+		display flex
+	
+	&__block 
+		width 767px
+	
+	&__image 
+		flex 1 
+		padding-left 64px
+		padding-top 50px
+		margin-right -65px
+	
+	&__item 
+		border-bottom 1px solid #ebebeb
+		margin-bottom -1px
+		opacity 0
+		transition 1s ease all
+		transform translateX(-100px)
+
+		
+		
+		&-title 
+			border-top 1px solid #ebebeb
+			padding 40px 60px 40px 40px 
+			position relative
+			color #000
+			font-size: 16px;
+			font-weight: 700;
+			line-height: 22px;
+			transition .4s ease all
+			cursor pointer
+			
+			.svg-icon 
+				width: 18px;
+				height: 18px;
+				fill: #fa7167;
+				position absolute
+				left 0
+				top 40px
+			
+			&:before, 
+			&:after 
+				content ''
+				display block
+				width 10px
+				height 2px
+				background-color #848484
+				right 36px
+				top 50px
+				transition .4s ease all
+				position absolute
+			
+			&:before
+				transform rotate(45deg)
+				margin-right 6px
+			
+
+			&:after 
+				transform rotate(-45deg)
+		
+		&-text 
+			color: #515151;
+			font-size: 14px;
+			padding 0 60px 40px 40px 
+			display none
+			
+			p 
+				&:last-child 
+					margin-bottom 0
+		
+		&.is-opened 
+			.b-question
+				&__item 
+					&-title 
+						padding-bottom 20px
+						color: #fa7167;
+						
+						&:before
+							transform rotate(-45deg)
+
+						&:after 
+							transform rotate(45deg)
+							
+	&__item,
+	&__title,
+	&__image
+		opacity 0
+		transition 1s ease all
+		
+	&__image
+		transition-delay: .3s;
+	&__item,
+	&__title
+		transform translateX(-100px)
+
+
+		&:nth-child(2) 
+			transition-delay: .3s;
+
+		&:nth-child(3) 
+			transition-delay: .6s;
+
+		&:nth-child(4) 
+			transition-delay: .9s;
+
+		&:nth-child(5) 
+			transition-delay: 1.2s;
+
+		&:nth-child(6) 
+			transition-delay: 1.5s;
+
+		&:nth-child(7) 
+			transition-delay: 1.8s;
+
+		&:nth-child(8) 
+			transition-delay: 2.1s;
+
+		&:nth-child(9) 
+			transition-delay: 2.4s;
+
+		&:nth-child(10) 
+			transition-delay: 2.7s;
+		
+
+
+	&.is-visible
+		.b-question
+			&__item,
+			&__title,
+			&__image
+				opacity 1
+				transform translate(0)
+
+	@media screen and (max-width: 1280px) 
+		
+		&__block 
+			width 100%
+		
+		&__image 
+			display none
+	
+	@media screen and (max-width: 1024px) 
+		min-height auto
+		
+		&:before 
+			content none 
+			
+
+	@media screen and (max-width: 640px) 
+		margin-bottom 50px
+		
+		&__item 
+			&-title 
+				font-size 12px
+				line-height: 18px;
+				padding 25px 25px 25px 40px  !important
+				
+				&:before,
+				&:after 
+					right 0
+					top 50%
+				
+				.svg-icon 
+					top 26px
+			
+			&-text 
+				padding 0 0 25px 40px 
+		
+		&__title 
+			margin-bottom 25px
+	

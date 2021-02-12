@@ -1,0 +1,201 @@
+html,
+body
+	margin 0
+	padding 0
+
+html
+	min-height 100%
+	min-height 100vh
+
+.app
+	display flex
+	flex-direction column
+	height 100%
+	height 100vh
+	img
+		max-width 100%
+
+	&__wrapper
+		display flex
+		flex-direction column
+		height 100%
+		height 100vh
+
+
+	&__content
+		display flex
+		flex 1 0 auto
+		padding-bottom 80px !important
+		@media screen and (max-width: 768px)
+			padding-bottom 30px !important
+
+
+	&__main
+		flex 1
+
+.site-width
+	max-width 1320px
+	width 100%
+	margin 0 auto
+	padding-left 60px
+	padding-right 60px
+	flex none
+	
+	
+	@media screen and (max-width: 768px) 
+		padding-left 40px
+		padding-right 40px
+	
+	@media screen and (max-width: 560px) 
+		padding-left 20px
+		padding-right 20px
+.b-path
+	color: #6d6e71
+	font-size: 14px
+	font-weight: 400
+	line-height: 1
+	margin-top 25px
+	margin-bottom 36px
+	a
+		color: #6d6e71
+		&:hover
+			text-decoration underline
+h1, .h1
+	color: #000000
+	font-size: 36px
+	font-weight: 700
+	line-height: 1.2
+	text-transform: uppercase
+	letter-spacing: 1.8px
+	margin-bottom 35px
+		
+	@media (max-width:560px)
+		font-size 24px
+
+h2, .h2
+	text-transform uppercase
+	font-size 28px
+	margin-bottom 35px
+	font-weight 400
+	
+	@media screen and (max-width: 560px) 
+		font-size 20px
+
+
+
+.b-achievementsText
+	-webkit-column-count: 2
+	-moz-column-count: 2
+	column-count: 2
+	-webkit-column-gap: 50px
+	-moz-column-gap: 50px
+	column-gap: 50px
+	margin-bottom 77px
+	@media (max-width:1024px)
+		-webkit-column-count: 1
+		-moz-column-count: 1
+		column-count: 1
+		
+input, select
+	height 52px
+	
+
+input, select, textarea 
+	border 1px solid #F19155
+	outline none
+	background #fff
+	width 100%
+	padding: 0 20px
+	font-size: 18px
+	font-weight: 400
+	line-height: 1
+	
+textarea
+	padding-top 10px    
+	padding-bottom 10px  
+	  
+.btn,
+.btn2
+	border none 
+	outline none
+	text-decoration none
+	display: inline-flex
+	justify-content center 
+	align-items center 
+	text-align center
+	font-size: 17px
+	font-weight: 700
+	line-height: 1
+	color #fff
+	text-transform: uppercase
+	border-radius 24px 
+	padding: 17px 14px
+	transition .4s ease all
+.btn
+	background #009C3D
+	
+	&:hover 
+		background-color #0e7335
+		
+.btn2
+	background #E66D1D
+	
+	&:hover 
+		background-color #d85e0d
+	
+.b-checkbox
+	position relative
+	overflow hidden
+
+	&__in
+		width: 26px;
+		height: 26px;
+		border: 1px solid #E66D1D;
+		position relative
+		border-radius 100%
+		transition .4s ease all
+		margin-right 24px
+
+		&:before 
+			content ''
+			display block
+			position absolute
+			width: 8px;
+			height: 8px;
+			left: 50%;
+			top: 50%;
+			border-radius 100%
+			opacity 0
+			transform translate(-50%, -50%)
+			background-color #E66D1D
+			transition .4s ease all
+
+
+	input
+		position absolute
+		left 0
+		top 0
+		opacity 0
+		cursor pointer
+		z-index 1
+
+		&:checked + .b-checkbox__in
+			border-color #E66D1D
+
+			&:before 
+				opacity 1
+				
+label
+	cursor pointer
+	
+.b-date
+	margin-bottom 25px
+	color: #6d6e71;
+	font-size: 14px;
+	font-weight: 400;
+
+
+
+@media screen and (min-width: 1281px) 
+	.mobile-only
+		display none  !important

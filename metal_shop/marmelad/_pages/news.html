@@ -1,0 +1,104 @@
+= yaml =
+pageTitle: News
+siteName: 'HARDWICK'
+bodyMods: ''
+bodyClasses: ''
+scrollFixClasses: ''
+contentClasses: 'site-width'
+asideLeft: false
+asideRight: false
+layout: !!map
+    header : true
+    footer : true
+    left : false
+    right : false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% set pageInClass = true %}
+{% set contentSiteWidthClass = true %}
+
+{% block beforeContentBlock %}
+{% endblock %}
+
+{% block contentBg %}
+{% endblock %}
+
+{% block main %}
+<div block="paths">
+	<a href="/">Главная</a> {{ _icon('arrow-right', { tag: 'span' }) }} <span>Новости</span>
+</div><!-- paths -->
+<div block="b-news" class="not-slider">
+	<div elem="title" class="block-title">Новости</div>
+	<div elem="items">
+		<div elem="item">				
+			<a elem="item-image" href="#"><img src="img/news2-img1.jpg" alt=""></a>				
+			<div elem="item-title">
+				<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+			</div>
+			<div elem="date">31.03.2020</div>
+		</div>	
+		<div elem="item">				
+			<a elem="item-image" href="#"><img src="img/news2-img2.jpg" alt=""></a>									
+			<div elem="item-title">
+				<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+			</div>
+			<div elem="date">31.03.2020</div>
+		</div>	
+		<div elem="item">					
+			<a elem="item-image" href="#"><img src="img/news2-img3.jpg" alt=""></a>							
+			<div elem="item-title">
+				<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+			</div>
+			<div elem="date">31.03.2020</div>
+		</div>	
+		<div elem="item">				
+			<a elem="item-image" href="#"><img src="img/news2-img4.jpg" alt=""></a>				
+			<div elem="item-title">
+				<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+			</div>
+			<div elem="date">31.03.2020</div>
+		</div>	
+		<div elem="item">				
+			<a elem="item-image" href="#"><img src="img/news2-img5.jpg" alt=""></a>				
+			<div elem="item-title">
+				<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+			</div>
+			<div elem="date">31.03.2020</div>
+		</div>	
+		<div elem="item">				
+			<a elem="item-image" href="#"><img src="img/news2-img6.jpg" alt=""></a>				
+			<div elem="item-title">
+				<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+			</div>
+			<div elem="date">31.03.2020</div>
+		</div>	
+		<div elem="item">				
+			<a elem="item-image" href="#"><img src="img/news2-img7.jpg" alt=""></a>				
+			<div elem="item-title">
+				<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+			</div>
+			<div elem="date">31.03.2020</div>
+		</div>	
+		<div elem="item">				
+			<a elem="item-image" href="#"><img src="img/news2-img8.jpg" alt=""></a>				
+			<div elem="item-title">
+				<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+			</div>
+			<div elem="date">31.03.2020</div>
+		</div>	
+		<div elem="item">				
+			<a elem="item-image" href="#"><img src="img/news2-img9.jpg" alt=""></a>				
+			<div elem="item-title">
+				<a href="#">Уходя, прибейте всё! Аккумуляторный степлер Ryobi R18ST50</a>
+			</div>
+			<div elem="date">31.03.2020</div>
+		</div>	
+	</div>
+</div><!-- b-news -->
+{% include 'pagination.html' %}
+{% endblock %}
+
+{% block afterContentBlock %}
+{% endblock %}

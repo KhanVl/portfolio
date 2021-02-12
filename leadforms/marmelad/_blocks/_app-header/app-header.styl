@@ -1,0 +1,233 @@
+.app-header
+
+
+	&__content 
+		display flex 
+		justify-content space-between
+		align-items center
+	
+	&__soc 
+		display flex
+		align-items center
+		
+		a 
+			display inline-flex
+			align-items center
+			text-decoration none
+			font-weight: 600;
+			font-size: 12px;
+			line-height: 16px;
+			color: #FFFFFF;
+			margin-right 40px
+			
+			img 
+				margin-right 8px 
+	
+	&__menu 
+		ul 
+			display flex
+		li  
+			margin-left 40px
+		
+		a 
+			display block
+			padding 28px 0
+			font-size: 13px;
+			line-height: 16px;
+			color: rgba(107, 128, 159, 0.64);
+			transition .4s ease all
+			
+			&:hover, &.active 
+				color: #4CC724;
+				text-decoration none
+				box-shadow inset 0 1px 0 0 #4CC724, 0 -1px 0 0 #4CC724
+	
+	.m-close,
+	.m-button
+		display none
+		
+	
+	&__part 
+		&--top 
+			display flex 
+			height 92px
+			align-items center
+			transition .4s ease all
+			
+			.app-header
+				&__links 
+					display flex
+					align-items center
+					margin-left auto
+
+		
+		&--bottom 
+			border-top: 1px solid rgba(107, 128, 159, 0.14);
+			
+	
+	&__links 
+		
+		&--mobile 
+			display none
+	
+	&__link 
+		font-weight: 600
+		font-size: 13px
+		line-height: 16px
+		color: #4CC724
+	
+	.b-lk
+		margin-left 48px
+		color: #6B809F
+	
+		
+	@media screen and (min-width: 1025px) 
+		flex none
+		position absolute
+		left 0
+		right 0 
+		top 0
+		z-index 10
+		
+		&.is-fixed 
+			background-color rgba(#f1f3f6, .9)
+			position fixed
+			top 0 
+			z-index 10
+			box-shadow 0 0 8px rgba(0,0,0,.2)
+			
+			.app-header 
+				&__part 
+					&--top 
+						height 38px
+				
+				&__menu a
+					padding 11px 0
+
+				
+	@media screen and (max-width: 1280px) 
+		
+		&__soc 
+			a 
+				margin-right 20px
+		
+		&__menu li
+			margin-left 20px
+	
+	@media screen and (max-width: 1024px) 
+		&__part 
+			&--bottom 
+				position fixed
+				left 0
+				right auto
+				width 320px
+				top 0
+				bottom 0
+				z-index 100
+				background-color #f1f3f6
+				overflow-y auto
+				transform translateX(-100%)
+				transition .6s ease transform
+				
+				.app-header
+					&__content 
+						display flex 
+						flex-direction column 
+						padding 0
+						align-items: inherit;
+						
+					&__links 
+						display flex 
+						flex-direction column
+						padding 20px 20px 10px
+						font-size 13px
+						font-weight: 600;
+						
+
+						> * 
+							margin-bottom 10px
+							
+		
+				.b-lk
+					margin 10px 0 0
+			&--top 
+				position fixed
+				left 0
+				top 0
+				right 0
+				z-index 100
+				.b-lk
+					margin 0 0 0 10px
+				
+				.app-header
+					&__links 
+						display none
+					
+		&.is-fixed 
+			
+			.app-header 
+				&__part 
+					&--top 
+						height 58px
+						background-color rgba(#f1f3f6, .9)
+						box-shadow 0 0 8px rgba(0,0,0,.2)
+			
+			
+		&.is-opened 
+			.app-header 
+				&__part 
+					&--bottom 
+						transform translateX(0)
+						box-shadow 1000px 0 0 1000px rgba(144, 151, 160, .9)
+		
+		
+		.m-button
+			width 60px
+			height 60px
+			margin-left auto
+			font-size 0
+			line-height 0
+			display flex
+			align-items center
+			justify-content center
+
+			
+		
+
+			
+		&__menu
+			ul 
+				display block
+			
+			li 
+				margin 0
+				
+			a
+				font-size 18px
+				line-height 1.2
+				padding 18px 20px
+		
+		&__soc 
+			order 1
+			flex-direction column 
+			align-items flex-start
+			padding 10px
+			
+			a 
+				padding 10px
+	
+		.m-close
+			display flex
+			align-items center
+			justify-content center
+			width 56px
+			height 56px
+			position sticky
+			margin-left auto
+			margin-bottom -56px
+			right 0
+			top 0
+			z-index 10
+		
+
+		

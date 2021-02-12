@@ -1,0 +1,35 @@
+= yaml =
+pageTitle: Новости
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+{% block beforeMain %}
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block main %}
+
+{% set path = 'О деловом центре'%}
+{% include 'b-path.html' %}
+{% include 'n-news.html' %}
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block afterMain %}
+
+
+
+{% endblock %}
+

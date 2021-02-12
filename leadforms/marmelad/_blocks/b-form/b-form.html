@@ -1,0 +1,30 @@
+<div block="b-form">
+	<div elem="content" class="site-width">
+		<h2 elem="title">
+			Остались вопросы? <span>Напишите нам</span>
+		</h2>
+		<div elem="block">
+			<div elem="item">
+				<div elem="item-title">Имя <span>*</span></div>
+				<input type="text" required="" placeholder="Как к Вам обращаться?">
+				<div elem="item-note"><span>*</span> Обязательно к заполнению</div>
+			</div>	
+			<div elem="item">
+				<div elem="item-title">e-mail <span>*</span></div>
+				<input type="text" required="" placeholder="Электронная почта">
+				<div elem="item-note"><span>*</span> Обязательно к заполнению</div>
+			</div>	
+		</div>
+		<div elem="agree">
+			<label block="b-check" >
+				<input type="checkbox" checked="">
+				<div elem="block"></div>
+				<div elem="text">Даю согласие на обработку персональных данных</div>
+			</label>
+		</div>
+		<button elem="button" type="submit" class="btn">
+			Отправить заявку
+			{{ _icon('arm') }}
+		</button>
+	</div>
+</div><!-- b-form -->

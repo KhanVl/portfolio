@@ -1,0 +1,235 @@
+.b-history
+	position relative
+	padding-top 24px
+	
+	&__content 
+		display: flex 
+		align-items flex-start
+	
+	&__block 
+		flex 1 
+		position relative
+		
+		&:before 
+			content ''
+			display block
+			position absolute
+			left 50%
+			top 0
+			bottom 0
+			border-right 1px solid #00963D
+	
+	
+	&__list 
+		width 76px
+		border-radius 5px 
+		border 1px solid #00963D
+		padding 0
+		margin 0 25px 0 0
+		list-style none
+		position sticky
+		left 0
+		top 90px
+		
+		a 
+			display flex
+			height 50px
+			justify-content center 
+			align-items center 
+			text-align center
+			text-decoration none
+			color: black;
+			font-size: 18px;
+			font-weight 400
+
+			&:hover 
+				font-weight 700
+				text-decoration underline
+	
+	&__item
+		position relative
+		margin-bottom 48px
+		&-content 
+			box-shadow 0 0 0 1px #00963D
+			display: flex 
+		
+		&:nth-child(even)
+			.b-history__item-content
+				flex-direction row-reverse
+			
+			.b-history
+				&__year
+					
+					&:before 
+						left 100%
+				&__header 
+					padding-left 0
+					padding-right 50% 
+					text-align right
+	
+	&__part 
+		width 50%
+		display: flex 
+		flex-direction column
+		
+		&--slider 
+			padding:  25px 25px 0
+			justify-content center
+	
+	&__slider 
+		&-item 
+			background-position: 50% 0
+			background-size cover
+			background-repeat no-repeat
+			img 
+				opacity 0
+	
+	.tns-nav
+		height 50px
+		display: flex 
+		flex-wrap wrap 
+		justify-content center 
+		align-items center 
+		
+		button 
+			border none 
+			outline none
+			width 51px
+			height 9px
+			background #6D6E71
+			transition .4s ease all 
+			margin: 2px 12px
+		
+			&:hover, &.tns-nav-active 
+				background #00963D
+	
+	&__text 
+		background-color #00963D
+		flex 1 0 auto 
+		display: flex 
+		align-items center
+		color #fff
+		font-size: 20px;
+		line-height: 1.5
+		text-transform: uppercase;
+		padding: 6px 50px 20px
+	
+	&__logo 
+		display: flex 
+		align-items center 
+		justify-content center 
+		text-align center
+		padding: 40px 10px 46px
+		
+		img 
+			width 93.4%
+	
+	&__header 
+		padding-left 50%
+		padding-bottom 50px
+	
+	&__year
+		display inline-block
+		position relative
+		padding: 8px 18px 18px 
+		color: #e66d1d;
+		font-size: 48px;
+		font-weight: 700;
+		line-height: 1
+		text-transform: uppercase;
+		border-bottom 1px solid #00963D
+		
+		&:before 
+			content ''
+			display block
+			position absolute
+			left 0
+			bottom 0
+			width 11px
+			height 11px
+			border-radius 11px 
+			background-color #00963D
+			transform translate(-50%, 50%) 
+	
+	@media screen and (max-width: 1024px) 
+		
+		&__content 
+			display block
+			position relative
+			
+
+			
+		&__list 
+			display: flex 
+			width calc(100% + 2px)
+			top 70px
+			margin 0 -1px
+			background-color #fff
+			z-index 4
+			justify-content space-around 
+			
+			a 
+				height 40px
+		
+		&__text 
+			font-size 16px
+			padding: 10px 20px
+		
+		&__year 
+			font-size 32px
+			
+		
+	@media screen and (max-width: 768px) 
+		&__part 
+			&--slider 
+				padding 10px 10px 0
+		
+		.tns-nav
+			height 30px
+			
+			button 
+				width 10px
+				height 2px
+				margin: 2px 4px 
+		
+		&__text 
+			padding 10px
+			font-size 14px
+		
+		&__item 
+			margin-bottom 30px
+	
+	@media screen and (max-width: 640px) 
+	
+		&__item 
+			&-content 
+				flex-direction column !important
+		
+		&__part 
+			width 100%
+			
+			&--slider 
+				order -1
+		
+		&__block 
+			&:before 
+				left -1px
+				top 58px
+		
+		&__header
+			padding: 0 0 40px !important
+			text-align: left !important
+		
+		&__year 
+			&:before 
+				left 100%
+		
+		&__text 
+			font-size 16px
+			padding 30px 20px
+		
+		&__list 
+			margin-bottom 20px
+			
+			a 
+				font-size 12px

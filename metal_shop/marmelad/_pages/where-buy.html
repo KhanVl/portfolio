@@ -1,0 +1,222 @@
+= yaml =
+pageTitle: Where buy
+siteName: 'HARDWICK'
+bodyMods: ''
+bodyClasses: ''
+scrollFixClasses: ''
+contentClasses: 'site-width'
+asideLeft: false
+asideRight: false
+layout: !!map
+    header : true
+    footer : true
+    left : false
+    right : false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% set pageInClass = true %}
+{% set contentSiteWidthClass = true %}
+
+{% block beforeContentBlock %}
+{% endblock %}
+
+{% block contentBg %}
+<div class="content-bg"></div>
+{% endblock %}
+
+{% block main %}
+<div class="content-bg"></div>
+<div block="paths">
+	<a href="/">Главная</a> {{ _icon('arrow-right', { tag: 'span' }) }} <span>Где купить?</span>
+</div><!-- paths -->
+<h1>Где купить?</h1>
+
+<div block="map" id="map"></div><!--map-->
+
+<div block="contacts" class="type-2">
+	<div elem="items">
+		<div elem="item" data-lat="55.757061" data-lng="37.622741">
+			<div elem="item-in">				
+				<div elem="item-icon"><img src="img/marker2-black.svg" alt=""></div>
+				<div elem="item-container">	
+					<div elem="item-title">Москва</div>
+					<div>ул. Ленина 2</div>
+					<div><a href="tel:+7 (812) 225-65-26">+7 (812) 225-65-26</a></div>
+					<div><a href="mailto:sale@hardwick.ru">sale@hardwick.ru</a></div>
+				</div>
+			</div>
+		</div>		
+		<div elem="item" data-lat="56.838011" data-lng="60.597465">
+			<div elem="item-in">				
+				<div elem="item-icon"><img src="img/marker2-black.svg" alt=""></div>
+				<div elem="item-container">	
+					<div elem="item-title">Екатеринбург</div>
+					<div>ул. Ленина 2</div>
+					<div><a href="tel:+7 (812) 225-65-26">+7 (812) 225-65-26</a></div>
+					<div><a href="mailto:sale@hardwick.ru">sale@hardwick.ru</a></div>
+				</div>
+			</div>
+		</div>		
+		<div elem="item" data-lat="55.159897" data-lng="61.402554">
+			<div elem="item-in">				
+				<div elem="item-icon"><img src="img/marker2-black.svg" alt=""></div>
+				<div elem="item-container">	
+					<div elem="item-title">Челябинск</div>
+					<div>ул. Ленина 2</div>
+					<div><a href="tel:+7 (812) 225-65-26">+7 (812) 225-65-26</a></div>
+					<div><a href="mailto:sale@hardwick.ru">sale@hardwick.ru</a></div>
+				</div>
+			</div>
+		</div>
+		<div elem="item" class="production">
+			<div elem="item-in">	
+				<div elem="item-icon"><img src="img/marker3.svg" alt=""></div>
+				<div elem="item-container">	
+					<div elem="item-title">Производство</div>
+					<div>Нужны контактные <br> данные производства?</div>
+				</div>
+			</div>
+		</div>
+		<div elem="item" data-lat="55.030199" data-lng="82.920430">
+			<div elem="item-in">				
+				<div elem="item-icon"><img src="img/marker2-black.svg" alt=""></div>
+				<div elem="item-container">	
+					<div elem="item-title">Новосибирск</div>
+					<div>ул. Ленина 2</div>
+					<div><a href="tel:+7 (812) 225-65-26">+7 (812) 225-65-26</a></div>
+					<div><a href="mailto:sale@hardwick.ru">sale@hardwick.ru</a></div>
+				</div>
+			</div>
+		</div>
+		<div elem="item" data-lat="53.195538" data-lng="50.101783">
+			<div elem="item-in">			
+				<div elem="item-icon"><img src="img/marker2-black.svg" alt=""></div>
+				<div elem="item-container">	
+					<div elem="item-title">Самара</div>
+					<div>ул. Ленина 2</div>
+					<div><a href="tel:+7 (812) 225-65-26">+7 (812) 225-65-26</a></div>
+					<div><a href="mailto:sale@hardwick.ru">sale@hardwick.ru</a></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div><!-- contacts -->
+<script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU" type="text/javascript"></script>
+<script type="text/javascript">
+	ymaps.ready(function () {
+    ymaps.ready(init);
+	function init () {
+	    var myMap = new ymaps.Map("map", {
+	        // Центр карты, указываем коордианты	        
+	        center:[64.155808, 102.794958],
+	        // Масштаб, тут все просто
+	        zoom: 3,
+	        // Отключаем все элементы управления
+	        controls: []
+	    }); 
+	    myMap.controls.add('zoomControl');       
+	    var myGeoObjects = [];
+	    
+	    // Наша метка, указываем коордианты
+	    myGeoObjects = new ymaps.Placemark([55.757061, 37.622741], {	        
+	        }, {
+	        iconLayout: 'default#image',
+	        iconImageHref: 'img/marker2.svg', 
+	        iconImageSize: [24, 35]
+	    });
+	    // Наша метка, указываем коордианты
+	    myGeoObjects2 = new ymaps.Placemark([56.838011, 60.597465], {	        
+	        }, {
+	        iconLayout: 'default#image',
+	        iconImageHref: 'img/marker2.svg', 
+	        iconImageSize: [24, 35]
+	    });	       
+	    // Наша метка, указываем коордианты
+	    myGeoObjects3 = new ymaps.Placemark([55.159897, 61.402554], {	        
+	        }, {
+	        iconLayout: 'default#image',
+	        iconImageHref: 'img/marker2.svg', 
+	        iconImageSize: [24, 35]
+	    });	               
+	    // Наша метка, указываем коордианты
+	    myGeoObjects4 = new ymaps.Placemark([57.319393, 113.267061], {	        
+	        }, {
+	        iconLayout: 'default#image',
+	        iconImageHref: 'img/marker2.svg', 
+	        iconImageSize: [24, 35]
+	    });	   
+	    // Наша метка, указываем коордианты
+	    myGeoObjects5 = new ymaps.Placemark([64.412513, 152.742941], {	        
+	        }, {
+	        iconLayout: 'default#image',
+	        iconImageHref: 'img/marker2.svg', 
+	        iconImageSize: [24, 35]
+	    });	                
+
+	    var clusterer = new ymaps.Clusterer({
+	        clusterDisableClickZoom: false,
+	        clusterOpenBalloonOnClick: false,
+	    });
+	    
+	    clusterer
+	    	.add(myGeoObjects)
+	    	.add(myGeoObjects2)
+	    	.add(myGeoObjects3)
+	    	.add(myGeoObjects4)
+	    	.add(myGeoObjects5);
+	    myMap.geoObjects
+	    	.add(clusterer);
+
+	    // Отлючаем возможность изменения масштаба
+	    myMap.behaviors.disable('scrollZoom');
+	}
+	});
+</script>
+<form block="form" class="type-2" action="#">
+    <div elem="content">        
+        <div elem="title">Оставить заявку</div>
+        <div elem="row">        	
+	        <div elem="container">	        	
+		        <div elem="items">
+		            <div elem="item">
+		                <div elem="item-title">Контактное лицо</div>
+		                <input type="text" placeholder="Имя и фамилия" required="true">
+		            </div>
+		            <div elem="item">
+		                <div elem="item-title">Телефон</div>
+		                <input type="tel" placeholder="+7 (___) __ __ __">
+		            </div>
+		            <div elem="item">
+		                <div elem="item-title">Email</div>
+		                <input type="text" placeholder="Ваш адрес электронной почты" required="true">
+		            </div>
+		        </div>
+		    </div>
+	        <div elem="container" class="textarea">
+	        	<div elem="item">
+	        		<div elem="item-title">Сообщение</div>
+					<textarea placeholder="Ваше сообщение"></textarea>        	
+	        	</div>
+	        </div>
+        </div>
+        <div elem="item" mods="checkbox">
+            <div class="checkbox">
+                <input type="checkbox" checked required="true">
+                <span></span>
+            </div>
+            <span>Согласен на <br><a href="#">обработку персональных данных</a></span>
+        </div>
+		<button class="button button--1">Отправить</button>
+    </div>
+    <div elem="content" mods="success">
+        <div elem="title">Спасибо</div>
+        <div elem="success-text">Мы свяжемся с вами в ближайшее время</div> 
+        <a href="#" class="button button--1 done">Хорошо</a>        
+    </div>
+</form>
+{% endblock %}
+
+{% block afterContentBlock %}
+{% endblock %}

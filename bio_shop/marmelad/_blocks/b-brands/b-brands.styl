@@ -1,0 +1,60 @@
+.b-brands
+	flex none
+	transition .4s ease all
+	background: rgb(0,159,69);
+	background: linear-gradient(90deg, rgba(0,159,69,1) 0%, rgba(0,88,56,1) 100%);
+	
+	&__content
+		padding-top 75px
+		padding-bottom 40px
+	
+	&__title
+		font-size 36px
+		font-weight 700
+		color #fff
+		margin-bottom 60px
+		text-transform uppercase
+		
+	&__item
+		display flex
+		align-items center
+		padding-bottom 35px
+		border-bottom 1px solid #ffffff
+		margin-bottom 35px
+		&:last-child 
+			border none
+			margin-bottom 0
+		
+	&__item-img
+		flex 1
+		margin-right 30px
+		text-align center
+		
+		
+	&__text
+		width 44%
+		font-size 20px
+		font-weight 400	
+		color #fff
+		text-transform uppercase
+		
+	@media (max-width 860px)
+	
+		&__content
+			padding-top 55px
+			padding-bottom 20px	
+			
+		&__title
+			margin-bottom 35px	
+	
+		&__item
+			flex-direction column
+			
+		&__item-img 
+			width 100%
+			text-align left
+			margin-bottom 15px
+			
+		&__text
+			width 100%			
+			

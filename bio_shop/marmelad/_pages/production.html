@@ -1,0 +1,39 @@
+= yaml =
+pageTitle: production
+bodyClasses: production
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+	<div block="b-path"><a href="/static/">Главная</a> — <a href="#">О компании</a> — Производство</div><!-- /b-path -->
+	<div block="b-topMenu">
+		<nav elem="inner">
+			 <ul>
+			 	<li><a href="/static/about.html">О компании</a></li>
+			 	<li><a href="/static/history.html">История</a></li>
+			 	<li><a class="active" href="/static/production.html">Производство</a></li>
+			 	<li><a href="/static/laboratory.html">Лаборатория</a></li>
+			 	<li><a href="/static/achievements.html">Достижения</a></li>
+			 	<li><a href="/static/certificates.html">Сертификаты</a></li>
+			 </ul> 
+		</nav><!-- <= inner -->
+	</div><!-- b-topMenu -->
+	{% include 'productionSlider.html' %}
+	{% include 'manufacture.html' %}
+	{% include 'b-stock.html' %}
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

@@ -1,0 +1,83 @@
+= yaml =
+pageTitle: product2
+bodyClasses: inner
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+{% include 'b-docket.html' %}
+<div block="p-card">
+	<div elem="content" class="site-width">
+		<div elem="food-img">
+			<img src="img/pizza.png">
+			<div class="b-labels">
+				<div class="b-new">new</div>
+			</div>
+			<a href="#" class="b-fav">
+				<svg xmlns="http://www.w3.org/2000/svg" width="20" height="18" viewBox="0 0 20 18" fill="none">
+				<path fill-rule="evenodd" clip-rule="evenodd" d="M8.75533 0.977763C9.22003 1.27801 9.64182 1.64025 10 2.05435C10.3582 1.64025 10.78 1.27801 11.2447 0.977764C12.2071 0.355925 13.3535 0 14.5 0C17.6 0 20 2.34783 20 5.38043C20 9.09783 16.6 12.1304 11.4 16.6304L10 18L8.6 16.6304C3.4 12.1304 0 9.09783 0 5.38043C0 2.34783 2.4 0 5.5 0C6.64645 0 7.7929 0.355925 8.75533 0.977763ZM10 15.2021L10.0451 15.1581L10.0912 15.1181C12.7255 12.8385 14.7417 11.0644 16.1187 9.42541C17.4743 7.812 18 6.5702 18 5.38043C18 3.49361 16.5371 2 14.5 2C13.3816 2 12.2333 2.52955 11.5127 3.36273L10 5.11155L8.48734 3.36273C7.76668 2.52955 6.61843 2 5.5 2C3.4629 2 2 3.49361 2 5.38043C2 6.5702 2.52571 7.812 3.88127 9.42541C5.25829 11.0644 7.27452 12.8385 9.90875 15.1181L9.95493 15.1581L10 15.2021Z" />
+				</svg>
+			</a>
+		</div>
+		<div elem="food-info">
+			<div elem="title">
+				<h1>ПАРМЕДЖАНО</h1>
+				/ 500 ГР, 22 СМ
+			</div>
+			<div elem="note">
+				Любите остренькое? Хочется побаловать себя пикантным вкусом? Мы рады представить Вашему вниманию нашу «жаркую» новинку! Маринованная говядина, итальянская колбаска «Пепперони», ветчина, маринованные огурчики и перчик «Халапеньо» - это все она! Скорее спешите попробовать ее у нас – подарите себе жаркое настроение!
+			</div>
+			<div block="consist">
+				<div elem="title" class="h1">
+					СОСТАВ <a href="#" elem="edit">Отредактируй под себя!</a>
+				</div>
+				<div class="icon" elem="container-text">
+					Баклажаны, моцарелла копченая, чеснок  <span><img src="img/iconX.svg"></span> , моцарелла, соус Шеф, масло чесночное, базилик, соус Шеф, масло чесночное <span><img src="img/iconX.svg"></span>
+				</div>
+			</div>
+			<div elem="food-value">
+				<div elem="component">
+					<div class="h1">Пищевая ценность</div>
+				</div>
+				<div elem="note">
+					<div elem="item">
+						кКал - 
+						<div elem="item-text" >8888</div>
+					</div>
+					<div elem="item">
+						Жиры - 
+						<div elem="item-text" >8888</div>
+					</div>
+					<div elem="item">
+						Белки –
+						<div elem="item-text" >8888</div>
+					</div>
+					<div elem="item">
+						Углеводы – 
+						<div elem="item-text" >8888</div>
+					</div>
+				</div>
+			</div>
+
+			<div elem="buy-btn">
+				<div elem="price">999 ₽</div>
+				<button class="btn btn--1 btn--big">ЗАКАЗАТЬ</button>
+			</div>
+		</div>
+	</div>
+</div><!-- p-card -->
+{% set mods = 'slider' %}
+{% include 'b-product.html' %}
+
+{% endblock %}

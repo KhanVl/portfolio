@@ -1,0 +1,53 @@
+= yaml =
+pageTitle: Как настроить квиз?
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+
+{% block beforeMain %}
+
+
+	<div block="b-first" mods="filling">
+		<div elem="content" class="site-width">
+			<div block="b-path">
+				<a href="№">Главная</a>
+				{{ _icon('arrow-r') }}
+				<a href="№">Инструкции</a>
+				{{ _icon('arrow-r') }}
+				Как настроить квиз?
+			</div><!-- b-path -->
+			<h1 elem="title">Как настроить квиз?</h1>
+		</div>
+	</div><!-- b-first -->
+
+
+{% endblock %}
+
+
+
+
+{% block main %}
+
+	{% include 'b-look.html' %}	
+
+
+{% endblock %}
+
+
+
+
+{% block afterMain %}
+
+
+
+
+{% include 'b-form.html' %}
+
+{% endblock %}

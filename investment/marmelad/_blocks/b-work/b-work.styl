@@ -1,0 +1,80 @@
+.b-work 
+	flex none
+	&__inner
+		color #000
+		padding-top 100px
+		padding-bottom 120px
+		font-family 'ProximaNova'
+		font-style normal
+		font-weight normal
+		margin 0 auto
+		
+		
+	&__title
+		font-size 48px
+		line-height 62px	
+		text-align center
+		padding-bottom 64px
+	
+	&__items
+		display flex
+		justify-content center
+		flex-wrap wrap
+	
+	&__item
+		width 25%
+		text-align center
+		
+	&__text 
+		font-size 18px
+		line-height 1.5
+		text-align center
+		padding 0 20px 0 40px
+		
+	&__number
+		position absolute
+		font-size 24px
+		line-height 1.5
+		color #850986
+		text-align center
+		font-weight bold
+		left 110px
+		
+		                       	
+	&__img
+		padding-bottom 20px
+		position relative
+		
+		
+	@media (max-width 1024px)
+		&__number
+			left 45px
+			
+	@media (max-width 768px)
+		&__inner
+			padding-bottom 60px
+		&__item
+			width 50%
+		&__title
+			padding-bottom 30px
+			font-size 40px
+		&__text
+			padding 0
+			font-size 17px
+			padding-bottom 20px
+			
+		&__number
+			left 65px
+			
+
+	@media (max-width 480px)
+		&__number
+			left 55px
+		&__items
+			flex-direction column
+			align-items center
+			
+	@media (max-width 320px)
+		&__number
+			left 20px
+	

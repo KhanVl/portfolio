@@ -1,0 +1,312 @@
+<header block="app-header">
+	<div elem="container">		
+	    <div elem="content" mix="block:site-width">
+	    	<div elem="burger">{{ _icon('menu', { tag: 'span' }) }}</div>
+	    	<div elem="layout">	    		
+		    	<div elem="logo">
+		    		<a href="/"><img src="img/logo.png" alt=""></a>
+		    	</div>
+				<nav elem="menu">
+					<ul class="first">
+						<li>
+							<a href="#">Крепеж</a>
+							<ul>
+								<li class="site-width">
+									<span class="container">
+										<a href="#">Все крепежи</a>
+										<span class="close">{{ _icon('close', { tag: 'span' }) }}</span>
+									</span>
+									<ul>
+										<li>
+											<a href="#">												
+												<img src="img/mn-img1.svg" alt="">
+												<span>Скобы</span>
+											</a>
+											<ul>
+												<li><a href="#">Скоба</a></li>
+												<li><a href="#">Обивочная скоба</a></li>
+												<li><a href="#">Скоба</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="category.html">
+												<img src="img/mn-img2.svg" alt="">
+												<span>Гвозди</span>
+											</a>
+											<ul>
+												<li><a href="#">A/80</a></li>
+												<li><a href="#">N/L</a></li>
+
+											</ul>
+										</li>
+									</ul>
+								</li>
+							</ul>
+						</li>
+						<li>
+							<a href="#">Инструмент</a>
+						</li>
+						<li>
+							<a href="where-buy.html">Где купить?</a>
+						</li>
+						<li>
+							<a href="#">Стать дилером</a>
+						</li>
+					</ul>
+					<ul class="second">
+						<li class="burger">
+							<a href="#">{{ _icon('burger-vertical2', { tag: 'span' }) }}Меню</a>
+							<ul>
+								<li class="site-width">
+									<span class="container">
+										<span class="close">{{ _icon('close', { tag: 'span' }) }}</span>
+									</span>
+									<ul>
+										<li>
+											<ul>
+												<li>
+													<a href="#">Крепеж</a>
+													<ul>
+														<li><a href="#">Скоба</a></li>
+														<li><a href="category.html">Гвозди</a></li>
+													</ul>
+												</li>
+											</ul>
+										</li>
+										<li>					
+											<ul>	
+												<li><a href="#">Инструмент</a></li>
+												<li><a href="where-buy.html">Где купить?</a></li>
+												<li><a href="#">Стать дилером</a></li>
+											</ul>				
+										</li>	
+										<li>
+											<ul>						
+												<li><a href="#">О компании</a></li>
+												<li><a href="video.html">Видео</a></li>
+												<li><a href="news.html">Новости</a></li>
+												<li><a href="#">FAQ</a></li>			
+											</ul>
+										</li>	
+										<li>
+											<ul>	
+												<li><a href="#">Сертификаты</a></li>
+												<li><a href="#">Инструкции</a></li>
+												<li><a href="contacts.html">Контакты</a></li>
+											</ul>	
+										</li>	
+									</ul>	
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</nav>
+	    	</div>
+	    	<div elem="layout" class="right">
+	    		<div elem="column">
+	    			<div elem="row" class="search-container">
+	    				<a href="#" elem="row-icon">
+	    					{#{ _icon('search-icon', { tag: 'span' }) }#}
+	    					<svg width="19px" height="19px" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M11 11L18 18M13 7V7C13 10.3137 10.3137 13 7 13V13C3.68629 13 1 10.3137 1 7V7C1 3.68629 3.68629 1 7 1V1C10.3137 1 13 3.68629 13 7Z" stroke="white" stroke-width="2"/>
+							</svg>
+	    				</a>
+	    				<div elem="row-container" class="search">
+	    					<div elem="row-content" class="site-width">
+			    				<form action="#">
+			    					<input type="text" placeholder="Поиск" required="true">
+			    					<button>
+				    					<svg width="19px" height="19px" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M11 11L18 18M13 7V7C13 10.3137 10.3137 13 7 13V13C3.68629 13 1 10.3137 1 7V7C1 3.68629 3.68629 1 7 1V1C10.3137 1 13 3.68629 13 7Z" stroke="white" stroke-width="2"/>
+										</svg>
+			    					</button>
+			    				</form>
+		    				</div>
+	    				</div>
+	    			</div>
+	    			<div elem="row" class="account">
+	    				<a href="#" elem="row-icon">
+	    					{#{ _icon('user-icon', { tag: 'span' }) }#}
+							<svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M8.5 8.5C10.5719 8.5 12.25 6.82188 12.25 4.75C12.25 2.67812 10.5719 1 8.5 1C6.42812 1 4.75 2.67812 4.75 4.75C4.75 6.82188 6.42812 8.5 8.5 8.5ZM8.5 10.375C5.99687 10.375 1 11.6312 1 14.125V16H16V14.125C16 11.6312 11.0031 10.375 8.5 10.375Z" stroke="white" stroke-width="2"/>
+							</svg>
+	    				</a>
+	    				<div elem="row-container">
+	    					<div elem="row-content" class="site-width">			
+			    				<form elem="row-container-item" class="login">
+			    					<div elem="row-container-title">Вход</div>
+			    					<div elem="row-container-items">	    						
+				    					<div elem="row-container-item-field">
+				    						<div elem="row-container-item-name">
+					    						<span>Логин</span><a href="#">Забыли логин?</a>
+					    					</div>	
+				    						<input type="text" placeholder="Логин" required="true">
+				    					</div>
+				    					<div elem="row-container-item-field">
+				    						<div elem="row-container-item-name">
+					    						<span>Пароль</span><a href="#">Забыли пароль?</a>
+					    					</div>	
+				    						<input type="password" placeholder="Пароль" required="true">
+				    					</div>
+			    					</div>
+			    					<div elem="row-container-buttons">
+			    						<button>Войти</button> <a href="#" class="link">Зарегистрироваться</a>
+			    					</div>
+			    				</form>
+			    				<form elem="row-container-item" class="registration hide">
+			    					<div elem="row-container-title">Регистрация</div>
+			    					<div elem="row-container-items">	    						
+				    					<div elem="row-container-item-field">
+				    						<div elem="row-container-item-name">
+					    						<span>Логин</span>
+					    					</div>	
+				    						<input type="text" placeholder="Логин" required="true">
+				    					</div>
+				    					<div elem="row-container-item-field">
+				    						<div elem="row-container-item-name">
+					    						<span>Email</span>
+					    					</div>	
+				    						<input type="email" placeholder="Адрес электронной почты" required="true">
+				    					</div>
+				    					<div elem="row-container-item-field">
+				    						<div elem="row-container-item-name">
+					    						<span>Пароль</span>
+					    					</div>	
+				    						<input type="password" placeholder="Пароль" required="true">
+				    					</div>
+			    					</div>
+			    					<div elem="row-container-buttons">
+			    						<button>Зарегистрироваться</button> <a href="#" class="link">Войти</a>
+			    					</div>
+			    				</form>
+	    					</div>
+	    				</div>
+	    			</div>
+	    			<div elem="row" class="sity">
+	    				<a href="#" elem="row-icon">
+	    					{#{ _icon('marker', { tag: 'span' }) }#}
+							<svg width="14" height="19" viewBox="0 0 14 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M7 17L2.29416 9.47065C2.09854 9.15767 1.93472 8.82591 1.80512 8.48033C0.447844 4.86092 3.13447 1 7 1C10.8655 1 13.5522 4.86092 12.1949 8.48033C12.0653 8.82591 11.9015 9.15767 11.7058 9.47065L7 17Z" stroke="white" stroke-width="2"/>
+							</svg>
+	    				</a>
+	    				<div elem="row-container">
+	    					<div elem="row-content" class="site-width">	
+		    					<div elem="row-container-in" class="select">
+			    					{{ _icon('marker2', { tag: 'span' }) }}
+			    					<div elem="row-container-item">
+				    					<div elem="row-container-title">Ваш город <br> Санкт-Петербург?</div>
+				    					<div elem="row-container-buttons">
+				    						<a href="#" class="button close">Да</a>
+				    						<a href="#" class="change">Нет, изменить</a>
+				    					</div>	    					
+			    					</div>
+		    					</div>
+	    					</div>
+	    				</div>
+	    				<div elem="row-container" class="sity-container hide">
+	    					<div elem="row-content" class="site-width">	
+		    					<div elem="row-container-in" class="site-width">	
+		    						{{ _icon('close', { tag: 'span', class: 'close' }) }}  
+		    						<div elem="row-container-l">	    						  							
+										<div elem="row-container-title" class="large">Выберите свой город</div>
+		    							<ul elem="row-container-sity-list">	 
+											<li><a href="#">Москва</a></li>
+											<li><a href="#">Волгоград</a></li>
+											<li><a href="#">Воронеж</a></li>
+											<li><a href="#">Екатеринбург</a></li>
+											<li><a href="#">Казань</a></li>
+
+											<li><a href="#">Краснодар</a></li>
+											<li><a href="#">Красноярск</a></li>
+											<li><a href="#">Нижний Новгород</a></li>
+											<li><a href="#">Новосибирск</a></li>
+											<li><a href="#">Пермь</a></li>
+
+											<li><a href="#">Ростов-на-Дону</a></li>
+											<li><a href="#">Самара</a></li>
+											<li><a href="#">Санкт-Петербург</a></li>
+											<li><a href="#">Уфа</a></li>
+											<li><a href="#">Челябинск</a></li>
+		    							</ul>  						
+		    							<div action="#" elem="row-container-sity-form-title">Или укажите в поле</div>
+		    							<form action="#" elem="row-container-sity-form">
+		    								<input type="text" placeholder="Введите название города">
+		    								<button class="button button--2">Выбрать</button>
+		    							</form>
+		    						</div>  						
+		    						<div elem="row-container-r">	   
+		    							{{ _icon('union', { tag: 'span' }) }}
+
+		    							<div class="text">Маршрут до ближайшего магазина с <strong>нашей продукцией</strong></div>					  
+		    							<div elem="row-container-r-form">
+		    								<input type="text" placeholder="Введите ваш адрес">
+		    								<button class="button button--2">Проложить маршрут</button>
+		    							</div>
+		    						</div>  						
+		    					</div>
+	    					</div>
+	    				</div>
+	    			</div>
+	    			<div elem="row" class="cart{% if pageInClassName == "cart" %} disabled{% endif %}">
+	    				<a href="#" elem="row-icon">	
+	    					<div class="cart-icon">	
+		    					{#{ _icon('cart-icon', { tag: 'span' }) }#}
+								<svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+									<path d="M0 1H1.19002C2.21753 1 3.07786 1.77859 3.1801 2.80099L3.2 3M16 11H5.80998C4.78247 11 3.92214 10.2214 3.8199 9.19901L3.2 3M3.2 3H16V5.30117C16 6.28086 15.2903 7.11634 14.3236 7.27483L3.8 9M15 15V15C15 15.5523 14.5523 16 14 16V16C13.4477 16 13 15.5523 13 15V15C13 14.4477 13.4477 14 14 14V14C14.5523 14 15 14.4477 15 15ZM6 15V15C6 15.5523 5.55228 16 5 16V16C4.44772 16 4 15.5523 4 15V15C4 14.4477 4.44772 14 5 14V14C5.55228 14 6 14.4477 6 15Z" stroke="white" stroke-width="2"/>
+								</svg>
+								<span class="cart-total">12</span>
+							</div>
+	    				</a>
+	    				{% if pageInClassName != "cart" %}
+	    				<div elem="row-container">	 
+	    					<div elem="row-content" class="site-width">	
+								<div elem="row-container-title" class="large">Корзина</div> 
+								{% include 'cart-preview.html' %}
+	    					</div>
+	    				</div>
+	    				{% endif %}
+	    			</div>
+	    		</div>
+	    		<div elem="phone">
+	    			{{ _icon('phone-icon', { tag: 'span' }) }}
+	    			<div>
+	    				<div><a href="tel:+7 (812) 225-65-26">+7 (812) 225-65-26</a></div>
+	    				<a href="#modal1" class="request-a-call">Заказать звонок</a>
+	    			</div>
+	    		</div>
+	    	</div>
+	    </div>
+	</div>
+	{% if mainPage %}
+	<div elem="intro" style="background: url(img/main-image.jpg) center center no-repeat; background-size: cover;">
+		<div elem="intro-in" class="site-width">			
+			<div>			
+				<h1 class="h1">Обивочная и каркасная скоба и другие продукты высочайшего качества по низкой цене!</h1>
+				<form block="form" class="feedback" action="#">
+					<div elem="title">Приглашаем дилеров <br>к сотрудничеству! {{ _icon('arrow-top', { tag: 'span' }) }}</div>
+					<div elem="container">
+						<div elem="items">
+							<div elem="item">
+								<div elem="item-title">Контактное лицо</div>
+								<input type="text" placeholder="Имя и фамилия" required="true">
+							</div>
+							<div elem="item">
+								<div elem="item-title">Телефон</div>
+								<input type="tel" placeholder="+7 (___) __ __ __" required="true">
+							</div>
+							<div elem="item" mods="checkbox">
+				                <div class="checkbox">
+				                    <input type="checkbox" checked required="true">
+				                    <span></span>
+				                </div>
+				                <span>Согласен на <br> <a href="#">обработку персональных данных</a></span>
+							</div>
+						</div>
+						<button class="button">Отправить</button>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+	{% endif %}
+</header><!-- b:app-header -->

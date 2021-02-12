@@ -1,0 +1,74 @@
+= yaml =
+pageTitle: Личный кабинет
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+
+{% endblock %}
+
+{% block main %}
+	<div block="b-path">
+		<a href="/">Главная</a>
+		<div elem="separator"> > </div>
+		<a href="/cabinet.html">Личный кабинет</a>
+		<div elem="separator"> > </div>
+		<a href="#">Личная информация</a>
+	</div>
+
+
+	<div block="b-personal">
+		<h1>Личная информация</h1>
+		<div elem="inner">
+			<div elem="left">
+				<div elem="container">
+					<div elem="predtitle">Имя, фамилия</div>
+					<div elem="word">Иван Лагутин</div>
+				</div>
+				<div elem="container">
+					<div elem="predtitle">Почта</div>
+					<a href="mailto:ivanlagutin@gmail.com" elem="word">ivanlagutin@gmail.com</a>
+				</div>
+				<div elem="container">
+					<div elem="predtitle">Телефон</div>
+					<a href="tel:+79521112121" elem="word">+ 7 (952) 111-21-21</a>
+				</div>
+				<div elem="container">
+					<div elem="predtitle">Дата рождения</div>
+					<div elem="word">Не указано</div>
+				</div>
+				<div elem="container">
+					<div elem="predtitle">Пол</div>
+					<div elem="word">Не указано</div>
+				</div>
+				<div elem="buttons">
+					<a href="/cabinet4.html" elem="discription">Изменить личную информацию</a>
+					<a href="/cabinet4.html" elem="discription">Изменить пароль</a>
+				</div>
+			</div>
+
+			<div elem="column">
+				<a href="#" elem="item">
+					<span elem="img" href="7/cabinet6.html">{{ _icon('png2') }}</span>
+					<span href="#" elem="text">Мои заказы</span>
+				</a>
+				<a href="#" elem="item">
+					<span elem="img" href="#">{{ _icon('png3') }}</span>
+					<span href="#" elem="text">Избранное</span>
+				</a>
+				<a href="#" elem="item">
+					<span elem="img" href="#">{{ _icon('png4') }}</span>
+					<span href="#" elem="text">Корзина</span>
+				</a>
+			</div>
+		</div>
+	</div>
+
+{% endblock %}

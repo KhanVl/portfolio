@@ -1,0 +1,28 @@
+= yaml =
+pageTitle: delivery
+bodyClasses: delivery
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+
+<div block="b-path"><a href="/static/">Главная</a> — Доставка и оплата</div><!-- /b-path -->
+{% include 'b-delivery.html' %}
+
+
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

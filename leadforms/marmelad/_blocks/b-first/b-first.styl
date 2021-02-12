@@ -1,0 +1,184 @@
+.b-first 
+	min-height: 800px;
+	padding 232px 0 270px
+	text-align center
+	background: rgba(107, 128, 159, 0.1) 
+	border-radius: 0px 0px 0px 144px;
+	flex none
+	overflow hidden
+	position relative
+	
+	&:before, 
+	&:after 
+		content ''
+		display block
+		position absolute
+		bottom 0
+		background url(../img/first_bg.png) 0 100% no-repeat
+		width: 700px;
+		height: 847px;
+	
+	&:before 
+		left 50%
+		margin-left 400px
+	
+	&:after 
+		right 50%
+		margin-right 400px
+	
+
+	
+	&__content
+		position relative
+		z-index 2 
+		
+	
+	&__title 
+		font-weight: 600;
+		font-size: 36px;
+		line-height: 48px;
+		color: #6B809F;
+		margin-bottom 16px
+	
+	&__text 
+		font-size: 18px;
+		line-height: 32px;
+		color: rgba(107, 128, 159, 0.72);
+		margin-bottom 50px
+	
+	&__link 
+		display inline-flex
+		align-items center
+		font-size: 14px;
+		line-height: 16px;
+		color: #4CC724;
+		margin-bottom 60px
+		
+		.svg-icon 
+			width 20px
+			height 20px
+			margin-right 10px
+	
+		
+	&__tag 
+		display inline-flex 
+		align-items center 
+		justify-content center 
+		font-weight: 600;
+		font-size: 12px;
+		line-height: 16px;
+		color: #6B809F;
+		padding 8px 16px 
+		background: rgba(107, 128, 159, 0.16);
+		border-radius: 4px;
+		margin-top 16px
+		text-decoration none
+		
+		&:after 
+			content ''
+			display block
+			width: 4px;
+			height: 4px;
+			background: rgba(107, 128, 159, 0.72);
+			margin-left 8px
+			border-radius 4px 
+		
+
+	&--filling 
+		min-height 1px
+		padding-bottom 244px
+		&:before,
+		&:after 
+			content none
+			
+
+	&--info 
+		min-height 1px
+		padding-bottom 70px !important
+		&:before,
+		&:after 
+			content none
+		
+		.b-path 
+			padding-bottom 16px
+	
+	&--page 
+		min-height 1px
+		background-image url(../img/first_bg1.png)
+		background-position 50% 100%
+		background-repeat no-repeat
+		padding-bottom 308px
+		
+		&:before,
+		&:after 
+			content none
+
+		.b-first
+			&__title, 
+			&__text 
+				max-width 800px
+				margin-left auto
+				margin-right auto
+	
+	&-pic 
+		height 580px
+		flex none 
+		margin-left -48px
+		background url(../img/first_bg2.png) 50% 0 no-repeat
+		
+	&--partners 
+		min-height 1px
+		padding-bottom 308px
+		
+		&:before,
+		&:after 
+			content none
+
+		.b-first
+			&__title, 
+			&__text 
+				max-width 800px
+				margin-left auto
+				margin-right auto
+		
+	&-partners
+		margin-top -410px
+		z-index 1
+		flex none 
+		
+		img 
+			width 100%
+	
+	@media screen and (max-width: 1800px) 
+		
+		&--page 
+			border-radius 0 !important
+			
+		&-partners
+			margin-top -300px
+
+	@media screen and (max-width: 1024px) 
+		min-height auto
+		padding 80px 0 230px
+		border-radius 0px 0px 0px 40px	
+		padding-bottom 120px
+		
+		&--page 
+			border-radius 0 !important
+			background-size auto 292px
+		
+		&-pic 
+			margin-left -24px
+			background-size auto 286px
+			height 300px
+
+		&-partners
+			margin-top -100px
+		
+		&__title 
+			font-size 32px
+			line-height 1.4
+
+	@media screen and (max-width: 768px) 
+		&--filling 
+			padding-bottom 140px

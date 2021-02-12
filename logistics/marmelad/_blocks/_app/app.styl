@@ -1,0 +1,254 @@
+  html,
+body
+  margin 0
+  padding 0
+
+html
+  min-height 100%
+  min-height 100vh
+
+.app
+  display flex
+  flex-direction column
+  height 100%
+  height 100vh
+  font-family "Raleway", sans-serif
+
+  &__wrapper
+    display flex
+    flex-direction column
+    height 100%
+    height 100vh
+
+  &__content
+    flex 1 0 auto
+    position relative 
+    z-index 1
+  
+  &__main 
+    
+    &.site-width
+      padding-top 40px
+      padding-bottom 60px
+    
+    & + .b-info 
+      padding-top 40px
+  
+  img 
+    max-width 100%
+
+
+    
+.site-width 
+  max-width 1250px 
+  width 100%
+  margin 0 auto 
+  padding-left 15px
+  padding-right 15px
+  
+.btn-1 
+  display inline-flex
+  font-size 16px 
+  font-weight bold
+  color #fff 
+  line-height 19px
+  padding 15.51px 45.51px
+  background #ff6e2d
+  border-radius 6px 
+  transition .4s ease all 
+  border none
+  &:hover 
+    text-decoration none
+    color #fff 
+    background #fff
+    color #ff6e2d
+
+    
+.btn--1
+  display inline-flex
+  font-size 16px
+  line-height 16px
+  font-weight 600
+  color #4D4D4D
+  border 3px solid #FF6E2D
+  border-radius 4px 
+  padding 16.5px 72px
+  transition .4s ease all 
+  &:hover 
+    text-decoration none
+    color #fff 
+    background #FF6E2D
+    
+.btn-2 
+  border none
+  display inline-flex
+  font-size 14px
+  line-height 16px
+  color #FFFFFF
+  font-weight 600
+  background #ff6e2d
+  border-radius 4px 
+  padding 16px 44.5px 16px 67px
+  transition .4s ease all 
+  align-items center
+  &:hover 
+    text-decoration none
+    color #FF6E2D
+    background #fff
+    box-shadow inset 0 0 0 2px #ff6e2d
+  
+  img 
+    margin-left 28px
+    
+  
+
+.afterText 
+  max-width 1250px 
+  width 100%
+  margin 0 auto 
+  padding 0 15px 
+  font-size 15px
+  line-height 1.4 
+  font-weight 500
+  
+  p 
+    margin 0 0 40px
+  
+
+    
+
+
+      
+h2
+  font-size 25px 
+  line-height 30px 
+  font-weight bold
+  text-align center
+  color #373737
+  position relative
+  z-index 1
+  margin-bottom 70px
+  display flex
+  justify-content center
+  font-family "Raleway", sans-serif
+  &:before 
+    content ''
+    position absolute
+    z-index -1
+    width 48px
+    height 4px
+    background #455ba2
+    bottom -22px
+
+
+.remodal[data-remodal-id="popup"]
+  max-width 900px
+  padding 0
+  text-align left
+  
+  .remodal-close
+    width 50px
+    height 50px
+    display flex 
+    align-items center 
+    justify-content center
+    &:before
+      font-size 45px
+      position static
+      color #104173
+  
+  @media screen and (max-width: 768px) 
+    max-width 380px
+  
+.p-form 
+  display flex 
+  
+  &__part 
+    flex 1
+    display flex 
+    flex-direction column 
+    justify-content center
+    padding  40px 40px 40px 70px
+    
+    
+    &--image 
+      min-height 500px 
+      background url(../img/form_pic.png) 50% 50% no-repeat 
+      background-size cover
+    
+  &__title 
+    color: #333333; 
+    font-size 21px
+    font-weight bold 
+    line-height 1.3
+    margin-bottom 4px
+  
+  &__text 
+    font-size 15px
+    line-height 1.3
+    color: #2D2D2D;
+    margin-bottom 19px
+    font-weight 500
+  
+  &__button 
+    max-width 239px
+    
+  &__checkbox 
+    padding-top 22px
+    display flex
+    align-items center
+    input 
+      border 1px solid #D2D2D2
+      
+  label 
+    margin 0
+    font-size 10px
+    line-height 10px
+    color #979292
+    padding-left 6px
+    span 
+      font-size 10px
+      line-height 10px
+      color #0D5195
+      text-decoration underline
+      &:hover 
+        color #0D5195
+        text-decoration none
+  
+      
+  &__item 
+    position relative
+    max-width 239px
+    margin-bottom 12px
+    input 
+      border 1px solid #CFCFCF
+      width 100%
+      height 49px
+      padding 0 10px 0 47px 
+      outline none 
+      margin 0
+      font-size 14px
+      line-height 16px
+      color #979292
+      
+    img 
+      position absolute 
+      left 19px
+      top 50%
+      pointer-events none
+      transform translateY(-50%)
+
+  @media screen and (max-width: 768px) 
+    
+    &__part 
+      &--image 
+        display none
+  
+  @media screen and (max-width: 480px) 
+    
+    &__part 
+      padding 40px 20px
+    
+    &__item,
+    &__button 
+      max-width none

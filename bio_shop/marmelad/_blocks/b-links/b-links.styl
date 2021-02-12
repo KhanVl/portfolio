@@ -1,0 +1,96 @@
+.b-links 
+	padding-top 10px
+	
+	&__title 
+		display flex 
+		align-items center 
+		justify-content space-between 
+		margin-bottom 60px
+		
+		a 
+			display inline-block
+			color: #ec6d1d;
+			font-size: 14px;
+			font-weight: 700;
+			line-height: 15px;
+			text-transform: uppercase;
+			border 1px solid #ED772C
+			border-radius 14px
+			padding 6px 10px
+			text-decoration none
+			transition .4s ease all
+			white-space nowrap
+			&:hover 
+				text-decoration none
+				color #fff
+				background-color #ED772C
+	
+	&__list 
+		display flex 
+		flex-wrap wrap 
+		justify-content space-between
+		
+	&__item 
+		width 44%
+		margin-bottom 50px
+	
+	&__link 
+		display inline-block
+		position relative
+		padding 5px 5px 5px 105px
+		color: black;
+		font-size: 24px;
+		font-weight: 700;
+		line-height: 1
+		text-transform: uppercase;
+		text-decoration none
+		
+		&:hover 
+			text-decoration none
+			color #EC6D1D
+			
+			.b-links__icon
+				img 
+					filter: brightness(125%) hue-rotate(245deg);
+					-webkit-filter: brightness(125%) hue-rotate(245deg);
+				
+		
+	&__icon 
+		position absolute
+		left 0
+		top 50%
+		width 75px
+		display flex 
+		align-items center 
+		justify-content center 
+		transform translateY(-50%)
+		
+		
+		
+	@media screen and (max-width: 1024px) 
+		&__title 
+			a
+				background-color #ED772C
+				color #fff
+		
+		&__link 
+			font-size 21px
+			padding-left 100px
+			
+	@media screen and (max-width: 768px)
+	
+		&__title 
+			flex-direction column
+			align-items flex-start
+			margin-bottom 50px
+			
+			a 
+				margin-top 20px
+		
+		&__item 
+			width 100%
+	
+	@media screen and (max-width: 560px) 
+		
+		&__link 
+			font-size 16px

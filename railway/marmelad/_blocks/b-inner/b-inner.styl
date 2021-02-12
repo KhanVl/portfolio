@@ -1,0 +1,84 @@
+.b-inner
+	padding-bottom 40px
+	&__content 
+		display flex
+		align-items flex-start
+		
+
+	&__info 
+		background #FFFFFF
+		border-radius 9px 
+		margin-right 121px
+		padding 28px 23px 41px 27px 
+		width 319px
+		margin-right 56px	
+		
+	&__text 
+		font-size 16px
+		line-height 1.3
+		color #5A5A5A
+		flex 1
+		
+	&__adress-title, 
+	&__fax-title 
+		svg 
+			path 
+				fill #3485FF 
+				
+	&__fax-title,
+	&__mail-title,
+	&__adress-title 
+		padding-bottom 7px
+		display flex
+		align-items center
+		color #3485ff
+		font-size 16px 
+		line-height 1.3
+		font-weight 600
+		svg 
+			fill #3485FF
+			width 17.99px 
+			height 17.99px
+			margin-right 5px
+			
+	&__info-text
+		font-size 18px
+		line-height 1.3
+		color #5A5A5A 
+		padding-bottom 11px
+		a 
+			font-size 18px
+			line-height 1.3
+			color #5A5A5A
+			
+	@media screen and (max-width: 1024px)
+		padding-bottom 20px
+
+		&__content 
+			flex-direction column
+			
+		&__info 
+			margin 0
+			margin-bottom 20px
+			padding 28px 23px 28px 27px
+			
+		&__text 
+			width 100%
+			max-width none 
+		
+		&__info 
+			width 100%
+			
+	@media screen and (max-width: 768px)
+		&__info-text 
+			font-size 14px
+			line-height 1.2
+			a 
+				font-size 14px
+				line-height 1.2
+			
+		&__text 
+			font-size 14px
+			
+				
+

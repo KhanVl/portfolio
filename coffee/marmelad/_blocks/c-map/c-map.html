@@ -1,0 +1,61 @@
+<div block="c-map">
+	<div elem="inner" id="map_contact"></div><!-- <= inner -->
+</div><!-- c-map -->
+<div block="c-contacts">
+	<div elem="inner" class="container">
+		<div elem="info">
+			<div elem="item">
+				<div elem="title">Головной офис в Москве:</div><!-- <= title -->
+				Пресненская набережная, 12, Башня «Федерация», <br>«Восток», 43 этаж, офис Argus Development
+			</div><!-- <= item -->
+			<div elem="item">
+				<div elem="title">Телефон:</div><!-- <= title -->
+				8 (800) 777 38 05 / 8 (499) 110-52-55
+			</div><!-- <= item -->
+			<div elem="item">
+				<div elem="title">Почта:</div><!-- <= title -->
+				feedback@argus.pro
+			</div><!-- <= item -->
+			<div elem="item">
+				<div elem="socials">
+					<a href="#">
+						<img src="img/socials1.png" alt="">
+					</a>
+					<a href="#">
+						<img src="img/socials2.png" alt="">
+					</a>
+					<a href="#">
+						<img src="img/socials3.png" alt="">
+					</a>
+				</div>
+			</div><!-- <= item -->
+		</div><!-- <= info -->
+		<div elem="form">
+			<form block="c-form" action="/cofeein/send.php" method="post" >
+				<div elem="title">Связаться с нами</div><!-- <= title -->
+				<div elem="text">Не нашли ответы на ваши вопросы? Напишите нам и мы оперативно на них ответим</div><!-- <= text -->
+				<div elem="item" mods="input">
+					<input type="text" placeholder="Имя" name="name"  required>
+				</div>
+				<div elem="item" mods="input">
+					<input type="text" placeholder="Email"  name="mail" required>
+				</div>
+				<div elem="item" mods="input">
+					<input type="tel" placeholder="Телефон" name="phone" required>
+				</div>
+				<div elem="item" mods="input">
+					<input type="text" name="message" placeholder="Ваше сообщение" required>
+				</div>
+				<div elem="item" mods="privacy">
+					<input type="checkbox" id="callbackformprivacy2" required>
+					<label for="callbackformprivacy2">Согласен на <a href="#" target="_blank">обработку <br/>персональных данных</a></label>
+				</div>
+				<div elem="item" mods="submit">
+					<button type="submit" class="default-button">
+						Оставить заявку
+					</button>
+				</div>
+			</form><!-- /c-form -->
+		</div><!-- <= form -->
+	</div><!-- <= inner -->
+</div><!-- /c-contacts -->

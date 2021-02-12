@@ -1,0 +1,38 @@
+= yaml =
+pageTitle: coop3
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+<div block="b-path"><a href="/static/">Главная</a> — Дистрибьюторы</div><!-- /b-path -->
+<div block="b-topMenu">
+	<nav elem="inner">
+		 <ul>
+		 	<li><a href="/static/coop1.html">Сотрудничество</a></li>
+		 	<li><a class="active" href="/static/coop3.html">Дистрибьюторам</a></li>
+		 	<li><a href="/static/coop2.html">Карьера</a></li>
+		 </ul> 
+	</nav><!-- <= inner --> 
+</div><!-- b-topMenu -->
+
+{% include 'b-icons.html' %}
+
+<div class="h1">Если вы заинтересованы в сотрудничестве, <br>отправьте нам запрос</div>
+{% include 'p-form.html' %}
+
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}

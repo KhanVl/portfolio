@@ -1,0 +1,64 @@
+= yaml =
+pageTitle: Структура
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+
+
+<div block="b-list">
+	<div block="b-path">
+		<div elem="inner" class="site-width">
+			<a href="/index.html">Главная</a>
+			<span elem="separator"> I </span>
+			<span>Структура</span>
+		</div>
+	</div>
+	<h1 elem="title" class="site-title">Структура Дорпрофжел на Московской Железной дороге</h1>
+	<div elem="inner" class="site-width">
+		<a href="#" elem="item-title">
+			Руководство, Аппарат Дорпрофжел
+		</a>
+		<div elem="items">
+			<a href="#" elem="item">
+				Московско-Курское РОП
+			</a>
+			<a href="#" elem="item">
+				Рязанское РОП
+			</a>
+			<a href="#" elem="item">
+				Московско-Смоленское РОП
+			</a>
+			<a href="#" elem="item">
+				Тульское РОП
+			</a>
+			<a href="#" elem="item">
+				Орловско-Курское РОП
+			</a>
+			<a href="#" elem="item">
+				Смоленское РОП
+			</a>
+			<a href="#" elem="item">
+				Брянское РОП
+			</a>
+			<a href="#" elem="item">
+				АО "Центральная ППК"
+			</a>
+			<a href="#" elem="item">
+				МФПК
+			</a>
+			<a href="#" elem="item">
+				СППО РУТ (МИИТ)
+			</a>
+		</div>	
+	</div>	
+</div>
+{% include 'b-partners.html' %}
+
+{% endblock %}

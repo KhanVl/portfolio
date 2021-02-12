@@ -1,0 +1,23 @@
+= yaml =
+pageTitle: Внутренняя страница структуры
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block main %}
+
+
+{% include 'b-inner.html' %}
+
+{% include 'b-staff.html' %}
+
+{% include 'b-company.html' %}
+
+{% include 'b-documents.html' %}
+
+{% endblock %}

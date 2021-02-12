@@ -1,0 +1,20 @@
+= yaml =
+pageTitle: Войти в систему
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+{% include 'b-cabinet.html' %}
+
+{% endblock %}

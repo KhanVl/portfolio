@@ -1,0 +1,41 @@
+= yaml =
+pageTitle: Работа
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+{% block beforeMain %}
+
+<div block="b-images" style="background-image: url(img/image-bg2.png);">
+	<div elem="content" class="site-width">
+		<div block="b-path">
+			<a href="#">Главная</a>
+			<div class="b-path__separator">•</div>
+			Работа в ЛАКИ ЛАКИ
+		</div>
+		<h1>работа в лаки лаки</h1>
+	</div>
+</div><!-- b-images -->
+{% include 'b-circles.html' %}
+{% include 'b-working.html' %}
+
+{% endblock %}
+
+
+{% block main %}
+
+	{% include 'b-vacancy.html' %}
+
+{% endblock %}
+
+{% block afterMain %}
+
+
+{% endblock %}

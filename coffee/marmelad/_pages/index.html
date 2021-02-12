@@ -1,0 +1,28 @@
+= yaml =
+pageTitle: Франшиза Coffee in
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+	{% include 'main-slider.html' %}
+	{% include 'checkblock.html' %}
+	{% include 'why.html' %}
+	{% include 'solution.html' %}
+	{% include 'reviews-slider.html' %}
+	{% include 'about-slider.html' %}
+	{% include 'another-links.html' %}
+	{% include 'push-block.html' %}
+
+{% endblock %}

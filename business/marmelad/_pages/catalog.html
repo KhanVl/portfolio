@@ -1,0 +1,36 @@
+= yaml =
+pageTitle: Каталог
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+
+{% block beforeMain %}
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block main %}
+
+{% set path = 'Офисы'%}
+{% include 'b-path.html' %}
+{% include 'b-rent.html' %}
+
+
+
+{% endblock %}
+
+<!-- ///// -->
+
+{% block afterMain %}
+
+
+{% endblock %}
+

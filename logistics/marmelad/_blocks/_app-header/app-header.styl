@@ -1,0 +1,306 @@
+.app-header
+	position fixed
+	left 0
+	top 0
+	right 0
+	z-index 100
+	color #fff
+	transition .4s ease all
+	
+	&__content 
+		display flex
+		padding-top 40px
+		padding-bottom 15px
+		align-items center 
+		justify-content space-between
+		transition .4s ease all
+	
+	&__part 
+		display flex 
+		align-items center
+		transition .4s ease all
+		&--top 
+			justify-content flex-end
+			padding-bottom 28px
+	
+
+	
+	&__inner 
+		flex 1 
+		max-width 870px
+
+	
+	&__link 
+		display inline-flex 
+		align-items center 
+		font-size 16px
+		font-weight bold 
+		margin-left 55px
+		line-height 1
+		
+		b 
+			font-weight 700
+			font-size 25px 
+			margin-left 5px
+			margin-bottom 7px
+		
+		a 
+			text-decoration none
+			display flex 
+			align-items center 
+			color inherit
+		
+		&--user 
+			a 
+				text-decoration underline
+				
+				&:hover 
+					text-decoration none
+		
+		.svg-icon 
+			margin-right 10px
+			width 20px
+			height 20px
+			fill #388EE3
+			&--phone 
+				fill none 
+				stroke #388EE3
+				stroke-width:2px
+	
+	&__logo 
+		display flex 
+		flex-direction column 
+		align-items center 
+		text-align center 
+		padding-right 20px
+		
+		&-text 
+			font-weight bold 
+			font-size 13px 
+			display none
+			margin-top 10px
+		
+		a 
+			display inline-block 
+	
+	&__list 
+		display flex 
+		align-items center 
+		flex-wrap wrap 
+		padding 0
+		margin 0
+		list-style none 
+		flex 1 
+		
+		li 
+			padding 0 16px
+			position relative 
+			
+			&:hover 
+				& > ul 
+					opacity 1 
+					visibility visible 
+					transform translateY(0)
+					
+					
+		
+		a 
+			font-size 16px
+			color #fff 
+			font-weight 600 
+			text-decoration none
+			position relative 
+			z-index 1 
+			padding 5px 0
+			display block
+			
+			&:before 
+				content ''
+				display block 
+				position absolute 
+				left 50% 
+				top 100% 
+				transform translateX(-50%)
+				width 54px 
+				height 4px 
+				background #455ba2
+				transition .4s ease all 
+				opacity 0 
+			
+			&:hover 
+				&:before 
+					opacity 1
+		
+		ul 
+			position absolute 
+			left 0 
+			top 100% 
+			width 250px
+			padding 10px 0 
+			margin 2px 0 0
+			list-style none 
+			background #455BA2
+			transition .4s ease all 
+			opacity 0 
+			visibility hidden 
+			transform translateY(-10px )
+				
+			a 
+				font-weight normal
+				font-size 14px
+				line-height 1
+				padding 5px 10px 5px 16px
+				
+				&:hover 
+					text-decoration underline
+			
+			li 
+				padding 0 0 2px
+					
+
+	&__close,
+	&__open 
+		display none
+	
+	&--main 
+		&:before 
+			content ''
+			display block
+			position absolute 
+			left 50% 
+			top 0 
+			bottom 0
+			right 0
+			z-index -1
+			background #0D5195
+			opacity 0.62
+			margin-left -610px
+			transition .4s ease all
+			
+		.app-header
+			&__logo 
+				padding-left 15px
+				
+				&-text 
+					display block
+	
+	&.is-fixed 
+		background rgba(#0D5195,0.9)
+		box-shadow 0 0 13px rgba(#0D5195,0.9)
+		
+		&:before 
+			opacity 0
+			left 0
+		
+		.app-header
+			
+			&__content 
+				padding-top 10px
+				padding-bottom 10px
+			
+			&__part 
+				
+				&--top 
+					padding-bottom 10px
+	
+	@media screen and (max-width: 1280px) 
+		
+		&__list
+			li 
+				padding 0 10px
+	
+	@media screen and (max-width: 1024px) 
+		
+		&__open 
+			display flex 
+			align-items center 
+			justify-content center 
+			width 56px
+			height 56px
+			color #fff 
+			
+			.svg-icon 
+				width 30px
+				height 30px
+		
+		&__content 
+			padding-top 10px 
+			padding-bottom 10px
+	
+		&__inner 
+			position: fixed;
+			left: 0;
+			right: auto;
+			width: 320px;
+			padding 10px 0 40px
+			top: 0;
+			bottom: 0;
+			z-index: 100;
+			background-color: #0F4378;
+			overflow-y: auto;
+			transform: translateX(-100%);
+			transition: 0.6s ease transform;
+			
+			&.is-opened 
+				transform: translateX(0);
+				box-shadow: 1000px 0 0 1000px rgba(#0D5195,0.9);
+			
+			
+		&__part 
+			display block
+			
+			&--top 
+				padding-bottom 10px
+		
+		&__link 
+			margin 0
+			width 100%
+		
+		&__link,
+		&__button 
+			padding 0 20px
+		
+		&__list 
+			display block
+			padding-top 20px
+			
+			li 
+				padding 0 0 20px
+			
+			a 
+				padding 5px 20px 
+				font-size 18px
+				display block
+				
+				&:before 
+					transform none 
+					left 20px
+			
+			ul 
+				position static
+				opacity 1
+				visibility visible 
+				transform translateY(0) 
+				width 100%
+				
+				li 
+					padding-left 15px
+
+		&__close 
+			display flex 
+			align-items center 
+			justify-content center 
+			position: sticky
+			top 0 
+			right 0
+			margin-left: auto;
+			margin-bottom: -56px;
+			width 56px
+			height 56px 
+		
+		&__logo 
+			padding 0 !important
+			&-text 
+				display none !important
+			
+				

@@ -1,0 +1,146 @@
+.b-about
+	flex none
+	
+	& + .app__content
+		padding 0
+	
+	&__inner
+		padding-bottom 60px
+		padding-top 60px
+		
+	
+	&__content
+		display flex 
+		
+	&__content-main 
+		padding-right 28px
+		
+	&__main-title 
+		font-weight 500
+		font-size 56px
+		line-height 1.68
+		text-align right
+		letter-spacing 0.03em
+		text-transform uppercase
+		color #000000
+		max-width 570px
+		width 100%
+		
+	&__content-text 
+		flex 1
+		font-size 16px
+		line-height 1.75
+		color #000000
+		max-width 370px
+		width 100%
+		padding-top 22px
+
+	&__main-description 
+		font-weight 600
+		font-size 16px
+		line-height 1.5
+		display flex
+		align-items center
+		justify-content flex-end
+		letter-spacing 0.05em
+		text-transform uppercase
+		color #000000
+		padding-bottom 20px
+		padding-top 40px
+		
+	&__button 
+		border 1px solid #EBEBEB
+		display inline-flex 
+		box-sizing border-box
+		border-radius 35px
+		font-weight 500
+		font-size 12px
+		line-height 12px
+		text-align center
+		color #000000
+		padding 8px 20px
+		&:hover 
+			background #F5F5F5
+	&__main-button
+		display flex 
+		justify-content flex-end
+		
+
+	&--reverse 
+		background #F5F5F5
+		
+		.b-about
+			&__content
+				flex-direction row-reverse  
+				
+			&__main-title
+				text-align left 
+				padding-left 30px
+				padding-right 40px
+				
+	@media (max-width 1024px)
+	
+		&__inner 
+			padding-top 80px
+			padding-bottom 80px
+		&__content 
+			flex-direction column
+		&__content-main
+			padding 0
+		&__main-title 
+			max-width none 
+			align-items center
+			text-align center
+			line-height 1.5
+			font-size 30px
+			padding 0
+			
+		&__content-text 
+			max-width none 
+			text-align center
+			align-items center
+			
+		&__main-description
+			padding-top 20px
+			
+		&__main-description 
+			justify-content center
+			
+		&__main-button 
+			justify-content center
+			
+		&--reverse 
+			.b-about
+				&__content 
+					flex-direction column
+					
+				&__main-title 
+					max-width none 
+					text-align center
+					align-items center
+					
+		&--button 
+			.b-about
+				&__main-title 
+					padding-bottom 22px
+					
+		
+	@media (max-width 768px)
+		&__content-text 
+			font-size 14px
+			padding-top 10px
+			
+		&__main-title 
+			font-size 24px
+			
+		&__main-description
+			padding-top 10px
+
+
+
+				
+	
+
+	
+	
+	

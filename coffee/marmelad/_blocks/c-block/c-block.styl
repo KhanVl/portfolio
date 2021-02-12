@@ -1,0 +1,229 @@
+.c-block
+	background-color #F8F8F8
+	
+	&--white
+		background-color #fff
+	
+	&__item 
+		display: flex 
+		
+		&:nth-child(2n)
+			.c-block
+				&__part
+					&--info 
+						order -1
+						justify-content flex-end
+		
+	&__part 
+		width 50%
+		position relative
+		display: flex 
+		align-items center
+		
+		&--image 
+			background-size cover
+			background-position 50%
+			background-repeat no-repeat
+			&:before 
+				content ''
+				display block
+				height 850px
+		
+		&--info 
+			padding: 80px 120px
+	
+	&__inner 
+		width 100%
+		max-width 625px
+	
+	&__info 
+		position: absolute;
+		width: 480px;
+		right 0
+		bottom 0
+		padding 50px 50px 80px
+		background: #C5E311;
+		font-weight: 600;
+		font-size: 16px;
+		line-height: 160%;
+		color #000
+		
+		&-header 
+			display: flex 
+			justify-content space-between 
+			flex-wrap wrap 
+			padding-bottom 57px
+		
+		&-title 
+			padding-top 9px
+			font-weight: 800;
+			font-size: 32px;
+			line-height: 130%;
+			padding-right 20px
+			
+	
+	@media screen and (max-width: 1366px) 
+		
+		&__info 
+			padding 20px
+			width 280px
+			font-size 13px
+			
+			&-header 
+				padding-bottom 30px
+			
+			&-title 
+				font-size 18px
+		
+		&__part 
+			&--info 
+				padding 40px
+				
+
+	@media screen and (max-width: 980px) 
+		
+		&__part 
+			&--info 
+				padding 20px
+	
+	@media screen and (max-width: 750px) 
+		&__item 
+			flex-direction column 
+		
+		&__part 
+			width 100%
+			
+			&--info 
+				order 0 !important
+				padding 40px 20px 60px
+			
+			&--image 
+				&:before 
+					height 70vw
+	
+	@media screen and (max-width: 480px) 
+		&__info 
+			width 100%
+			padding 10px
+			bottom -20px
+			
+			&-header 
+				padding-bottom 10px
+			
+			&-title 
+				font-size 16px
+				font-weight 700
+				padding-top 0
+.c-text 
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 160%;
+	
+	&__block 
+		padding-top 20px
+	
+	&__price 
+		font-weight: 700;
+		font-size: 24px;
+	
+	ul 
+		padding 0
+		margin 0 0 48px
+		list-style none
+		columns: 3;
+		
+		li 
+			margin-bottom 24px
+			font-size 14px
+			position relative
+			padding-left 40px
+			
+			&:before 
+				content ''
+				display block
+				width 24px
+				height 24px
+				position absolute
+				left 0
+				top 0
+				background  url(../img/yes.svg) 0 0 no-repeat
+				
+	.default-button
+		max-width none
+		display: inline-flex
+		width auto
+	
+	h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6
+		color: #000000;
+		margin: 24px 0
+	
+	p + ul 
+		margin-top 50px
+	
+	.default-title
+		text-align: left
+		
+
+	
+	@media screen and (max-width: 1366px) 
+		
+		&__block 
+			font-size 14px
+	
+	@media screen and (max-width: 980px) 
+		
+		ul 
+			columns 2
+			margin-bottom 24px
+			
+			li 
+				margin-bottom 14px
+
+
+.c-instruction
+	margin 0 -60px 0 -40px
+	display: flex 
+	flex-wrap wrap 
+	
+	&__item 
+		width 33.33%
+		padding 100px 0 0 40px
+	
+	&__image 
+		margin-bottom 46px
+		
+	@media screen and (max-width: 980px) 
+		margin: 0 0 0 -20px
+		
+		&__item 
+			padding-left 20px
+			padding-top 40px
+			line-height 1.2
+			font-size 12px
+			
+		&__image 
+			margin-bottom 10px
+			padding-right 30%
+			
+
+.c-activity
+	padding-bottom 60px
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 160%;
+	
+	&__item 
+		display: flex 
+		padding-top 42px
+		
+	&__part 
+		flex 1 
+		
+		&--first 
+			flex none 
+			width 37%
+			padding-right 7%
+						
+	&__title 
+		color: #AEAEAE;
+		margin-bottom 11px

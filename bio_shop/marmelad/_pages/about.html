@@ -1,0 +1,40 @@
+= yaml =
+pageTitle: about
+bodyClasses: about
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block beforeBlock %}
+{% endblock %}
+
+{% block main %}
+
+<div block="b-path"><a href="/static/">Главная</a> — О компании</div><!-- /b-path -->
+{% include 'b-topMenu.html' %}
+<div block="topSlider">
+	<div elem="inner" >
+		<div elem="slider">
+			<div elem="item" style="background: url(img/slider.jpg);">
+				<div elem="info">
+					<div elem="text">профессионализм и ответственность к своему делу</div><!-- <= text -->
+				</div><!-- <= info -->
+			</div><!-- <= item -->
+		</div><!-- <= slider -->
+	</div><!-- <= inner -->
+</div><!-- topSlider -->
+{% include 'aboutText.html' %}
+{% include 'b-directions.html' %}
+
+{% endblock %}
+
+{% block afterBlock %}
+{% endblock %}
