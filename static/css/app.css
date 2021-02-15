@@ -584,12 +584,18 @@ svg:not(:root) {
 .app-header {
   -ms-flex: none;
       flex: none;
+  background: #86b5bb;
+}
+
+.app-header__content {
+  padding: 35px 0;
 }
 
 html,
 body {
   margin: 0;
   padding: 0;
+  font-family: 'Rubik';
 }
 
 html {
@@ -625,6 +631,62 @@ html {
 .app__main {
   -ms-flex: 1 1;
       flex: 1 1;
+}
+
+.site-width {
+  max-width: 1310px;
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+a:hover {
+  text-decoration: none;
+  color: #414042;
+}
+
+.b-items {
+  background: #f2ccc1;
+  padding-top: 85px;
+}
+
+.b-items__item {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 50% 50%;
+  margin-bottom: 10px;
+}
+
+.b-items__item img {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.b-items__title {
+  text-align: center;
+  font-size: 36px;
+  color: #414042;
+  line-height: 1.2;
+  transition: 0.4s ease all;
+}
+
+.b-items__items {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  margin-left: -37px;
+}
+
+.b-items__block {
+  width: calc(48.44% - 37px);
+  margin-left: 37px;
+  margin-bottom: 45px;
+}
+
+.b-items .b-items__block:hover .b-items__title {
+  color: #fff;
 }
 
 .page-scroller {
@@ -708,5 +770,39 @@ html {
   to {
     -webkit-transform: rotate(360deg);
             transform: rotate(360deg);
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .b-items__block {
+    width: 100%;
+    margin-left: 0;
+    margin-bottom: 25px;
+  }
+
+  .b-items__items {
+    margin-left: 0;
+  }
+
+  .b-items__item img {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .app-header__content {
+    padding: 15px;
+  }
+
+  .app-header__logo a img {
+    height: 40px;
+  }
+
+  .b-items {
+    padding-top: 40px;
+  }
+
+  .b-items__title {
+    font-size: 24px;
   }
 }

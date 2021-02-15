@@ -1,0 +1,54 @@
+.b-items
+	background #F2CCC1
+	padding-top 85px
+	
+	&__item 
+		background-size cover
+		background-repeat no-repeat
+		background-position 50% 50%
+		margin-bottom 10px
+		img 
+			opacity 0 
+			visibility hidden
+			
+	&__title 
+		text-align center
+		font-size 36px 
+		color #414042
+		line-height 1.2
+		transition .4s ease all
+		
+		
+	&__items 
+		display flex
+		flex-wrap wrap 
+		margin-left -37px
+		
+	&__block 
+		width calc(48.44% - 37px)
+		margin-left 37px
+		margin-bottom 45px
+		
+	.b-items__block:hover .b-items__title
+		color #fff 
+		
+
+	@media screen and (max-width: 1280px)
+		&__block 
+			width 100%
+			margin-left 0
+			margin-bottom 25px
+			
+		&__items 
+			margin-left 0
+			
+		&__item 
+			img 
+				width 100%
+				
+	@media screen and (max-width: 768px)
+		padding-top 40px
+		
+		&__title 
+			font-size 24px
+			
