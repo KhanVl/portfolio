@@ -656,6 +656,23 @@ a:hover {
   background-repeat: no-repeat;
   background-position: 50% 50%;
   margin-bottom: 10px;
+  position: relative;
+  transition: 0.4s ease all;
+}
+
+.b-items__item:before {
+  content: '';
+  transition: 0.4s ease all;
+  position: absolute;
+  z-index: 2;
+  box-shadow: 0 5px 15px #000;
+  background-color: rgba(38,38,41,0.7);
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  opacity: 0;
+  visibility: hidden;
 }
 
 .b-items__item img {
@@ -683,10 +700,48 @@ a:hover {
   width: calc(48.44% - 37px);
   margin-left: 37px;
   margin-bottom: 45px;
+  position: relative;
+}
+
+.b-items__text {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  left: 20px;
+  bottom: 0;
+  font-size: 24px;
+  text-align: center;
+  opacity: 0;
+  transition: 0.4s ease all;
+  z-index: 2;
+  color: #fff;
+  -webkit-transform: scale(0.5);
+          transform: scale(0.5);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .b-items .b-items__block:hover .b-items__title {
   color: #fff;
+}
+
+.b-items .b-items__block:hover .b-items__text {
+  opacity: 1;
+  z-index: 2;
+  color: #fff;
+  -webkit-transform: scale(1);
+          transform: scale(1);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.b-items .b-items__block:hover .b-items__item {
+  transition: 0.4s ease all;
+}
+
+.b-items .b-items__block:hover .b-items__item:before {
+  visibility: visible;
+  opacity: 1;
 }
 
 .page-scroller {
