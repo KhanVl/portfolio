@@ -1,6 +1,23 @@
 .b-items
-	background #F2CCC1
+	background #ffd4c7
 	padding-top 85px
+	padding-bottom 100px
+	
+	&__heading 
+		font-size 64px
+		line-height 1.2
+		color #3D3D3D
+		position relative
+		margin-bottom 40px 
+		&:after 
+			content ''
+			position absolute
+			width 40%
+			height 5px
+			background #3D3D3D
+			top 50%
+			right 0
+			transform translateY(-50%)
 	
 	&__item 
 		background-size cover
@@ -9,19 +26,23 @@
 		margin-bottom 10px
 		position relative
 		transition .4s ease all
+		min-height 690px
+		border-radius 10px 
 		&:before 
 			content ''
 			transition .4s ease all
 			position absolute
 			z-index 2
 			box-shadow 0 5px 15px rgb(0 0 0 / 15%)
-			background-color rgba(38,38,41,0.7)
+			background-color rgba(255, 255, 255, 0.95)
 			top 0
 			right 0
 			left 0
 			bottom 0
 			opacity 0
 			visibility hidden
+			border-radius 10px 
+			
 			
 		img 
 			opacity 0 
@@ -30,14 +51,16 @@
 			
 	&__title 
 		text-align center
-		font-size 36px 
-		color #414042
-		line-height 1.2
-		transition .4s ease all
+		a 
+			font-size 36px 
+			color #414042
+			line-height 1.2
+			transition .4s ease all
 		
 		
 	&__items 
 		display flex
+		justify-content space-around
 		flex-wrap wrap 
 		margin-left -37px
 		
@@ -46,27 +69,37 @@
 		margin-left 37px
 		margin-bottom 45px
 		position relative
+		max-width 472px 
+		top 20px
+		&--second 
+			top 100px
 		
-	&__text 
+	&__links
 		position absolute
-		top 20px 
-		right 20px 
-		left 20px 
+		top 60px 
+		right 60px 
+		left 60px 
 		bottom 0
-		font-size 24px 
-		text-align center
+		font-size 27px 
 		opacity 0
 		transition .4s ease all
 		z-index 2
 		color #fff
 		transform scale(0.5)
 		overflow-y auto
-		
+		ul 
+			li 
+				a 
+					color #3d3d3d
+					&:hover 
+						color #3d3d3d
+						text-decoration underline
+			
 		
 	.b-items__block:hover .b-items__title
 		color #fff 
 		
-	.b-items__block:hover .b-items__text 
+	.b-items__block:hover .b-items__links 
 		opacity 1
 		z-index 2
 		color #fff
@@ -82,10 +115,15 @@
 		
 
 	@media screen and (max-width: 1280px)
+		&__heading 
+			font-size 54px
+
 		&__block 
 			width 100%
 			margin-left 0
 			margin-bottom 25px
+			&--second 
+				top 20px
 			
 		&__items 
 			margin-left 0
@@ -94,9 +132,24 @@
 			img 
 				width 100%
 				
+
+	@media screen and (max-width: 1024px)
+		&__heading 
+			font-size 40px
+		
+				
 	@media screen and (max-width: 768px)
 		padding-top 40px
 		
+		
 		&__title 
 			font-size 24px
+			
+		&__heading 
+			text-align center
+			&:after 
+				content none 
+				
+		&__item 
+			min-height 424px
 			
