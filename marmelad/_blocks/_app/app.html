@@ -49,55 +49,43 @@
 
         <title>{{ pageTitle }} - {{ app.package.name | capitalize }} v{{ app.package.version }} / {{ git.branch }}</title>
 
+        <link rel="stylesheet" href="{{ app.storage }}css/plugins.min.css">
         <link rel="stylesheet" href="{{ app.storage }}css/app.css">
 
         {% block inlineStyles %}{% endblock %}
 
     </head>
 
-    <body block="app" class="{{ bodyClasses }}">
+     <body block="app" class="{{ bodyClasses }}">
 
-		{{ inlineSvgSprite() }}
+        {{ inlineSvgSprite() }}
 
-        <!--[if lte IE 9]>
-            <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
-        <![endif]-->
 
         <div elem="wrapper">
 
-            {% if layout.header %}
             {% include 'app-header.html' %}
-            {% endif %}
 
             <div elem="content">
+
+                {% block beforeMain %}{% endblock %}
 
                 <main elem="main">
                     {% block main %}{% endblock %}
                 </main><!-- e:main -->
 
-                {% if layout.left %}
-                <aside elem="aside" mods="left">
-                    {% block asideLeft %}{% endblock %}
-                </aside><!-- e:aside m:left -->
-                {% endif %}
-
-                {% if layout.right %}
-                <aside elem="aside" mods="right">
-                    {% block asideRight %}{% endblock %}
-                </aside><!-- e:aside m:right -->
-                {% endif %}
+                {% block afterMain %}{% endblock %}
 
             </div><!-- b:m-content -->
-
-            {% if layout.footer %}
+            
             {% include 'app-footer.html' %}
-            {% endif %}
 
         </div><!-- b:wrapper -->
 
         {% include 'page-scroller.html' %}
 
+
         <script src="{{ app.storage }}js/vendors/jquery-3.4.1.min.js"></script>
+        <script src="{{ app.storage }}js/plugins.min.js"></script>
         <script src="{{ app.storage }}js/app.js"></script>
 
     </body><!-- b:w-page -->

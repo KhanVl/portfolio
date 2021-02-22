@@ -3,12 +3,29 @@
 	background #86B5BB
 	
 	&__content 
-		padding 35px 0 
+		padding 35px 0
+		display flex
+		align-items center
 		
-
-
-
-
+	&__logo 
+		margin-right 50px
+		 
+		
+	h1 
+		color #fff 
+		font-size 28px
+		
+		span 
+			color #fff !important
+			
+	@media screen and (max-width: 1024px)
+		&__content 
+			flex-direction column
+			
+		&__logo
+			margin-bottom 10px
+			margin-right 0
+			
 
 
 	@media screen and (max-width: 768px)
@@ -19,5 +36,13 @@
 			a 
 				img 
 					height 40px
-		
+					
+		h1 
+			font-size 17px
+			
+	@media screen and (max-width: 480px)
+		h1 
+			max-width 265px
+			text-align center
+			
 
