@@ -778,17 +778,11 @@ ul {
   -webkit-overflow-scrolling: touch;
 }
 
-.b-items__links ul li {
-  display: -ms-flexbox;
-  display: flex;
-  -ms-flex-direction: column;
-      flex-direction: column;
-}
-
 .b-items__links ul li a {
   color: #3d3d3d;
   position: relative;
-  display: block;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
 }
 
 .b-items__links ul li a:hover {
