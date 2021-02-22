@@ -779,7 +779,10 @@ ul {
 }
 
 .b-items__links ul li {
-  display: block;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-direction: column;
+      flex-direction: column;
 }
 
 .b-items__links ul li a {
