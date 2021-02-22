@@ -778,6 +778,10 @@ ul {
   -webkit-overflow-scrolling: touch;
 }
 
+.b-items__links ul li {
+  display: block;
+}
+
 .b-items__links ul li a {
   color: #3d3d3d;
   position: relative;
