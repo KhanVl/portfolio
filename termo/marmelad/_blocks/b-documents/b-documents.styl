@@ -1,0 +1,73 @@
+.b-documents
+	flex none
+	padding-top 80px
+	padding-bottom 80px
+	background-color #F9F9F9
+	
+	&__title
+		text-align center
+		color #6153FF
+		span 
+			color #C8A76C
+			
+	&__items 
+		display flex
+		align-items center
+		margin-left -30px
+		flex-wrap wrap 
+		
+	&__item 
+		display flex
+		align-items center
+		width calc(33.33% - 30px)
+		margin-left 30px
+		
+	&__circle 
+		display flex
+		align-items center
+		justify-content center
+		background-color #C8A76C
+		border-radius 50%
+		min-width 80px
+		height 80px
+		filter: drop-shadow(0px 0px 25px rgba(200, 167, 108, 0.47));
+		
+	&__text
+		max-width 315px
+		font-weight: 400;
+		font-size: 15px;
+		line-height: 24px;
+		color: #737373;
+		padding-left 15px
+		
+
+	@media screen and (max-width: 1024px)
+		padding 60px 0 
+		&__item 
+			width calc(48.88% - 30px)
+			margin-bottom 30px
+			
+		&__items 
+			justify-content center
+
+			
+		&__text 
+			max-width 100%
+			
+	@media screen and (max-width: 768px)
+		&__item 
+			width 100% 
+			margin-left 0
+			
+		&__items 
+			margin-left 0
+			
+		&__title 
+			margin-bottom 50px
+			
+	@media screen and (max-width: 480px)
+		padding 30px 0 
+		&__text 
+			font-size 12px
+			line-height 1.5
+			padding-left 10px

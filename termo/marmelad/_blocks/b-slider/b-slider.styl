@@ -1,0 +1,153 @@
+.b-slider
+	overflow hidden 
+	margin 80px 0 
+	
+	&__container 
+		margin-right -440px
+	
+	&__items 
+		display flex
+		align-items center
+	
+
+	&__item 
+		background #F9F9F9
+		border-radius 5px
+		padding 30px 
+		justify-content flex-end 
+		flex-direction column
+		
+		
+		&-title 
+			font-size 18px
+			line-height 27px
+			font-weight 500
+			color #342481
+			padding-bottom 18px
+			
+		&-text 
+			font-size 15px
+			line-height 15px
+			color #737373 
+			
+	&__block 
+		position relative 
+		&:before 
+			content ''
+			position absolute
+			width 454px
+			height 1px
+			background #C4C4C4
+			top 50%
+			transform translateY(-50%)
+			right 32px 
+	&__img 
+		text-align center
+		height 284px
+		display flex
+		align-items center
+		justify-content center
+		img 
+			width auto !important
+			
+
+	.owl-prev 
+		transform rotate(180deg) translate(-40%, -10%)
+		left 44.4%
+	
+		
+	.owl-next 
+		right 25.4%
+		
+
+	.owl-next,
+	.owl-prev 
+		position absolute
+		outline none 
+		top -78px
+		transition .4s ease all
+		svg 
+			path 
+				fill #C4C4C4
+				transition .4s ease all
+				
+		&:hover,
+		&:active 
+			svg 
+				path 
+					fill #C8A76C
+					
+	.owl-dots 
+		position absolute
+		left 50%
+		transform translateX(-50%)
+		bottom -66px
+					
+	.owl-dot 
+		width 8px
+		height 8px
+		border-radius 50% 
+		background #C4C4C4 !important
+		outline none 
+		margin-right 10px
+		transition .4s ease all
+		&:last-child 
+			margin-right 0
+		
+		&:hover, 
+		&:active,
+		&.active 
+			background #C8A76C !important
+			
+
+	@media screen and (max-width: 1280px)
+		margin 60px 0 
+
+		&__block 
+			&:before 
+				content none 
+				
+		.owl-prev 
+			left 45%
+			
+		.owl-next
+			right 45%
+			
+	@media screen and (max-width: 768px)
+	
+		margin 40px 0 
+	
+		.owl-prev, 
+		.owl-next
+			top -54px
+
+		.owl-prev
+			left 0
+			
+		.owl-next 
+			left 20% 
+		
+
+		&__title 
+			text-align right !important
+			
+		&__item 
+			&-title 
+				font-size 15px
+				line-height 1.4
+				padding-bottom 10px
+				
+			&-text 
+				font-size 14px
+				line-height 1.3
+			
+
+	@media screen and (max-width: 480px) 
+		&__container 
+			margin-right 0	
+			
+
+		.owl-prev, 
+		.owl-next
+			top -38px
+

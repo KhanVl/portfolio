@@ -1,0 +1,308 @@
+.app-header
+	flex none 
+	position fixed
+	left 0
+	right 0
+	z-index 100
+	transition .4s ease all
+	
+	&__content 
+		padding 40px 0 
+		display flex
+		align-items center
+		justify-content space-between
+		position relative
+		transition .4s ease all
+		
+	&__logo 
+		margin-right 42px
+		img 
+			width 100%
+		
+	&__lists 
+		flex 1 
+		padding-right 70px
+		
+	&__list 
+		display flex
+		align-items center
+		li 
+			flex 1 0 auto 
+			a 
+				font-size 13px
+				padding 25px 0 
+				line-height 16px
+				color #fff 
+				font-weight 500
+				position relative
+				transition .4s ease all
+				&:before 
+					content ''
+					position absolute
+					width 0
+					height 1px
+					background #C8A76C
+					border-radius 37px 
+					bottom 22px 
+					opacity 0 
+					visibility hidden
+					transition .4s ease all
+					
+				&:hover,
+				&.is-opened
+					color #C8A76C
+					
+					&:before 
+						opacity 1 
+						width 100%
+						visibility visible
+						
+	&__phone 
+		padding-right 22px
+		a 
+			font-size 14px
+			line-height 14px
+			font-weight 500
+			color #fff 
+			transition .4s ease all
+			&:hover 
+					color #C8A76C
+					
+	&__button 
+		.btn-1 
+			font-size 13px
+			line-height 13px
+			font-weight 500
+			padding 10px 30px 
+			min-width 174px
+			
+	&__block 
+		display flex
+		align-items center
+		
+	&__open 
+		opacity 0 
+		visibility hidden 
+		
+
+	&.is-fixed 
+		background: linear-gradient(262.47deg, #767AFF -0.44%, #00036A 100%), linear-gradient(262.34deg, #E9D0A2 0%, #C8A76C 100.14%);
+		box-shadow 0 0 13px rgba(#0D5195,0.9)
+		
+		&:before 
+			opacity 0
+			left 0
+		
+		.app-header
+			&__content 
+				padding-top 20px
+				padding-bottom 20px
+				
+
+
+			
+			
+	@media screen and (max-width: 1280px)
+		&__logo 
+			margin-right 20px
+			
+		&__list 
+			li 
+				a 
+					font-size 12px
+					
+		&__block 
+			flex-direction column
+			align-items flex-end
+			
+		&__phone
+			padding-bottom 5px
+			padding-right 0
+			
+		&__lists 
+			padding-right 20px
+			
+	@media screen and (max-width: 1024px)
+		&__lists 
+			display none
+			
+		&__logo 
+			margin-right 0
+			
+		&__open 
+			opacity 1 
+			visibility visible 
+			width 65px
+			height 48px
+			z-index 1
+			padding 16px 10px 
+			transition .4s ease all
+			
+			&-in 
+				width 45px
+				&:before 
+					content ''
+					display block
+					height 3px
+					background #fff
+					transition .4s ease all
+					margin-bottom 10px
+					
+				&:after 
+					content ''
+					display block
+					height 3px
+					background #fff
+					transition .4s ease all
+					
+				&:hover 
+					&:after 
+						transform translate(15px)
+						
+	@media screen and (max-width: 768px)
+		&__block 
+			display none
+			
+		&__open 
+			width auto
+			height auto
+			
+
+	@media screen and (max-width: 480px)
+		&__logo 
+			img 
+				width 80%
+			
+					
+			
+			
+.b-fixed 
+	position fixed 
+	left 0
+	top 0
+	right 0
+	bottom 0
+	z-index 100
+	visibility hidden
+	opacity 0
+	overflow hidden
+	transition .4s ease all
+			
+		
+	&.is-opened 
+		opacity 1
+		visibility visible 
+		
+	
+	&__content 
+		position absolute 
+		left 0 
+		top 0 
+		right 0 
+		bottom 0 
+		overflow-y auto
+		padding-top 90px
+		padding-bottom 8vh
+		
+		
+	&__shadow 
+		position absolute
+		left 0
+		top 0
+		bottom 0
+		right 0
+		background: rgba(0, 0, 0, 0.5);
+		z-index -1
+		backdrop-filter: blur(4 px)
+		
+	&__close 
+		position absolute 
+		left 53%
+		transform translateX(-50%)
+		top 40px
+		width 60px
+		height 60px 
+		display flex 
+		align-items center 
+		justify-content center 
+		z-index 2
+		transition .4s ease all
+		
+		.svg-icon 
+			fill #C4C4C4
+			width 34px
+			height 34px
+			
+		&:hover 
+			.svg-icon
+				fill #C8A76C
+			
+
+		
+	&__list 
+		margin-bottom 4vh
+		&-menu 
+			margin 0
+			li 
+				transition .4s ease all
+				border-top 1px solid #909090
+
+
+				a 
+					padding 2vh 0 
+					display flex
+					font-size 3vh
+					line-height 1.2
+					color #ffffff 
+					font-weight 300
+					transition .4s ease all
+					
+						
+					.svg-icon
+						transition .4s ease all
+						width 158px
+						min-width 158px
+						margin-left 10px
+						fill #838688
+					
+					&:hover 
+						text-decoration none
+						background: #C8A76C;
+						
+	&__block 
+		display flex
+		align-items center
+		justify-content space-between
+		
+	&__phone 
+		padding-right 22px
+		a 
+			font-size 3.2vh
+			line-height 1.2
+			color #fff 
+			transition .4s ease all
+			&:hover 
+					color #C8A76C
+	
+	&__button 
+		.btn-1 
+			font-size 3vh
+			padding-left 30px
+			padding-right 30px
+						
+
+	@media screen and (max-width: 768px)
+		&__close 
+			transform translate(-10px , -6px)
+			left auto
+			right 7px
+			top 20px
+
+	@media screen and (max-width: 480px)
+		&__block 
+			flex-direction column
+			align-items center
+			text-align center
+		
+		&__phone 
+			padding 0 0 30px

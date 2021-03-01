@@ -1,0 +1,91 @@
+
+.b-contacts 
+	position relative 
+	z-index 1 
+	margin-top 80px 
+	overflow hidden
+	
+
+	&__in 
+		padding-bottom 57px
+		max-width 450px
+		display flex 
+		flex-direction column 
+		align-items flex-start 
+	
+	&__title 
+		margin-bottom 57px
+		font-weight: bold;
+		font-size: 30px;
+		line-height: 1
+		color: #6153FF;
+		
+	&__address 
+		font-size: 20px;
+		line-height: 150%;
+		color: #6153FF;
+		margin-bottom 30px
+	
+	&__phone 
+		display inline-flex 
+		align-items center 
+		margin-bottom 15px
+		font-size: 20px;
+		line-height: 100%;
+		color: #6153FF;
+
+		
+		.svg-icon 
+			width 24px
+			height 24px 
+			min-width 24px
+			fill #C8A76C
+			margin-right 18px
+	
+	&__text 
+		margin 15px 0 20px 
+		font-size: 15px;
+		line-height: 150%;
+		color: #737373;
+		
+	&__mail 
+		margin-bottom 30px 
+		display inline-block 
+		font-size: 15px;
+		line-height: 100%;
+		color: #342481;
+	
+	&__map 
+		position absolute 
+		left 50% 
+		top 0 
+		right 0 
+		bottom 0
+		margin-left -105px
+		overflow hidden
+	
+	&__button 
+		width 100% 
+		max-width 350px
+	
+	@media screen and (max-width: 1180px) 
+		&__map 
+			margin-left 0
+	
+	@media screen and (max-width: 1024px) 
+		&__map 
+			position static 
+			margin 0 -15px
+			height 45vw
+		
+		&__in 
+			max-width 100%
+			padding-bottom 30px
+			
+		&__title 
+			margin-bottom 30px 
+			font-size 24px 
+		
+		&__address 
+			font-size 18px
+			

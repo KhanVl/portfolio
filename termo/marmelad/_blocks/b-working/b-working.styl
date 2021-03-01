@@ -1,0 +1,130 @@
+.b-working
+	flex none 
+	margin 80px 0 
+	overflow hidden
+	
+	&__container
+		display flex
+		align-items center
+		justify-content space-between
+		
+	&__map 
+		width 645px
+		height 334px
+		box-shadow: 0px 24px 29px -5px rgba(0, 0, 0, 0.03);
+		border-radius: 5px;
+		
+	&__title 
+		margin-bottom 5px
+		
+	&__subtitle 
+		font-weight: 400;
+		font-size: 17px;
+		line-height: 25px;
+		color: #737373;
+		padding-bottom 28px
+		
+	&__text 
+		max-width 625px
+		width 100%
+		font-weight: 400;
+		font-size: 15px;
+		line-height: 22px;
+		color: #000000;
+		padding-bottom 47px
+		
+	&__block 
+		display flex
+		align-items center
+		
+			
+	&__subtext 
+		max-width 220px
+		width 100%
+		font-weight: 500;
+		font-size: 13px;
+		line-height: 19px
+		color: #737373;
+		padding-left 18px
+		
+	&__content 
+		max-width 610px 
+		margin-right 35px
+		
+	&__button 
+		.btn-1 
+			min-width 392px
+			
+
+	@media screen and (max-width: 1280px)
+		&__block 
+			flex-direction column
+			align-items flex-start
+			
+		&__button 
+			margin-bottom 20px
+			
+		&__subtext 
+			max-width 100%
+			width 100%
+			padding-left 0
+			
+	@media screen and (max-width: 1024px)
+		margin 60px 0 
+
+		&__container 
+			flex-direction column
+			align-items flex-start
+			
+		&__content 
+			max-width 100% 
+			width 100%
+			margin-right 0
+			margin-bottom 20px
+			
+		&__title 
+			margin-bottom 10px
+			
+		&__subtitle 
+			font-size 15px
+			line-height 1.2 
+			padding-bottom 15px
+			
+		&__text 
+			max-width 100% 
+			font-size 14px
+			line-height 1.4
+			padding-bottom 30px
+			
+		&__button 
+			margin-bottom 15px
+			
+
+		&__map 
+			width 100%
+			height 70vw 
+			max-height 320px
+			
+	@media screen and (max-width: 768px) 
+		margin 40px 0 
+			
+	@media screen and (max-width: 480px)
+		&__button 
+			.btn-1
+				min-width 196px 
+				
+		&__subtitle,
+		&__subtext,
+		&__text 
+			text-align center
+			
+		&__block 
+			align-items center
+				
+
+				
+			
+
+		
+	
+			

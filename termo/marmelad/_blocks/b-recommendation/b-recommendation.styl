@@ -1,0 +1,160 @@
+.b-recommendation
+	background: linear-gradient(262.47deg, #767AFF -0.44%, #00036A 100%), linear-gradient(0deg, rgba(10, 7, 27, 0.71), rgba(10, 7, 27, 0.71));
+	padding 80px 0 118px 
+	position relative
+	
+	&__content 
+		position relative
+		
+	&__info 
+		display flex
+		align-items center
+		justify-content center
+		margin-bottom 20px
+		text-align center
+		&-text 
+			color #fff 
+			padding-left 10px 
+			
+		&-title 
+			color #C8A76C
+		
+	&__text 
+		padding-bottom 60px 
+		font-size 17px
+		line-height 25px
+		color #fff 
+		text-align center
+
+	&__items 
+		display flex
+		align-items center
+		position relative
+		&:after 
+			content ''
+			position absolute
+			width 454px
+			height 1px 
+			background #5255D2
+			top 0
+			left 50%
+			transform translateX(-50%)
+		
+	&__item 
+		display flex 
+		align-items center
+		justify-content center 
+		text-align center
+		width 190px
+		height 95px
+		background #FFFFFF
+		border 1px solid #E8E8E8
+		box-sizing border-box
+		box-shadow 0px 15px 33px -15px rgba(0, 0, 0, 0.07)
+		border-radius 5px
+		pointer-events none 
+		img 
+			width auto !important
+			
+	.owl-stage 
+		padding-top 40px
+		
+	.owl-prev 
+		transform rotate(180deg) translateY(-10%)
+		left 396px
+	
+		
+	.owl-next 
+		right 396px
+		transform translateY(1px)
+		
+
+	.owl-next,
+	.owl-prev 
+		position absolute
+		outline none 
+		top -12px
+		transition .4s ease all
+		svg 
+			path 
+				fill #5255D2
+				transition .4s ease all
+				
+		&:hover,
+		&:active,
+		&.active 
+			svg 
+				path 
+					fill #FFFFFF
+					
+
+	.owl-dots 
+		position absolute
+		left 50%
+		transform translateX(-50%)
+		bottom -40px
+					
+	.owl-dot 
+		width 8px
+		height 8px
+		border-radius 50% 
+		background #5255D2 !important
+		outline none 
+		margin-right 10px
+		transition .4s ease all
+		&:last-child 
+			margin-right 0
+			
+		&:hover, 
+		&.active 
+			background #FFF !important
+			
+
+
+	@media screen and (max-width: 1280px)
+		.owl-nav 
+			display none
+			
+		&__info 
+			flex-direction column
+
+	@media screen and (max-width: 768px)
+		padding 50px 0 50px
+
+		&__items 
+			&:after  
+				content none 
+				
+		&__text 
+			font-size 16px
+			line-height 1.3
+			text-align center
+			padding-bottom 40px
+			
+		.owl-dots 
+			display none
+			
+		.owl-nav 
+			display flex  
+					
+
+		.owl-next,
+		.owl-prev
+			svg 
+				path 
+					fill #fff 
+		.owl-prev 
+			left 40%
+			bottom auto 
+			
+		.owl-next
+			right 40%
+			bottom auto 
+			
+	@media screen and (max-width: 480px)
+		&__text 
+			font-size 14px
+		
+			
+
+

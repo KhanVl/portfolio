@@ -1,0 +1,136 @@
+html,
+body
+  margin 0
+  padding 0
+  font-family 'Montserrat', sans-serif
+
+html
+  min-height 100%
+  min-height 100vh
+  
+
+.app
+  display flex
+  flex-direction column
+  height 100%
+  height 100vh
+
+  &__wrapper
+    display flex
+    flex-direction column
+    height 100%
+    height 100vh
+
+  &__content
+    display flex
+    flex 1 0 auto
+
+  &__main
+    flex 1
+    
+  img 
+    max-width 100%
+    
+
+.site-width 
+  max-width 1320px 
+  width 100%
+  margin 0 auto 
+  padding-left 15px
+  padding-right 15px
+  
+ul
+  list-style none 
+  margin 0
+  padding 0
+
+a 
+  &:hover 
+    text-decoration none
+
+
+.btn-1 
+  background #C8A76C
+  box-shadow 0px 0px 25px rgba(200, 167, 108, 0.47)
+  border-radius 5px
+  display inline-flex
+  align-items center
+  justify-content center
+  text-align center 
+  font-weight 500
+  font-size 17px
+  line-height 17px
+  color #ffffff 
+  padding 20px 30px 
+  outline none 
+  border none 
+  transition .4s ease all
+  min-width 196px
+  
+  &:hover 
+    background #BB9D68
+    
+  @media screen and (max-width: 1024px)
+    font-size 12px
+    line-height 1.2
+    padding 15px 10px 
+    
+    
+
+.site-title
+  font-size 30px
+  line-height 100%
+  font-weight bold
+  color #6153FF
+  margin 0
+  padding 0
+  margin-bottom 50px
+  span 
+    color #C8A76C
+    font-size 30px
+    line-height 100%
+    font-weight bold
+    margin 0
+    
+  @media screen and (max-width: 768px)  
+    font-size 22px
+    margin-bottom 30px
+    span 
+      font-size 24px
+      
+  @media screen and (max-width: 480px)
+    font-size 20px
+    line-height 1.2
+    text-align center
+    margin-bottom 15px
+    span 
+      font-size 18px
+    
+
+
+.b-line
+  position absolute
+  left 50%
+  top 0
+  bottom 0 
+  transform translateX(-50%)
+  border-left 1px solid rgba(255, 255, 255, 0.12)
+  border-right 1px solid rgba(255, 255, 255, 0.12)
+  width 1290px
+  z-index 0
+  &:before 
+    content ''
+    position absolute
+    width 0.5px
+    height 100%
+    background rgba(255, 255, 255, 0.12)
+    left 50%
+    transform translateX(-50%)
+  
+  @media screen and (max-width: 1290px) 
+    width auto 
+    transform none 
+    left 15px 
+    right 15px
+  
+  

@@ -1,0 +1,156 @@
+.app-footer
+	flex none 
+	overflow hidden
+	background #FAFAFA
+	
+	&__top 
+		padding 42px 0
+		&-content 
+			display flex
+			align-items center
+			justify-content space-between
+			
+		
+	&__bottom 
+		background #F4F4F4
+		padding 26px 0 
+		
+	&__logo 
+		margin-right 42px
+		img 
+			width 100%
+		
+	&__lists 
+		flex 1 
+		padding-right 70px
+
+	&__list 
+		display flex
+		align-items center
+		li 
+			flex 1 0 auto 
+			a 
+				font-size 13px
+				padding 25px 0 
+				line-height 16px
+				color #9C98AD
+				position relative
+				transition .4s ease all
+				&:before 
+					content ''
+					position absolute
+					width 0
+					height 1px
+					background #342481
+					border-radius 37px
+					bottom 22px
+					transition .4s ease all
+					opacity 0 
+					visibility hidden
+					
+				&:hover 
+					color #342481 
+					&:before 
+						opacity 1 
+						visibility visible
+						width 100%
+					
+		
+	&__block 
+		display flex
+		align-items center
+		
+	&__phone 
+		padding-right 22px
+		a 
+			font-size 14px
+			line-height 14px
+			color #342481
+			font-weight 500
+			transition .4s ease all
+			&:hover 
+				color #9C98AD
+				
+	&__button 
+		.btn-1 
+			font-size 13px
+			line-height 13px
+			font-weight 500
+			padding 10px 30px 
+			min-width 174px
+		
+	&__copyright 
+		display flex
+		align-items center
+		justify-content center
+		font-size 13px
+		line-height 19px
+		color #A2A2A2
+		font-weight 500
+		a 
+			font-size 13px
+			line-height 19px
+			color #A2A2A2
+			font-weight 500
+			padding-left 30px
+			&:hover 
+				color #A2A2A2 
+				text-decoration underline
+				
+	@media screen and (max-width: 1280px)
+		&__block 
+			flex-direction column
+			align-items flex-end
+			
+			
+		&__logo 
+			margin-right 20px
+			
+		&__phone
+			padding-bottom 5px
+			padding-right 0
+			
+		&__lists 
+			padding-right 20px
+			
+		&__list 
+			li 
+				a 
+					font-size 12px
+					
+	@media screen and (max-width: 1024px)
+		&__top 
+			padding 22px 0
+
+		&__lists 
+			display none
+			
+		&__logo
+			margin-right 0
+			
+		&__copyright
+			font-size 12px
+			a 
+				font-size 12px
+			
+
+	@media screen and (max-width: 480px)
+		&__top-content 
+			flex-direction column
+			
+		&__block 
+			align-items center
+		
+		&__logo 
+			margin-bottom 20px
+			
+		&__copyright
+			flex-direction column
+			a 
+				padding-left 0
+				padding-top 10px
+
+
+				
+
+		
