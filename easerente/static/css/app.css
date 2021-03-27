@@ -1001,16 +1001,38 @@ button {
   background: linear-gradient(90deg, #a568dd, #468ce4);
   padding: 8px 30px;
   border-radius: 50px;
-  transition: 0.4s ease all;
   border: none;
   outline: none;
   min-width: 180px;
+  transition: 0.4s ease all;
+  position: relative;
+  z-index: 1;
 }
 
 .btn-1:hover {
   text-decoration: none;
   color: #fff;
+  transition: 0.4s ease all;
+}
+
+.btn-1:hover:before {
+  opacity: 1;
+  visibility: visible;
+}
+
+.btn-1:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  opacity: 0;
   background: linear-gradient(270deg, #a568dd, #468ce4);
+  visibility: hidden;
+  transition: 0.4s ease all;
+  z-index: -1;
+  border-radius: 50px;
 }
 
 .remodal[data-remodal-id="popup"] {
