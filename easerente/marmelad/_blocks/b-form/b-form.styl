@@ -1,0 +1,132 @@
+.b-form
+	margin 60px 0 
+	
+	&__content 
+		max-width 750px 
+		width 100%
+		margin 0 auto 
+		padding-left 15px
+		padding-right 15px
+
+	&__title 
+		font-size 21px
+		font-weight 500
+		line-height 1.3
+		padding-bottom 35px
+		padding-left 100px
+
+	&__button 
+		padding 5px 50px
+		&--forget 
+			padding 15px 10px 
+			margin-left 20px
+			color #000000
+			&:hover 
+				text-decoration none
+				color #000000 
+		
+	&__password,
+	&__mail 
+		display flex
+		align-items center
+		
+		input 
+			border 1px solid #232323
+			margin-left 30px
+			padding 5px 10px 
+			border-radius 5px 
+			outline none 
+			width 100%
+			
+	&__note 
+		font-size 18px
+		font-weight 400
+		line-height 1.3
+		width 10%
+		text-align center
+		
+
+	&__mail 
+		margin-bottom 25px
+		
+	&__info 
+		padding-left 100px
+		
+	&__buttons 
+		margin-top 40px
+		margin-bottom 20px
+	
+		
+	&__checkbox 
+		display inline-flex
+		align-items center
+		margin-bottom 30px
+		
+		span 
+			margin-left 10px
+			font-weight 300
+			font-size 14px
+			
+	&__social 
+		color #000000
+		display block
+		&:hover 
+			color #000000
+			text-decoration none
+			
+	&__checkbox 
+		padding 0 24px
+		
+
+
+
+	@media screen and (max-width: 768px) 
+		margin 40px 0 
+
+		&__mail,
+		&__password 
+			flex-direction column
+			justify-content center
+			text-align center
+			
+			input 
+				margin-left 0
+				max-width 480px 
+
+		&__note 
+			padding-bottom 15px
+			width 100%
+			
+		&__buttons 
+			margin 25px 0 5px 0 
+			flex-direction column
+			display flex
+			
+		&__button 
+			max-width 480px 
+			margin 0 auto 
+			
+		&__title 
+			padding-left 0
+			text-align center
+		
+		&__info 
+			padding-left 0
+			text-align center
+			
+		&__checkbox 
+			margin-bottom 15px
+			
+.b-check
+	flex 1 0 auto 
+	text-align center
+	align-items center 
+	display flex
+	justify-content center
+	height 38px
+	font-weight 300
+	font-size 14px
+	line-height 22px
+	color #161E1E
+	transition .4s ease all
+	z-index 1

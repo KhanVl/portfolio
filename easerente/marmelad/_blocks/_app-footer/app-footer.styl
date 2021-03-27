@@ -1,0 +1,92 @@
+.app-footer
+	flex none 
+	background #F4F9FC
+	padding 40px 0 20px 
+	
+	&__info
+		display flex
+	
+	&__list
+		display flex
+		flex 1 
+
+	&__menu 
+		li
+			padding-bottom 5px
+			a 
+				color #444444
+				font-size 16px
+				transition .3s ease all
+				&:hover 
+					color #44A2F8
+					text-decoration none
+					
+	&__menu + &__menu 
+		margin-left 120px
+		
+	&__block 
+		margin-left 60px
+		a 
+			display block
+			color #444444
+			font-size 16px
+			transition .3s ease all
+			&:hover 
+				color #44A2F8
+				text-decoration none
+				
+	&__select 
+		select 
+			border none
+			background none
+			border-bottom 1px solid #444444
+			outline none 
+			cursor pointer
+			padding-bottom 5px
+			
+			
+	&__copyright 
+		padding-top 60px
+		color #444444
+		
+	&__container 
+		display flex
+		align-items center
+		justify-content space-between
+		
+	@media screen and (max-width: 1024px) 
+		&__menu + &__menu 
+			margin-left 60px
+			
+		&__block 
+			margin-left 40px
+			
+		&__copyright
+			padding-top 30px
+			
+	@media screen and (max-width: 768px) 
+			
+		&__block 
+			margin-left 0
+			margin-top 15px
+			text-align center
+			
+			
+		&__list 
+			justify-content center
+			flex-direction column
+			align-items center
+			
+		&__copyright
+			text-align center
+			padding-top 20px
+			padding-right 50px
+
+		&__menu + &__menu 
+			margin-left 0
+			margin-top 15px
+			
+		&__menu 
+			width 100%
+			text-align center
+			
