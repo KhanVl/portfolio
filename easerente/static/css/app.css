@@ -811,8 +811,7 @@ svg:not(:root) {
   right: 0;
   background: rgba(0,0,0,0.5);
   z-index: -1;
-  -webkit-backdrop-filter: blur(4px);
-          backdrop-filter: blur(4px);
+  opacity: 1;
 }
 
 .b-fixed__close {
@@ -1214,10 +1213,6 @@ button {
   text-decoration: none;
 }
 
-.b-form__checkbox {
-  padding: 0 24px;
-}
-
 .b-check {
   -ms-flex: 1 0 auto;
       flex: 1 0 auto;
@@ -1444,6 +1439,10 @@ button {
   .app-header__header {
     display: none;
   }
+
+  .app {
+    padding-top: 80px;
+  }
 }
 
 @media screen and (max-width: 768px) {
@@ -1511,9 +1510,8 @@ button {
   .b-form__password {
     -ms-flex-direction: column;
         flex-direction: column;
-    -ms-flex-pack: center;
-        justify-content: center;
-    text-align: center;
+    -ms-flex-align: start;
+        align-items: flex-start;
   }
 
   .b-form__mail input,
@@ -1525,6 +1523,7 @@ button {
   .b-form__note {
     padding-bottom: 15px;
     width: 100%;
+    text-align: left;
   }
 
   .b-form__buttons {
@@ -1536,18 +1535,17 @@ button {
   }
 
   .b-form__button {
-    max-width: 480px;
-    margin: 0 auto;
+    max-width: 200px;
   }
 
   .b-form__title {
     padding-left: 0;
-    text-align: center;
+    text-align: left;
   }
 
   .b-form__info {
     padding-left: 0;
-    text-align: center;
+    text-align: left;
   }
 
   .b-form__checkbox {

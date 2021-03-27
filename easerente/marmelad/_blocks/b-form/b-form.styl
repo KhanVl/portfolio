@@ -74,11 +74,6 @@
 			color #000000
 			text-decoration none
 			
-	&__checkbox 
-		padding 0 24px
-		
-
-
 
 	@media screen and (max-width: 768px) 
 		margin 40px 0 
@@ -86,8 +81,7 @@
 		&__mail,
 		&__password 
 			flex-direction column
-			justify-content center
-			text-align center
+			align-items flex-start 
 			
 			input 
 				margin-left 0
@@ -96,6 +90,7 @@
 		&__note 
 			padding-bottom 15px
 			width 100%
+			text-align left
 			
 		&__buttons 
 			margin 25px 0 5px 0 
@@ -103,16 +98,15 @@
 			display flex
 			
 		&__button 
-			max-width 480px 
-			margin 0 auto 
+			max-width 200px 
 			
 		&__title 
 			padding-left 0
-			text-align center
+			text-align left
 		
 		&__info 
 			padding-left 0
-			text-align center
+			text-align left
 			
 		&__checkbox 
 			margin-bottom 15px
