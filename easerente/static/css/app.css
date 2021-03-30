@@ -1230,9 +1230,9 @@ button {
   right: 0;
   left: 0;
   bottom: 0;
-  background: linear-gradient(262.47deg, #767aff -0.44%, #00036a 100%), linear-gradient(262.34deg, #e9d0a2 0%, #c8a76c 100.14%);
+  background: linear-gradient(to right, #1f1c38 1%, rgba(16,96,166,0) 100%);
   z-index: -1;
-  opacity: 0.2;
+  opacity: 70%;
 }
 
 .b-banner__content {
@@ -1506,6 +1506,63 @@ button {
   margin-left: 120px;
 }
 
+.b-message__content {
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.b-message__list li a {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: center;
+      align-items: center;
+  -ms-flex-pack: justify;
+      justify-content: space-between;
+}
+
+.b-message__list-tab {
+  padding-bottom: 10px;
+}
+
+.b-message__tab-in:hover {
+  background: #f4f9fb;
+}
+
+.b-message__forward .svg-icon {
+  fill: #616161;
+  -webkit-transform: scale(-1);
+          transform: scale(-1);
+}
+
+.b-message__tabs {
+  width: 20%;
+  -ms-flex: 1 0 auto;
+      flex: 1 0 auto;
+}
+
+.b-message__text {
+  font-size: 18px;
+  line-height: 1.3;
+  color: #000;
+}
+
+.b-message__num {
+  font-size: 18px;
+  line-height: 1.3;
+  color: #ec4433;
+}
+
+.b-message__title {
+  font-size: 24px;
+  line-height: 1.3;
+  color: #000;
+  font-weight: bold;
+}
+
+.b-message__container {
+  background: #f4f9fb;
+}
+
 .b-resolution {
   margin: 60px 0 80px;
 }
@@ -1644,11 +1701,15 @@ button {
 .b-vacancies__content {
   display: -ms-flexbox;
   display: flex;
+  border-bottom: 1px solid #ebebeb;
+  padding-bottom: 40px;
 }
 
 .b-vacancies__blocks {
   display: -ms-flexbox;
   display: flex;
+  -ms-flex-align: start;
+      align-items: flex-start;
 }
 
 .b-vacancies__block--first {
@@ -1657,7 +1718,7 @@ button {
 }
 
 .b-vacancies__title {
-  font-size: 24px;
+  font-size: 26px;
   line-height: 1.2;
   color: #000;
   font-weight: 700;
@@ -1679,7 +1740,7 @@ button {
 
 .b-vacancies__item-text {
   color: #000;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.2;
   transition: 0.4s ease all;
   padding-bottom: 7px;
@@ -1691,7 +1752,7 @@ button {
 
 .b-vacancies__item-num {
   color: #ec4433;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.2;
 }
 
@@ -1720,7 +1781,7 @@ button {
 .b-vacancies__container-in {
   width: 50%;
   margin-bottom: 20px;
-  font-size: 14px;
+  font-size: 18px;
   color: #000;
   line-height: 1.2;
 }
@@ -1731,7 +1792,7 @@ button {
 
 .b-vacancies__more {
   color: #444;
-  font-size: 14px;
+  font-size: 18px;
   line-height: 1.2;
   text-decoration: underline;
 }
@@ -1761,7 +1822,7 @@ button {
   font-size: 24px;
   line-height: 1.2;
   color: #fff;
-  background: rgba(0,0,0,0.4);
+  background: rgba(7,42,73,0.63);
   max-width: 275px;
   margin-bottom: 20px;
   padding: 20px 0 20px 10px;
@@ -1979,20 +2040,20 @@ button {
   .app-footer__block {
     margin-left: 0;
     margin-top: 15px;
-    text-align: center;
+    text-align: left;
   }
 
   .app-footer__list {
-    -ms-flex-pack: center;
-        justify-content: center;
+    -ms-flex-pack: start;
+        justify-content: flex-start;
     -ms-flex-direction: column;
         flex-direction: column;
-    -ms-flex-align: center;
-        align-items: center;
+    -ms-flex-align: left;
+        align-items: left;
   }
 
   .app-footer__copyright {
-    text-align: center;
+    text-align: left;
     padding-top: 20px;
     padding-right: 50px;
   }
@@ -2004,7 +2065,11 @@ button {
 
   .app-footer__menu {
     width: 100%;
-    text-align: center;
+    text-align: left;
+  }
+
+  .app-footer__blue a {
+    color: #3792d3 !important;
   }
 
   .header__header-in {
@@ -2169,7 +2234,7 @@ button {
     width: calc(48.88% - 20px);
     margin-left: 20px;
     margin-bottom: 20px;
-    text-align: center;
+    text-align: left;
   }
 
   .b-job__list-menu + .b-job__list-menu {
@@ -2182,6 +2247,10 @@ button {
         flex-wrap: wrap;
     -ms-flex-pack: center;
         justify-content: center;
+  }
+
+  .b-resolution {
+    margin: 50px 0;
   }
 
   .b-resolution__block {
@@ -2351,6 +2420,18 @@ button {
     display: none;
   }
 
+  .b-banner {
+    position: relative;
+    margin-bottom: 80px;
+  }
+
+  .b-banner__form {
+    position: absolute;
+    bottom: -60px;
+    left: 10px;
+    right: 10px;
+  }
+
   .b-banner__form input {
     padding: 8px 20px;
   }
@@ -2371,8 +2452,21 @@ button {
   }
 
   .b-banner__title {
-    font-size: 22px;
-    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+  }
+
+  .b-banner__img {
+    margin-right: 10px;
+    max-width: 60px;
+  }
+
+  .b-banner__text {
+    font-size: 14px;
+  }
+
+  .b-banner__text a {
+    font-size: 14px;
   }
 
   .b-job__list-menu {
@@ -2386,10 +2480,16 @@ button {
 
   .b-job__list {
     margin-left: 0;
+    -ms-flex-pack: start;
+        justify-content: start;
   }
 
   .b-job__title {
-    text-align: center;
+    text-align: left;
+  }
+
+  .b-resolution {
+    margin: 30px 0;
   }
 
   .b-resolution__text {
@@ -2420,11 +2520,44 @@ button {
     margin-top: 10px;
   }
 
+  .b-vacancies {
+    padding: 30px 0;
+  }
+
   .b-vacancies__container-in {
-    width: 50%;
+    width: 100%;
+    text-align: left;
+    font-size: 15px;
   }
 
   .b-vacancies__block {
     width: 100%;
+  }
+
+  .b-vacancies__item-block {
+    display: -ms-flexbox;
+    display: flex;
+  }
+
+  .b-vacancies__title {
+    text-align: left;
+  }
+
+  .b-vacancies__more {
+    display: block;
+  }
+
+  .b-vacancies__item-sum {
+    margin-left: 5px;
+  }
+
+  .b-vacancies__block {
+    -ms-flex-order: 1;
+        order: 1;
+  }
+
+  .b-vacancies__block + .b-vacancies__block {
+    margin-top: 0;
+    margin-bottom: 30px;
   }
 }

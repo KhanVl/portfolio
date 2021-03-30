@@ -58,6 +58,10 @@ $(function () {
     return $(selector).length > 0;
   };
 
+  $('.header__button').on('click', function (e) {
+    e.preventDefault();
+    $(this).parents('.header').remove();
+  });
   $('.app-header__open').on('click', function (event) {
     event.preventDefault();
     $('.b-fixed').toggleClass('is-opened');
@@ -74,6 +78,10 @@ $(function () {
     $('html, body').animate({
       'scrollTop': $($(this).attr('href')).offset().top - 130
     }, 700);
+  });
+  $('#responsiveTabsDemo').responsiveTabs({
+    startCollapsed: 'accordion',
+    animation: 'slide'
   });
   $(".b-settings__phone").mask("+7(999) 999-99-99");
   var PAGE = $('html, body');

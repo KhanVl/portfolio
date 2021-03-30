@@ -3,16 +3,19 @@
 	
 	&__content 
 		display flex
+		border-bottom 1px solid #EBEBEB
+		padding-bottom 40px
 		
 	&__blocks
 		display flex
+		align-items flex-start
 		
 	&__block 
 		&--first 
 			flex 1 0 auto 
 		
 	&__title 
-		font-size 24px
+		font-size 26px
 		line-height 1.2	
 		color #000000
 		font-weight 700
@@ -28,7 +31,7 @@
 		
 		&-text
 			color #000000 
-			font-size 16px
+			font-size 18px
 			line-height 1.2
 			transition .4s ease all
 			padding-bottom 7px
@@ -37,7 +40,7 @@
 				
 		&-num 
 			color #EC4433 
-			font-size 16px
+			font-size 18px
 			line-height 1.2
 			
 		&-title,
@@ -59,7 +62,7 @@
 		&-in 
 			width 50%		
 			margin-bottom 20px
-			font-size 14px
+			font-size 18px
 			color #000000
 			line-height 1.2
 			&:hover 
@@ -67,7 +70,7 @@
 
 	&__more 
 		color #444444 
-		font-size 14px	
+		font-size 18px	
 		line-height 1.2	
 		text-decoration underline	
 		&:hover 
@@ -89,7 +92,7 @@
 			font-size 24px
 			line-height 1.2
 			color #fff 
-			background rgba(0 , 0 , 0, 0.4)			
+			background rgba(7, 42, 73, 63%);		
 			max-width 275px
 			margin-bottom 20px
 			padding 20px 0 20px 10px
@@ -164,11 +167,36 @@
 			width 100%
 			
 	@media screen and (max-width: 480px) 
+		padding 30px 0 
+
 		&__container-in 
-			width 50%
+			width 100%
+			text-align left
+			font-size 15px
 			
 		&__block 
 			width 100%
 			
+		&__item-block 
+			display flex
+			
+			
+		&__title
+			text-align left
+		
+		&__more 
+			display block
+			
+		&__item-sum 
+			margin-left 5px	
+			
+		&__block 
+			order 1
+			
+		&__block + &__block 
+			margin-top 0
+			margin-bottom 30px
 
 
+
+  
