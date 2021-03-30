@@ -2291,4 +2291,8 @@ button {
   .b-vacancies__container-in {
     width: 100%;
   }
+
+  .b-vacancies__block {
+    width: 100%;
+  }
 }
