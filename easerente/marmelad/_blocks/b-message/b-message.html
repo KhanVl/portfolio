@@ -1,42 +1,89 @@
 <div block="b-message">
 	<div elem="content" class="site-width" id="responsiveTabsDemo">
-		<div elem="tabs">
-			<ul elem="list">
-				<li elem="list-tab"><a elem="tab-in" href="#tab-1"><div elem="text">Антон Иванов</div><div elem="num">2</div></a></li>
-				<li elem="list-tab"><a elem="tab-in" href="#tab-2"><div elem="text">Александр Техподдержка</div><div elem="num">3</div></a></li>
-			</ul>
-		</div>
-		<div elem="info">
+		<ul elem="list">
+			<li><a href="#tab-message1">Антон Иванов<span>2</span></a></li>
+			<li><a href="#tab-message2">Александр Техподдержка<span>3</span></a></li>
+		</ul>
+		<div elem="container">
 			<div elem="title">Мои сообщения</div>
-			<div elem="container" id="tab-1">
-				<div elem="block">
-					<div elem="date">10.12.2020</div>
-					<div elem="time">15:30</div>
+			<div elem="tab" id="tab-message1">
+				<div elem="item">
+					<span elem="date">10.12.2020</span>
+					<span elem="time">15:30</span>
+					<div elem="text">
+						<p>Здравствуйте, Елена!</p>
+						<p>Меня зовут Антон Иванов, я агент сервиса Easyrenteclub.com. Я помогаю нашим соискателям определиться в работодателем, особенности релокации в Германию, так же могу проконсультировать вас с визой. </p>
+						<p>Мой ватсап +34 5546006006</p>
+					</div>
+					<a href="#" elem="forward">
+						{{ _icon('forward') }}
+						<div elem="forward-text">Ответить</div>
+					</a>
 				</div>
-				<div elem="text">
-					<p>Здравствуйте, Елена!</p>
-					<p>Меня зовут Антон Иванов, я агент сервиса Easyrenteclub.com. Я помогаю нашим соискателям определиться в работодателем, особенности релокации в Германию, так же могу проконсультировать вас с визой. </p>
-					<p>Мой ватсап +34 5546006006</p>
+				<div elem="item" mods="mine">
+					<span elem="date">10.12.2020</span>
+					<span elem="time">15:34</span>
+					<div elem="text">
+						<p>Здравствуйте, Антон!</p>
+						<p>У меня есть несколько вопросов о сервисе. Я напишу вам в ватсап. </p>
+					</div>
 				</div>
-				<a href="#" elem="forward">
-					{{ _icon('forward') }}
-					<div elem="forward-text">Ответить</div>
-				</a>
+				<form elem="form" action="#">
+					<textarea elem="textarea" placeholder="Написать"></textarea>
+					<div elem="form-block">
+						<div elem="buttons">
+							<button type="submit" elem="button">Отправить</button>
+							<button type="reset" elem="button" mods="cansel">Отменить</button>
+						</div>	
+						<input elem="file" type="file">
+					</div>
+				</form>
 			</div>
-			<div elem="container" style="display: none;" id="tab-2">
-				<div elem="block">
-					<div elem="date">10.12.2020</div>
-					<div elem="time">15:30</div>
+			<div elem="tab" id="tab-message2">
+				<div elem="item">
+					<span elem="date">10.12.2020</span>
+					<span elem="time">15:30</span>
+					<div elem="text">
+						<p>Здравствуйте, Елена!</p>
+						<p>Меня зовут Антон Иванов, я агент сервиса Easyrenteclub.com. Я помогаю нашим соискателям определиться в работодателем, особенности релокации в Германию, так же могу проконсультировать вас с визой. </p>
+						<p>Мой ватсап +34 5546006006</p>
+					</div>
+					<a href="#" elem="forward">
+						{{ _icon('forward') }}
+						<div elem="forward-text">Ответить</div>
+					</a>
 				</div>
-				<div elem="text">
-					<p>Здравствуйте, Елена!</p>
-					<p>Меня зовут Антон Иванов, я агент сервиса Easyrenteclub.com. Я помогаю нашим соискателям определиться в работодателем, особенности релокации в Германию, так же могу проконсультировать вас с визой. </p>
-					<p>Мой ватсап +34 5546006006</p>
+				<div elem="item" mods="mine">
+					<span elem="date">10.12.2020</span>
+					<span elem="time">15:34</span>
+					<div elem="text">
+						<p>Здравствуйте, Антон!</p>
+						<p>У меня есть несколько вопросов о сервисе. Я напишу вам в ватсап. </p>
+					</div>
 				</div>
-				<a href="#" elem="forward">
-					{{ _icon('forward') }}
-					<div elem="forward-text">Ответить</div>
-				</a>
+				<div elem="item">
+					<span elem="date">10.12.2020</span>
+					<span elem="time">15:30</span>
+					<div elem="text">
+						<p>Здравствуйте, Елена!</p>
+						<p>Меня зовут Антон Иванов, я агент сервиса Easyrenteclub.com. Я помогаю нашим соискателям определиться в работодателем, особенности релокации в Германию, так же могу проконсультировать вас с визой. </p>
+						<p>Мой ватсап +34 5546006006</p>
+					</div>
+					<a href="#" elem="forward">
+						{{ _icon('forward') }}
+						<div elem="forward-text">Ответить</div>
+					</a>
+				</div>
+				<form elem="form" action="#">
+					<textarea elem="textarea" placeholder="Написать"></textarea>
+					<div elem="form-block">
+						<div elem="buttons">
+							<button type="submit" elem="button">Отправить</button>
+							<button type="reset" elem="button" mods="cansel">Отменить</button>
+						</div>	
+						<input elem="file" type="file">
+					</div>
+				</form>
 			</div>	
 		</div>
 	</div>

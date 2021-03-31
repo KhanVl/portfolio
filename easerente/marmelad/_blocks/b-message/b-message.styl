@@ -1,49 +1,199 @@
 .b-message
-	
+	margin 70px 0 
 
 	&__content 
 		display flex
 		
 	&__list 
+		width 20%
+		margin-right 50px 
+		
 		li 
 			a 
 				display flex
 				align-items center
 				justify-content space-between
+				font-size 18px
+				line-height 1.3
+				color #000000 
+				padding 5px 14px 5px 8px
+				transition .4s ease all
 				
-		&-tab 
-			padding-bottom 10px
+				span 
+					font-size 18px
+					line-height 1.3
+					color #EC4433
 			
-	&__tab-in 
-		&:hover 
-			background #F4F9FB
-
+			&.r-tabs-state-active a, a:hover 
+				background: #f4f9fb
+				
 
 
 	&__forward 
+		display flex
+		align-items center
 		.svg-icon
 			fill #616161
-			transform scale(-1)
+			transform scale(-1, 1)
 			
-	&__tabs 
-		width 20%
-		flex 1 0 auto 
-		
+		&-text 
+			margin-left 5px
+			font-size 14px
+			line-height 1.3
+			color #212121
+			
 	&__text 
+		color #000000
+		font-family "Helvetica"
+		font-weight 400
 		font-size 18px
 		line-height 1.3
-		color #000000 
-		
-	&__num 
+		padding-top 7px
+			
+	&__date,
+	&__time 
+		color #c0c0c0
+		font-weight 400
 		font-size 18px
+		font-family "Helvetica"
 		line-height 1.3
-		color #EC4433
 		
 	&__title 
 		font-size 24px
 		line-height 1.3
 		color #000000 
 		font-weight bold
-		
+		padding-bottom 30px
 	&__container 
+		flex 1
+	&__tab
 		background #F4F9FB
+		display none
+		padding 28px
+		border-radius 8px
+		
+		&.r-tabs-state-active 
+			display block
+		
+	.r-tabs-accordion-title 
+		display none
+	
+	&__item 
+		margin-bottom 74px
+		
+		&--mine 
+			text-align right
+	
+	&__form 
+		padding-top 46px
+		
+		&-block 
+			display flex
+			align-items center
+			justify-content space-between
+			padding-top 15px
+		
+	&__textarea
+		width 100%
+		height 117px
+		outline none 
+		border 1px solid #000000
+		resize none 
+		padding 8px 
+		color #000000
+		font-family "Helvetica"
+		font-weight 400
+		font-size 18px
+		line-height 1.3
+		&::placeholder
+			color #000000
+			
+	&__button
+		outline none 
+		border none 
+		background #ebebeb
+		border 1px solid #232323
+		border-radius 3px 
+		color #232323 
+		padding 4px 10px 
+		font-family "Helvetica"
+		font-weight 400
+		line-height 1.3
+		font-size 18px
+		text-align center
+		
+		&--cansel 
+			border none 
+			background transparent  
+			outlie none 
+			&:hover 
+				color #232323
+				
+	&__buttons 
+		flex 1 
+
+
+	@media screen and (max-width: 1024px)
+		
+		&__list 
+			display none 
+		
+		.r-tabs-accordion-title 
+			display block 
+			justify-content space-between
+			width 250px
+			a 
+				color #000000
+				display flex
+				justify-content space-between
+				align-items center
+				font-family "Helvetica"
+				font-weight 400
+				font-size 16px
+				padding 8px 8px 8px 8px
+				background #f4f9fb
+				margin-bottom 10px
+				span 
+					color #ec4433
+					text-align right
+					
+		.b-message__tab.r-tabs-state-active
+			margin-bottom 10px
+			
+	@media screen and (max-width: 768px) 
+		&__form-block 
+			flex-direction column
+			align-items flex-start
+			
+		&__buttons 
+			margin-bottom 10px
+			
+	@media screen and (max-width: 480px) 	
+		&__file 
+			font-size 14px
+			
+		&__button 
+			font-size 14px
+			
+		&__textarea
+			font-size 14px
+			
+		&__date,
+		&__time 
+			font-size 16px
+			
+		&__text 
+			font-size 16px
+			
+		&__item 
+			margin-bottom 60px
+			
+		&__form 
+			padding-top 30px
+			
+		&__textarea 
+			height 100px
+			
+
+			
+
