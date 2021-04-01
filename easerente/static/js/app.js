@@ -84,6 +84,16 @@ $(function () {
     animation: 'slide'
   });
   $(".b-settings__phone").mask("+7(999) 999-99-99");
+  $('.is-child > a').on('click', function (event) {
+    event.preventDefault();
+    var elemWrap = $(this).closest('.is-child');
+    elemWrap.toggleClass('is-opened');
+    elemWrap.find('> ul').slideToggle();
+  });
+  $('.js-menu').on('click', function (e) {
+    e.preventDefault();
+    $('.b-dropdown__menu').toggleClass("is-opened");
+  });
   var PAGE = $('html, body');
   var pageScroller = $('.page-scroller');
   var inMemoryClass = 'page-scroller--memorized';

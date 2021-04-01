@@ -1,0 +1,336 @@
+.b-sidebar
+	padding 60px 0 
+	
+	&__content 
+		display flex 
+		
+	&__column 
+		width 25%
+		
+	&__info 
+		width 68%
+		
+	&__title 
+		color #000000
+		font-weight bold
+		font-size 24px
+		line-height 1.3
+		padding-bottom 15px 
+		
+	&__item + &__item 
+		border-top 1px solid #000000
+		
+	&__items 
+		padding-bottom 125px
+		
+	&__item 
+		padding 45px 0 
+		&-title 
+			color #000000
+			font-weight 400
+			font-size 26px
+			line-height 1.3
+			padding-bottom 3px
+			
+		&-date 
+			color #c0c0c0
+			font-weight 400
+			font-size 18px
+			line-height 1.3
+			padding-bottom 25px
+			
+		&-text 
+			color #000000
+			font-weight 400
+			font-size 18px
+			line-height 1.3
+			padding-bottom 35px
+			
+	&__buttons 
+		display flex
+		align-items center
+		a + a 
+			margin-left 30px
+			
+		a 
+			color #037aff
+			font-weight 400
+			font-size 18px
+			text-decoration underline
+			line-height 1.3
+			transition .4s ease all
+			&:hover 
+				text-decoration none
+				color #037aff
+				
+	&__place 
+		margin-left 30px
+		color #ec4433
+		font-weight 400
+		font-size 18px
+		line-height 1.3
+		
+	@media screen and (max-width: 1024px) 
+		&__content 
+			flex-direction column
+			
+		&__column 
+			width 100%
+			
+		&__item 
+			padding 25px 0 
+			
+		&__info 
+			width 100%
+			
+	@media screen and (max-width: 768px) 
+		&__title 
+			font-size 18px
+			padding-bottom 0
+			
+		&__item-title 
+			font-size 20px
+			
+		&__item-date 
+			padding-bottom 15px
+			
+		&__items 
+			padding-bottom 35px
+			
+			
+	@media screen and (max-width: 480px)
+		&__buttons 
+			flex-direction column
+			align-items flex-start
+			
+			a + a 
+				margin-left 0
+				margin-top 10px
+				
+		&__place 
+			margin-left 0
+			margin-top 10px
+			
+		
+
+
+.b-dropdown
+	position relative
+	border-right 2px solid #EBEBEB
+	padding-right 35px
+	margin-right 35px
+	
+	&__close 
+		opacity 0 
+		visibility hidden
+	
+ 	
+		
+	&__menu 
+		
+		
+		> li > ul 
+			display none 
+		
+		> li 
+			margin-bottom 10px
+			> a 
+				display flex
+				justify-content space-between
+				padding 10px 0 
+				color #232323
+				font-weight bold
+				font-size 18px
+				.svg-icon
+					transition .4s ease all
+					
+					
+			> ul > li > a 
+				display flex
+				justify-content space-between
+				font-weight 400
+				font-size 18px
+				line-height 1.8
+				color #000000
+				
+			> ul > li > a > span 
+				color #ec4433
+				
+			
+			&.is-opened,
+				
+				.svg-icon
+					transform rotate(180deg)
+
+
+					
+	.svg-icon 
+		fill #000 
+		display flex
+		align-items center
+		justify-content center
+		width 24px
+		height 24px
+		svg 
+			width 15px
+			height 15px
+			font-size 0
+			
+	&__button 
+		margin-top 30px
+		width 100%
+		
+	&__filter 
+		display none
+
+	@media screen and (max-width: 1280px) 
+		padding-right 20px
+		margin-right 20px
+		
+	@media screen and (max-width: 1024px) 	
+		padding 0
+		margin 0
+		border-right none 
+
+		&__menu 
+			position fixed
+			left 0
+			right 0
+			top 0
+			bottom 0
+			z-index 100
+			padding 50px 
+			background #ecf5f5
+			overflow-y auto 
+			visibility hidden 
+			opacity 0
+			transition .4s ease all 
+			transform translateY(-20px)
+			
+			
+			&.is-opened 
+				opacity 1 
+				visibility visible 
+				transform translateY(0)
+				
+		&__close 
+			opacity 1
+			visibility visible
+			.svg-icon 
+				width 30px
+				height 30px
+				
+		&__filter 
+			display inline-flex 
+			
+		&__filter 
+			width 50%
+			margin-bottom 30px
+			
+	@media screen and (max-width: 768px) 
+		&__filter 
+			width 100%
+			
+	@media screen and (max-width: 480px) 
+		&__menu 
+			padding 20px 
+
+		
+.b-pagination
+
+	
+	&__top 
+		display flex
+		align-items center
+		margin-bottom 20px
+		
+	&__items 
+		display inline-flex
+		flex-direction column
+
+
+	&__item 
+		border 1px solid #cccccc
+		height 50px
+		width 50px
+		display flex
+		align-items center
+		justify-content center
+		text-align center
+		color #428bca
+		font-weight 400
+		font-size 14px
+		transition .4s ease all
+		&:hover 
+			color #ffffff 
+			background #428BCA
+			border 1px solid #428BCA
+			
+		&--arr 
+			font-size 0
+			border-radius 3px 0 0 3px  
+			
+		&--arr-r
+			font-size 0
+			border-radius 0 3px 3px 0   
+			
+		&.active 
+			background #428BCA
+			color #fff 
+			
+	&__item + &__item 
+		margin-left 2px
+		
+	&__buttons 
+		display flex
+		align-items center
+		justify-content space-between
+		
+	&__button 
+		display flex
+		align-items center
+		transition .4s ease all
+		border 1px solid #cccccc
+		padding 8px 30px  
+		min-width 150px
+		justify-content space-between
+		border-radius 16px 
+		color #999999
+		font-weight 400
+		font-size 12px
+		svg 
+			display flex
+			align-items center
+			justify-content center
+			fill #999999
+			transition .4s ease all
+			
+		&--right 
+			svg 
+				transform rotate(180deg)
+				
+		&:hover 
+			color #428BCA
+			border 1px solid #428BCA
+			svg 
+				fill #428BCA
+				
+	@media screen and (max-width: 1024px) 
+		display flex
+		justify-content center
+		
+	@media screen and (max-width: 768px) 	
+		&__button 
+			min-width 120px
+			padding 8px 10px 
+			
+		&__item 
+			width 30px
+			height 30px
+			font-size 12px
+			.svg-icon 
+				width 18px
+				height 18px
+				
+
+
