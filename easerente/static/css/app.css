@@ -2730,8 +2730,13 @@ button {
   }
 
   .b-dropdown__close .svg-icon {
-    width: 30px;
-    height: 30px;
+    width: 60px;
+    height: 60px;
+  }
+
+  .b-dropdown__close .svg-icon svg {
+    width: 25px;
+    height: 25px;
   }
 
   .b-dropdown__filter {
