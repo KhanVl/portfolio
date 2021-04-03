@@ -48,6 +48,9 @@ ul
 a 
   &:hover 
     text-decoration none
+    
+label 
+  margin 0
 
 button 
   outline none !important
@@ -151,6 +154,21 @@ button
   cursor pointer
   margin 0
   
+  &--radio
+    .b-check__in 
+      border-radius 50%
+      border 1px solid #000
+    .b-check__in:before 
+      height 5px
+      width 5px
+      border none 
+      border-radius 50%
+      background #000
+      top 50%
+      left 50%
+      transform translate(-50% , -50%)
+      
+  
   &__in 
     width 12px 
     height 12px 
@@ -172,7 +190,7 @@ button
       transform translate(-50%, -70%) rotate(-50deg)
       opacity 0 
       transition .4s ease all
-  
+      
   input 
     position absolute 
     left 0 

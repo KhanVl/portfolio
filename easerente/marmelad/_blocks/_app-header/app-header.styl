@@ -10,7 +10,13 @@
 		background #F4F9FB
 		padding 20px 0 
 		
-	&__header 
+		.app-header__block 
+			@media screen and (max-width: 1024px)
+				display none
+			a 
+				color #307aff
+		
+	&__top 
 		background #fff
 		padding 20px 0
 		
@@ -27,17 +33,17 @@
 		display flex
 		align-items center
 		
-	&__item + &__item 
-		border-left 2px solid #EC4433
-		
-	&__item 
-		padding 5px 10px 
-		font-size 16px
-		color #000000
-		line-height 1.2
-		transition .4s ease all
-		&:hover 
-			color #004E63
+		a + a
+			border-left 2px solid #EC4433
+			
+		a
+			padding 1px 10px 
+			font-size 16px
+			color #000000
+			line-height 1.2
+			transition .4s ease all
+			&:hover 
+				color #004E63
 
 	&__content 
 		display flex
@@ -45,12 +51,14 @@
 
 	&__logo 
 		flex 1 
+		margin-right 20px
+		max-width 277px
 		img
-			max-width 25%
 			width 100%
 			
 	&__buttons
 		display flex
+		margin-left auto
 		align-items center
 		
 	&__button 
@@ -93,14 +101,15 @@
 				width 100%
 				max-width 60%
 				
-		&__buttons
+		.js-clone 
 			display none
 			
 			
 		&__open
-			display flex 
+			display flex
+			margin-left auto 
 			
-		&__header 
+		&__top 
 			display none
 			
 	@media screen and (max-width: 480px) 

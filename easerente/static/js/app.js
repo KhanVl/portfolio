@@ -79,6 +79,9 @@ $(function () {
       'scrollTop': $($(this).attr('href')).offset().top - 130
     }, 700);
   });
+  $('.js-clone').each(function (e) {
+    $('.b-fixed__container').append($(this).clone(true));
+  });
   $('#responsiveTabsDemo').responsiveTabs({
     startCollapsed: 'accordion',
     animation: 'slide'

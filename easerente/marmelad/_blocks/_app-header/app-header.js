@@ -22,3 +22,9 @@ $('.js-scroll').on('click', function(event) {
 
 });
 
+
+$('.js-clone').each(function(e){
+	$('.b-fixed__container').append($(this).clone(true));
+});
+
+
