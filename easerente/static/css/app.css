@@ -864,7 +864,7 @@ svg:not(:root) {
   right: -25px;
   -webkit-transform: translateX(-30px);
           transform: translateX(-30px);
-  top: 30px;
+  top: 10px;
   width: 60px;
   height: 60px;
   display: -ms-flexbox;
@@ -962,6 +962,34 @@ svg:not(:root) {
 
 .b-fixed__item:hover {
   color: #004e63;
+}
+
+.b-fixed .app-header__h-button {
+  text-align: center;
+  padding-bottom: 20px;
+  margin-right: 0;
+}
+
+.b-fixed .app-header__block {
+  -ms-flex-pack: center;
+      justify-content: center;
+  -ms-flex-direction: column;
+      flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.b-fixed .app-header__block a + a {
+  border-left: none;
+  border-top: 1px solid #ec4433;
+}
+
+.b-fixed .app-header__block a {
+  padding: 5px;
+}
+
+.b-fixed .app-header__buttons {
+  -ms-flex-pack: center;
+      justify-content: center;
 }
 
 html,
@@ -1409,6 +1437,7 @@ button {
 .b-edit__item {
   display: -ms-flexbox;
   display: flex;
+  margin-bottom: 30px;
 }
 
 .b-edit__item-title {
@@ -1423,7 +1452,6 @@ button {
 
 .b-edit__item-in {
   width: 77%;
-  padding-bottom: 30px;
 }
 
 .b-edit__item-in input,
@@ -1492,6 +1520,10 @@ button {
   font-size: 14px;
   line-height: 1.3;
   position: relative;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -ms-flex-align: center;
+      align-items: center;
 }
 
 .file__in {
@@ -1536,6 +1568,10 @@ button {
   top: 50%;
   -webkit-transform: translateY(-50%);
           transform: translateY(-50%);
+}
+
+.file span {
+  margin-left: 20px;
 }
 
 .b-form {
@@ -3289,6 +3325,7 @@ button {
   .b-edit__item {
     -ms-flex-direction: column;
         flex-direction: column;
+    margin-bottom: 15px;
   }
 
   .b-edit__item-title {
@@ -3300,7 +3337,6 @@ button {
 
   .b-edit__item-in {
     width: 100%;
-    padding-bottom: 20px;
     display: -ms-flexbox;
     display: flex;
     -ms-flex-direction: column;
@@ -3317,7 +3353,10 @@ button {
 
   .b-edit__item-in select + select {
     margin-left: 0;
-    margin-top: 15px;
+  }
+
+  .b-edit__item-in select {
+    margin-bottom: 15px;
   }
 
   .b-edit__item-in textarea {
@@ -3326,6 +3365,10 @@ button {
 
   .b-edit__title {
     padding-bottom: 0;
+  }
+
+  .b-edit__note {
+    padding: 0;
   }
 
   .b-edit h2 {
@@ -3727,6 +3770,16 @@ button {
 
   .b-fixed__content {
     padding-top: 80px;
+  }
+
+  .b-fixed .app-header__buttons {
+    -ms-flex-direction: column;
+        flex-direction: column;
+  }
+
+  .b-fixed .app-header__buttons a + a {
+    margin-left: 0;
+    margin-top: 20px;
   }
 
   .a-banner {
