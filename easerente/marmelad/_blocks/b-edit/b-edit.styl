@@ -41,8 +41,7 @@
 		line-height 1.3
 		padding-bottom 40px
 		
-	&__file 
-		padding-bottom 10px
+	
 		
 	&__note 
 		color #c0c0c0
@@ -61,13 +60,17 @@
 			margin-left 90px
 			
 	&__add 
-		color: #037aff;
-		font-weight: 400;
-		font-size: 19px;
-		text-decoration: underline;
-		line-height: 1.3;
+		color #037aff
+		font-weight 400
+		font-size 19px
+		text-decoration underline
+		line-height 1.3
 		&:hover 
 			text-decoration none
+			
+		img 
+			margin-right 5px
+			
 		
 
 	@media screen and (max-width: 1024px) 
@@ -145,8 +148,52 @@
 				font-size 18px
 				
 			
-
-
+.file 
+	padding-bottom 10px
+	color #000000
+	font-family "Helvetica"
+	font-weight 400
+	font-size 14px
+	line-height 1.3
+	position relative
+    
+	&__in 
+		min-width 280px
+		height 40px
+		padding 8px
+		background #009ae7
+		border 1px solid #009ae7
+		position relative
+		cursor pointer
+		color #ffffff
+		display inline-flex
+		align-items center
+		flex-direction column
+		justify-content center
+		text-align center
+		font-weight 400
+		font-size 20px
+		line-height 1.3
+		
+	input 
+		position absolute
+		left 0
+		top 0
+		right 0
+		bottom 0
+		opacity 0
+		z-index 1
+		cursor pointer 
+		
+	.svg-icon 
+		width 20px
+		height 20px
+		position absolute
+		left 10px
+		top 50%
+		transform translateY(-50%)
 			
+	@media screen and (max-width: 480px) 
+		padding-bottom 0
 		
 		

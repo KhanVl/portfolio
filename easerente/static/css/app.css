@@ -1450,10 +1450,6 @@ button {
   padding-bottom: 40px;
 }
 
-.b-edit__file {
-  padding-bottom: 10px;
-}
-
 .b-edit__note {
   color: #c0c0c0;
   font-weight: 400;
@@ -1482,6 +1478,64 @@ button {
 
 .b-edit__add:hover {
   text-decoration: none;
+}
+
+.b-edit__add img {
+  margin-right: 5px;
+}
+
+.file {
+  padding-bottom: 10px;
+  color: #000;
+  font-family: "Helvetica";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.3;
+  position: relative;
+}
+
+.file__in {
+  min-width: 280px;
+  height: 40px;
+  padding: 8px;
+  background: #009ae7;
+  border: 1px solid #009ae7;
+  position: relative;
+  cursor: pointer;
+  color: #fff;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -ms-flex-align: center;
+      align-items: center;
+  -ms-flex-direction: column;
+      flex-direction: column;
+  -ms-flex-pack: center;
+      justify-content: center;
+  text-align: center;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.file input {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+
+.file .svg-icon {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
 }
 
 .b-form {
@@ -3751,6 +3805,10 @@ button {
 
   .b-banner__container {
     padding-bottom: 15px;
+  }
+
+  .file {
+    padding-bottom: 0;
   }
 
   .b-job__list-menu {
