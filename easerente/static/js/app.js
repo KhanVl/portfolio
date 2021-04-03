@@ -82,6 +82,10 @@ $(function () {
   $('.js-clone').each(function (e) {
     $('.b-fixed__container').append($(this).clone(true));
   });
+  $('.b-edit__add').on('click', function (e) {
+    e.preventDefault();
+    $(this).closest('.b-edit__item').before($(this).closest('.b-edit__item').prev('.b-edit__item').clone(true));
+  });
   $('#responsiveTabsDemo').responsiveTabs({
     startCollapsed: 'accordion',
     animation: 'slide'
