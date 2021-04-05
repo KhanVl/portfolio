@@ -1,0 +1,22 @@
+= yaml =
+pageTitle: Кондидаты 
+message: true 
+menu: '<div class="app-header__block js-clone"><a href="#">Мои вакансии</a><a href="#">Кандидаты (2)</a></div>'	
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+{% include 'b-candidates.html' %}
+
+{% endblock %}
