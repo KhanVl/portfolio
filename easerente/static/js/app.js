@@ -82,6 +82,10 @@ $(function () {
   $('.js-clone').each(function (e) {
     $('.b-fixed__container').append($(this).clone(true));
   });
+  $('.b-company__add').on('click', function (e) {
+    e.preventDefault();
+    $(this).closest('.b-company__in-content').before($(this).closest('.b-company__item').prev('.b-company__item').clone(true));
+  });
   $('.b-edit__add').on('click', function (e) {
     e.preventDefault();
     $(this).closest('.b-edit__item').before($(this).closest('.b-edit__item').prev('.b-edit__item').clone(true));

@@ -1,0 +1,22 @@
+= yaml =
+pageTitle: Резюме 
+message: true 
+menu: '<div class="app-header__block js-clone"><a href="#">Вакансии</a><a href="#">Избранные</a><a href="#">Мое резюме</a></div>'	
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+{% include 'b-summary.html' %}
+
+{% endblock %}
