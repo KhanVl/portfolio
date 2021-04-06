@@ -21,8 +21,12 @@
 			&--checkbox 
 				justify-content flex-start
 				.b-check + .b-check 
-					margin-left 20px 
-			
+					margin-left 20px
+					 
+			select
+				margin-left 20px
+					
+				
 		&-title 
 			width 23%
 			text-align right
@@ -34,13 +38,16 @@
 			
 		&-button 
 			margin-top 5px
+			
+		&-note 
+			margin-left 20px
 		
 		&-in 
 			width 53%
 			display flex
 			flex-direction column
 			input 
-				width 100%
+				flex 1 0 auto 
 				padding 6px 
 				border 1px solid #444444
 				border-radius 5px 
@@ -69,6 +76,9 @@
 			
 	&__date 
 		width 153px !important
+		
+	&__date + &__date 
+		margin-left 20px
 		
 	&__note 
 		color #C0C0C0
@@ -178,6 +188,8 @@
 		&__item 
 			flex-direction column
 			margin-bottom 10px
+			&-note 
+				margin-left 0
 			
 			&-title 
 				width 100%
@@ -217,6 +229,9 @@
 			margin-left 0
 			margin-top 5px
 			font-size 16px
+			
+		&__date + &__date 
+			margin-left 0
 			
 		&__date 
 			width 100% !important

@@ -2755,6 +2755,10 @@ button {
   margin-left: 20px;
 }
 
+.b-summary__item-block select {
+  margin-left: 20px;
+}
+
 .b-summary__item-title {
   width: 23%;
   text-align: right;
@@ -2769,6 +2773,10 @@ button {
   margin-top: 5px;
 }
 
+.b-summary__item-note {
+  margin-left: 20px;
+}
+
 .b-summary__item-in {
   width: 53%;
   display: -ms-flexbox;
@@ -2778,7 +2786,8 @@ button {
 }
 
 .b-summary__item-in input {
-  width: 100%;
+  -ms-flex: 1 0 auto;
+      flex: 1 0 auto;
   padding: 6px;
   border: 1px solid #444;
   border-radius: 5px;
@@ -2814,6 +2823,10 @@ button {
 
 .b-summary__date {
   width: 153px !important;
+}
+
+.b-summary__date + .b-summary__date {
+  margin-left: 20px;
 }
 
 .b-summary__note {
@@ -4269,6 +4282,10 @@ button {
     margin-bottom: 10px;
   }
 
+  .b-summary__item-note {
+    margin-left: 0;
+  }
+
   .b-summary__item-title {
     width: 100%;
     text-align: left;
@@ -4322,6 +4339,10 @@ button {
     margin-left: 0;
     margin-top: 5px;
     font-size: 16px;
+  }
+
+  .b-summary__date + .b-summary__date {
+    margin-left: 0;
   }
 
   .b-summary__date {
