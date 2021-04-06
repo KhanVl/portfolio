@@ -105,6 +105,7 @@ $(function () {
     e.preventDefault();
     $('.b-dropdown__menu').toggleClass("is-opened");
   });
+  $(".b-summary__phone").mask("+7(999) 999-99-99");
   var PAGE = $('html, body');
   var pageScroller = $('.page-scroller');
   var inMemoryClass = 'page-scroller--memorized';

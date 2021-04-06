@@ -1,1 +1,498 @@
-<div block="b-summary"></div><!-- b-summary -->
+<form block="b-summary">
+	<div elem="content" class="site-width">
+		<div elem="info">
+			<div elem="item">
+				<div elem="item-title">
+					
+				</div>
+				<div elem="item-in">
+					<div elem="title">Мое резюме</div>
+				</div>
+			</div>
+			<div elem="block">
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div elem="item-text">Контактные данные:</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Имя
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Фамилия 
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Город проживания
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Телефон
+					</div>
+					<div elem="item-in">
+						<input elem="phone" type="tel">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div block="file">
+							<input type="file">
+							<div elem="in">{{ _icon('download') }} Загрузить из файла</div>
+							<span>doc, pdf, word не более 5 мб<span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div elem="block">
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div elem="item-text">Основная информация:</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Дата
+					</div>
+					<div elem="item-in">
+						<input type="date">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Пол
+					</div>
+					<div elem="item-in">
+						<label block="b-check" mods="radio">
+							<input type="radio" name="check1">
+							<div elem="in"></div>
+							Женщина	
+						</label>
+						<label block="b-check" mods="radio">
+							<input type="radio" name="check1">
+							<div elem="in"></div>
+							Мужчина
+						</label>
+						<label block="b-check" mods="radio">
+							<input type="radio" name="check1">
+							<div elem="in"></div>
+							Без указанного пола
+						</label>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Гражданство
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+			</div>
+			<div elem="block">
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div elem="item-block">
+							<div elem="item-text">Опыт работы:</div>
+							<div elem="item-note">Нет опыта работы</div>
+						</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Организация
+					</div>
+					<div elem="item-in">
+						<div elem="item-block">
+							<input type="date" elem="date">
+							<input type="date" elem="date">
+							<div elem="item-note">По настоящее время</div>
+						</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Должность
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Описание ваших обязанностей
+					</div>
+					<div elem="item-in">
+						<textarea elem="textarea"></textarea>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Должность
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div block="file">
+							<input type="file">
+							<div elem="in">{{ _icon('download') }} Upload a recommendation from a supervisor</div>
+						</div>
+						<div elem="item-block">
+							<a href="#" elem="add"> ещё одно место работы <img src="img/add.png"></a>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div elem="block">
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div elem="item-text">Специальность</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Желаемая должность 
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Зарплата 
+					</div>
+					<div elem="item-in">
+						<div elem="item-block">
+							<input type="text">
+							<select>
+								<option value="0">EUR</option>
+								<option value="1">RUB</option>
+							</select>
+						</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Специализация
+					</div>
+					<div elem="item-in">
+						<select>
+							<option value="0">Медицина, Фармацевтика</option>
+							<option value="1">Медицина, Фармацевтика</option>
+						</select>
+					</div>
+				</div>
+			</div>
+			<div elem="block">
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div elem="item-text">Образование</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Уровень
+					</div>
+					<div elem="item-in">
+						<select>
+							<option value="0">Высшее</option>
+							<option value="1">Среднее</option>
+						</select>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Учебное заведение 
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Факультет
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Специализация
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Год окончания
+					</div>
+					<div elem="item-in">
+						<div elem="item-block">
+							<input type="text">
+							<div elem="note">Если вы в настоящее время учитесь укажите ожидаемый год окончания</div>
+						</div>
+						<a href="#" elem="add"> Указать ещё одно место обучения <img src="img/add.png"></a>
+					</div>
+				</div>
+
+
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div elem="item-block">
+							<div block="file">
+								<input type="file">
+								<div elem="in">{{ _icon('download') }} Загрузить</div>
+								<span>doc, pdf, word не более 5 мб<span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div elem="block">
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div elem="item-text">Владение языками</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Родной язык
+					</div>
+					<div elem="item-in">
+						<select>
+							<option value="0">Русский</option>
+							<option value="1">Русский</option>
+						</select>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Иностранные языки 
+					</div>
+					<div elem="item-in">
+						<div elem="item-block">
+							<select>
+								<option value="0">Немецкий</option>
+								<option value="1">Немецкий</option>
+							</select>
+							<select>
+								<option value="0">B1 - начальный</option>
+								<option value="1">B1 - начальный</option>
+							</select>
+							<a href="#" class="btn-1" elem="button">Улучшить до B2</a>
+						</div>
+						<a href="#" elem="add"> Добавить ещё язык <img src="img/add.png"></a>
+					</div>
+				</div>
+			</div>
+			<div elem="block">
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div elem="item-text">Дополнительная информация:</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Категория прав
+					</div>
+					<div elem="item-in">
+						<div elem="item-block" mods="checkbox">
+							<label block="b-check">
+								<input type="checkbox" name="check1">
+								<div elem="in"></div>
+								A
+							</label>
+							<label block="b-check">
+								<input type="checkbox" name="check1">
+								<div elem="in"></div>
+								B
+							</label>
+							<label block="b-check">
+								<input type="checkbox" name="check1">
+								<div elem="in"></div>
+								C
+							</label>
+							<label block="b-check">
+								<input type="checkbox" name="check1">
+								<div elem="in"></div>
+								D
+							</label>
+							<label block="b-check">
+								<input type="checkbox" name="check1">
+								<div elem="in"></div>
+								E
+							</label>
+						</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						Ключевые навыки
+					</div>
+					<div elem="item-in">
+						<input type="text">
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+
+					</div>
+					<div elem="item-in">
+						<label block="b-check">
+							<input type="checkbox" name="check1">
+							<div elem="in"></div>
+							Я - гражданин страны EU
+						</label>
+						<label block="b-check">
+							<input type="checkbox" name="check1">
+							<div elem="in"></div>
+							Я имею ВНЖ в стране EU с правом трудоустройства
+						</label>
+						<label block="b-check">
+							<input type="checkbox" name="check1">
+							<div elem="in"></div>
+							У меня естьь разрешение на работу для иностранца 
+						</label>
+						<label block="b-check">
+							<input type="checkbox" name="check1">
+							<div elem="in"></div>
+							У меня нет разрешени на работу
+						</label>
+						<button elem="item-button" class="btn-1">Получить разрешение на работу в EC</button>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
+						<div elem="buttons">
+							<a href="#" class="btn-1">Сохранить резюме</a>
+							<a href="#" elem="viewing">Просмотр резюме</a>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+		<div elem="container">
+			<div elem="container-in">
+				<div elem="img"><img src="img/vacancies-img1.png"></div>
+				<div block="file">
+					<input type="file">
+					<div elem="in">{{ _icon('download') }} Загрузить</div>
+				</div>
+			</div>	
+			<div elem="container-block">
+				<div elem="container-title">55 (100)</div>
+				<div elem="container-text">Для успешного интервью вам нужно набрать 80 баллов</div>
+				<a href="#" elem="container-item">
+					Контактые данные
+					<span>10(10)</span>
+				</a>
+				<a href="#" elem="container-item">
+					Основная информация 
+					<span>10(10)</span>
+				</a>
+				<a href="#" elem="container-item">
+					Опыт работы 
+					<span>10(20)</span>
+				</a>
+				<a href="#" elem="container-item">
+					Образование
+					<span>20(20)</span>
+				</a>
+				<a href="#" elem="container-item">
+					Владение языками 
+					<span>5(20)</span>
+				</a>
+				<a href="#" elem="container-item" mods="link">
+					Улучшить до B2 (+15)
+				</a>
+				<a href="#" elem="container-item">
+					Разрешение на работу 
+					<span>0(20)</span>
+				</a>
+				<a href="#" elem="container-item" mods="link">
+					Получение разрешения(+20)
+				</a>
+			</div>	
+		</div>
+	</div>
+</form><!-- b-summary -->
