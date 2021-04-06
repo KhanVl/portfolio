@@ -1593,7 +1593,40 @@ button {
   background-size: cover;
   background-position: 50% 50%;
   margin-bottom: 25px;
-  position: relative;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: end;
+      align-items: flex-end;
+  -ms-flex-pack: justify;
+      justify-content: space-between;
+}
+
+.b-company__banner-in {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: end;
+      align-items: flex-end;
+  -ms-flex-pack: justify;
+      justify-content: space-between;
+}
+
+.b-company__block-img {
+  width: 181px;
+}
+
+.b-company__block-img img {
+  width: 100%;
+}
+
+.b-company__block--first .file {
+  width: 181px;
+  max-height: 185px;
+  margin-top: 0 !important;
+}
+
+.b-company__block--first .file__in {
+  min-width: 181px;
+  font-size: 20px;
 }
 
 .b-company__title {
@@ -2698,7 +2731,7 @@ button {
   display: flex;
 }
 
-.b-vacancies-in__sidebar {
+.b-vacancies-in__column {
   width: 66%;
   margin-right: 30px;
   padding-right: 30px;
@@ -3730,6 +3763,28 @@ button {
     font-size: 16px;
   }
 
+  .b-company__block-img {
+    width: 100px;
+  }
+
+  .b-company__block .file {
+    width: 100px;
+  }
+
+  .b-company__block .file__in {
+    font-size: 0;
+    height: 40px;
+    min-width: 100px;
+  }
+
+  .b-company__block .file input {
+    width: 100px;
+  }
+
+  .b-company__banner {
+    height: 200px;
+  }
+
   .b-edit {
     padding: 30px 0 50px 0;
   }
@@ -4274,6 +4329,14 @@ button {
 
   .b-candidates__button {
     font-size: 14px;
+  }
+
+  .b-company__banner {
+    height: auto;
+  }
+
+  .b-company__banner-in {
+    padding: 30px 0;
   }
 
   .b-company__in--inputs {

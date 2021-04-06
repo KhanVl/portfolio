@@ -58,9 +58,9 @@ $(function () {
     return $(selector).length > 0;
   };
 
-  $('.header__button').on('click', function (e) {
+  $('.cookie__button').on('click', function (e) {
     e.preventDefault();
-    $(this).parents('.header').remove();
+    $(this).parents('.cookie').remove();
   });
   $('.app-header__open').on('click', function (event) {
     event.preventDefault();

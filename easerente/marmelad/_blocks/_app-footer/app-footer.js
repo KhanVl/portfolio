@@ -1,4 +1,4 @@
-$('.header__button').on('click', function(e) {
+$('.cookie__button').on('click', function(e) {
 	e.preventDefault();
-	$(this).parents('.header').remove();
+	$(this).parents('.cookie').remove();
 });
