@@ -255,14 +255,14 @@
 
 			</div>
 			<div class="b-summary__block">
-				<div class="b-summary__item">
+				<div class="b-summary__item not-clone">
 					<div class="b-summary__item-title">
 						
 					</div>
 					<div class="b-summary__item-in">
 						<div class="b-summary__item-block">
 							<div class="b-summary__item-text">Опыт работы:</div>
-							<div class="b-summary__item-note">Нет опыта работы</div>
+							<a href="#" class="b-summary__item-note">Нет опыта работы</a>
 						</div>
 					</div>
 				</div>
@@ -274,8 +274,8 @@
 					<div class="b-summary__item-in">
 						<div class="b-summary__item-block">
 							<input type="date" class="b-summary__date">
-							<input type="date" class="b-summary__date">
-							<div class="b-summary__item-note">По настоящее время</div>
+							<input type="date" class="b-summary__date js-last-date">
+							<a href="#" class="b-summary__item-note js-today">По настоящее время</a>
 						</div>
 					</div>
 				</div>
@@ -322,9 +322,15 @@
       </div>
      Upload a recommendation from a supervisor</div>
 						</div>
-						<div class="b-summary__item-block">
-							<a href="#" class="b-summary__add"> ещё одно место работы <img src="img/add.png"></a>
-						</div>
+					</div>
+				</div>
+				<div class="b-summary__item">
+					<div class="b-summary__item-title">
+
+					</div>
+					<div class="b-summary__item-in">
+						<a href="#" class="b-summary__add"> ещё одно место работы <img src="img/add.png"></a>
+
 					</div>
 				</div>
 			</div>
@@ -355,8 +361,8 @@
 						<div class="b-summary__item-block">
 							<input type="text">
 							<select>
-								<option value="0">EUR</option>
-								<option value="1">RUB</option>
+								<option>EUR</option>
+								<option>RUB</option>
 							</select>
 						</div>
 					</div>
@@ -368,14 +374,14 @@
 					</div>
 					<div class="b-summary__item-in">
 						<select>
-							<option value="0">Медицина, Фармацевтика</option>
-							<option value="1">Медицина, Фармацевтика</option>
+							<option>Медицина, Фармацевтика</option>
+							<option>Медицина, Фармацевтика</option>
 						</select>
 					</div>
 				</div>
 			</div>
 			<div class="b-summary__block">
-				<div class="b-summary__item">
+				<div class="b-summary__item not-clone">
 					<div class="b-summary__item-title">
 						
 					</div>
@@ -390,8 +396,8 @@
 					</div>
 					<div class="b-summary__item-in">
 						<select>
-							<option value="0">Высшее</option>
-							<option value="1">Среднее</option>
+							<option>Высшее</option>
+							<option>Среднее</option>
 						</select>
 					</div>
 				</div>
@@ -428,10 +434,18 @@
 						Год окончания
 					</div>
 					<div class="b-summary__item-in">
-						<div class="b-summary__item-block">
+						<div class="b-summary__item-block b-summary__item-block--nowrap">
 							<input type="text">
 							<div class="b-summary__note">Если вы в настоящее время учитесь укажите ожидаемый год окончания</div>
 						</div>
+					</div>
+				</div>
+
+				<div class="b-summary__item">
+					<div class="b-summary__item-title">
+						
+					</div>
+					<div class="b-summary__item-in">
 						<a href="#" class="b-summary__add"> Указать ещё одно место обучения <img src="img/add.png"></a>
 					</div>
 				</div>
@@ -459,7 +473,7 @@
 				</div>
 			</div>
 			<div class="b-summary__block">
-				<div class="b-summary__item">
+				<div class="b-summary__item not-clone">
 					<div class="b-summary__item-title">
 						
 					</div>
@@ -468,14 +482,15 @@
 					</div>
 				</div>
 
-				<div class="b-summary__item">
+				<div class="b-summary__item not-clone">
 					<div class="b-summary__item-title">
 						Родной язык
 					</div>
 					<div class="b-summary__item-in">
 						<select>
-							<option value="0">Русский</option>
-							<option value="1">Русский</option>
+							<option>Выберите</option>
+							<option>Русский</option>
+							<option>Немецкий</option>
 						</select>
 					</div>
 				</div>
@@ -487,15 +502,23 @@
 					<div class="b-summary__item-in">
 						<div class="b-summary__item-block">
 							<select>
-								<option value="0">Немецкий</option>
-								<option value="1">Немецкий</option>
+								<option>Выберите</option>
+								<option>Русский</option>
+								<option>Немецкий</option>
 							</select>
 							<select>
-								<option value="0">B1 - начальный</option>
-								<option value="1">B1 - начальный</option>
+								<option>B1 - начальный</option>
+								<option>B2 - начальный</option>
 							</select>
 							<a href="#" class="b-summary__button btn-1">Улучшить до B2</a>
 						</div>
+					</div>
+				</div>
+				<div class="b-summary__item">
+					<div class="b-summary__item-title">
+						
+					</div>
+					<div class="b-summary__item-in">
 						<a href="#" class="b-summary__add"> Добавить ещё язык <img src="img/add.png"></a>
 					</div>
 				</div>

@@ -1,6 +1,6 @@
 .b-company
 	flex none 
-	padding 60px 0 
+	padding 0 0 60px 
 	
 	&__banner 
 		height 350px
@@ -14,6 +14,18 @@
 			display flex
 			align-items flex-end
 			justify-content space-between
+			
+	.b-check__in
+		width 20px
+		height 20px
+		
+		&:before 
+			height 5px
+			width 11px
+	
+	.b-check--radio .b-check__in:before
+		width 10px
+		height 10px
 		
 	&__block-img 
 		width 181px
@@ -52,33 +64,61 @@
 			line-height 1.3
 		
 		&-in 
-			width 77%
+			max-width 620px
+			width 100%
 			
 			
 			input 
-				width 60%
+				width 100%
 				padding 5px 
 				
 			textarea 
-				width 60%
+				width 100%
 				height 235px
+				padding 20px 
 				
 	&__add 
 		color #037aff
 		font-weight 400
-		font-size 22px
+		font-size 18px
+		text-transform lowercase
 		text-decoration underline
 		line-height 1.3
 		&:hover 
 			text-decoration none
 			color #037aff
+		
+		&.js-delete 
+			font-size 0
+			padding-right 25px
+			height 38px
+			display inline-flex 
+			align-items center
+			position relative 
+			
+			&:before 
+				display block
+				font-size 18px
+				content 'Удалить'
+			
+			&:after 
+				content ''
+				display block 
+				position absolute 
+				right 0 
+				width 16px
+				top 50% 
+				height 2px 
+				margin-top -1px 
+				background currentColor
+			img 
+				display none 
 				
 	&__in
 		display flex
 		align-items center
 		margin-bottom 15px
-		margin-top 10px
-		width 77%
+		
 		img 
 			height 30px
 			width 30px
@@ -87,8 +127,9 @@
 		input 
 			margin-right 10px
 			
+			flex 1
+			
 		select 
-			width 10%
 			height 38px
 			
 		span 
@@ -97,18 +138,30 @@
 			font-size 19px
 			line-height 1.3
 			
+		&--delete 
+			margin-top 20px
+			
+	&__in-content 
+		.b-check 
+			font-size 16px
+			
 
 				
 	&__note 
 		color #000000
 		font-weight 400
-		font-size 22px
+		font-size 18px
 		line-height 1.3
-		padding-bottom 5px
-		width 58%
+		padding-bottom 10px
+		display flex
+		align-items center
+		
+		.svg-icon 
+			margin-right 10px
 		
 	.file 
 		margin-top 20px 
+		width auto
 		input
 			height 55px
 			
@@ -117,25 +170,16 @@
 			
 
 	@media screen and (max-width: 1024px) 
-		&__item 
-			&-in 
-				width 100%
 				
-				input,
-				textarea,
-				a 
-					width 100%
+	
 					
 		&__note 
 			width 100%
 			
 		&__in 
 			width 100%
-			select 
-				width 100%	
 				
 	@media screen and (max-width: 768px) 
-		padding 40px 0 
 		
 
 
@@ -193,7 +237,7 @@
 				 
 		&__in 
 			&--inputs 
-				flex-direction column
+				display block
 				input 
 					margin-right 0
 					margin-bottom 10px
@@ -202,3 +246,4 @@
 			&-in 
 				textarea 
 					height 200px
+		

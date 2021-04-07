@@ -121,14 +121,14 @@
 
 			</div>
 			<div elem="block">
-				<div elem="item">
+				<div elem="item" class="not-clone">
 					<div elem="item-title">
 						
 					</div>
 					<div elem="item-in">
 						<div elem="item-block">
 							<div elem="item-text">Опыт работы:</div>
-							<div elem="item-note">Нет опыта работы</div>
+							<a href="#" elem="item-note">Нет опыта работы</a>
 						</div>
 					</div>
 				</div>
@@ -140,8 +140,8 @@
 					<div elem="item-in">
 						<div elem="item-block">
 							<input type="date" elem="date">
-							<input type="date" elem="date">
-							<div elem="item-note">По настоящее время</div>
+							<input type="date" elem="date" class="js-last-date">
+							<a href="#" elem="item-note" class="js-today">По настоящее время</a>
 						</div>
 					</div>
 				</div>
@@ -182,9 +182,15 @@
 							<input type="file">
 							<div elem="in">{{ _icon('download') }} Upload a recommendation from a supervisor</div>
 						</div>
-						<div elem="item-block">
-							<a href="#" elem="add"> ещё одно место работы <img src="img/add.png"></a>
-						</div>
+					</div>
+				</div>
+				<div elem="item">
+					<div elem="item-title">
+
+					</div>
+					<div elem="item-in">
+						<a href="#" elem="add"> ещё одно место работы <img src="img/add.png"></a>
+
 					</div>
 				</div>
 			</div>
@@ -215,8 +221,8 @@
 						<div elem="item-block">
 							<input type="text">
 							<select>
-								<option value="0">EUR</option>
-								<option value="1">RUB</option>
+								<option>EUR</option>
+								<option>RUB</option>
 							</select>
 						</div>
 					</div>
@@ -228,14 +234,14 @@
 					</div>
 					<div elem="item-in">
 						<select>
-							<option value="0">Медицина, Фармацевтика</option>
-							<option value="1">Медицина, Фармацевтика</option>
+							<option>Медицина, Фармацевтика</option>
+							<option>Медицина, Фармацевтика</option>
 						</select>
 					</div>
 				</div>
 			</div>
 			<div elem="block">
-				<div elem="item">
+				<div elem="item" class="not-clone">
 					<div elem="item-title">
 						
 					</div>
@@ -250,8 +256,8 @@
 					</div>
 					<div elem="item-in">
 						<select>
-							<option value="0">Высшее</option>
-							<option value="1">Среднее</option>
+							<option>Высшее</option>
+							<option>Среднее</option>
 						</select>
 					</div>
 				</div>
@@ -288,10 +294,18 @@
 						Год окончания
 					</div>
 					<div elem="item-in">
-						<div elem="item-block">
+						<div elem="item-block" mods="nowrap">
 							<input type="text">
 							<div elem="note">Если вы в настоящее время учитесь укажите ожидаемый год окончания</div>
 						</div>
+					</div>
+				</div>
+
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
 						<a href="#" elem="add"> Указать ещё одно место обучения <img src="img/add.png"></a>
 					</div>
 				</div>
@@ -313,7 +327,7 @@
 				</div>
 			</div>
 			<div elem="block">
-				<div elem="item">
+				<div elem="item" class="not-clone">
 					<div elem="item-title">
 						
 					</div>
@@ -322,14 +336,15 @@
 					</div>
 				</div>
 
-				<div elem="item">
+				<div elem="item" class="not-clone">
 					<div elem="item-title">
 						Родной язык
 					</div>
 					<div elem="item-in">
 						<select>
-							<option value="0">Русский</option>
-							<option value="1">Русский</option>
+							<option>Выберите</option>
+							<option>Русский</option>
+							<option>Немецкий</option>
 						</select>
 					</div>
 				</div>
@@ -341,15 +356,23 @@
 					<div elem="item-in">
 						<div elem="item-block">
 							<select>
-								<option value="0">Немецкий</option>
-								<option value="1">Немецкий</option>
+								<option>Выберите</option>
+								<option>Русский</option>
+								<option>Немецкий</option>
 							</select>
 							<select>
-								<option value="0">B1 - начальный</option>
-								<option value="1">B1 - начальный</option>
+								<option>B1 - начальный</option>
+								<option>B2 - начальный</option>
 							</select>
 							<a href="#" class="btn-1" elem="button">Улучшить до B2</a>
 						</div>
+					</div>
+				</div>
+				<div elem="item">
+					<div elem="item-title">
+						
+					</div>
+					<div elem="item-in">
 						<a href="#" elem="add"> Добавить ещё язык <img src="img/add.png"></a>
 					</div>
 				</div>

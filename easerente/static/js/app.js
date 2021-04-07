@@ -82,9 +82,16 @@ $(function () {
   $('.js-clone').each(function (e) {
     $('.b-fixed__container').append($(this).clone(true));
   });
-  $('.b-company__add').on('click', function (e) {
+  $(document).on('click', '.b-company__add', function (e) {
     e.preventDefault();
-    $(this).closest('.b-company__in-content').before($(this).closest('.b-company__item').prev('.b-company__item').clone(true));
+
+    if ($(this).hasClass('js-delete')) {
+      $(this).closest('.b-company__item').remove();
+    } else {
+      var cloneElem = $(this).closest('.b-company__item').clone(true).addClass('is-add');
+      cloneElem.find("input, textarea").val('').end().find('.not-clone').remove().end().find('.b-company__add').addClass('js-delete');
+      $(this).closest('.b-company__item').after(cloneElem);
+    }
   });
   $('.b-edit__add').on('click', function (e) {
     e.preventDefault();
@@ -106,6 +113,20 @@ $(function () {
     $('.b-dropdown__menu').toggleClass("is-opened");
   });
   $(".b-summary__phone").mask("+7(999) 999-99-99");
+  $('.b-summary__add').on('click', function (e) {
+    e.preventDefault();
+    var cloneElem = $(this).closest('.b-summary__block').clone(true);
+    cloneElem.find("input, textarea").val('').end().find('.not-clone').remove();
+    $(this).closest('.b-summary__block').addClass('is-add');
+    $(this).closest('.b-summary__block').after(cloneElem);
+    $(this).closest('.b-summary__item').remove();
+  });
+  $('.js-today').on('click', function (event) {
+    event.preventDefault();
+    var today = new Date();
+    today = today.getFullYear() + "-" + ((today.getMonth() + 1 < 10 ? '0' : '') + (today.getMonth() + 1)) + "-" + ((today.getDate() < 10 ? '0' : '') + today.getDate());
+    $(this).prev('.js-last-date').val(today);
+  });
   var PAGE = $('html, body');
   var pageScroller = $('.page-scroller');
   var inMemoryClass = 'page-scroller--memorized';
