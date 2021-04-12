@@ -1992,12 +1992,18 @@ button {
 
 .b-form__password,
 .b-form__mail,
-.b-form__language {
+.b-form__language,
+.b-form__error {
   display: -ms-flexbox;
   display: flex;
   -ms-flex-align: center;
       align-items: center;
   margin-bottom: 25px;
+}
+
+.b-form__error {
+  color: #f00;
+  margin: 0;
 }
 
 .b-form input {
@@ -4249,7 +4255,8 @@ button {
 
   .b-form__mail,
   .b-form__password,
-  .b-form__language {
+  .b-form__language,
+  .b-form__error {
     -ms-flex-direction: column;
         flex-direction: column;
     -ms-flex-align: start;
@@ -4258,7 +4265,8 @@ button {
 
   .b-form__mail input,
   .b-form__password input,
-  .b-form__language input {
+  .b-form__language input,
+  .b-form__error input {
     margin-left: 0;
     max-width: 480px;
   }
