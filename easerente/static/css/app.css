@@ -1991,15 +1991,16 @@ button {
 }
 
 .b-form__password,
-.b-form__mail {
+.b-form__mail,
+.b-form__language {
   display: -ms-flexbox;
   display: flex;
   -ms-flex-align: center;
       align-items: center;
+  margin-bottom: 25px;
 }
 
-.b-form__password input,
-.b-form__mail input {
+.b-form input {
   border: 1px solid #232323;
   margin-left: 30px;
   padding: 5px 10px;
@@ -2008,16 +2009,21 @@ button {
   width: 100%;
 }
 
+.b-form select {
+  padding: 5px 10px 5px 0;
+  border: none;
+  background: none;
+  border-bottom: 1px solid #444;
+  outline: none;
+  cursor: pointer;
+  padding-bottom: 5px;
+}
+
 .b-form__note {
   font-size: 18px;
   font-weight: 400;
   line-height: 1.3;
-  width: 10%;
-  text-align: center;
-}
-
-.b-form__mail {
-  margin-bottom: 25px;
+  width: 20%;
 }
 
 .b-form__info {
@@ -2653,6 +2659,28 @@ button {
 .b-dropdown__menu > li.is-opened .svg-icon {
   -webkit-transform: rotate(180deg);
           transform: rotate(180deg);
+}
+
+.b-dropdown .b-check {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: start;
+      align-items: flex-start;
+  -ms-flex-pack: justify;
+      justify-content: space-between;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.1;
+  color: #000;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.b-dropdown .b-check span {
+  color: #ec4433;
+  -ms-flex: 1 0 auto;
+      flex: 1 0 auto;
+  text-align: right;
 }
 
 .b-dropdown .svg-icon {
@@ -4220,7 +4248,8 @@ button {
   }
 
   .b-form__mail,
-  .b-form__password {
+  .b-form__password,
+  .b-form__language {
     -ms-flex-direction: column;
         flex-direction: column;
     -ms-flex-align: start;
@@ -4228,7 +4257,8 @@ button {
   }
 
   .b-form__mail input,
-  .b-form__password input {
+  .b-form__password input,
+  .b-form__language input {
     margin-left: 0;
     max-width: 480px;
   }
