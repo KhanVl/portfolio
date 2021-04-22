@@ -4268,6 +4268,66 @@ h3 {
   padding-bottom: 40px;
 }
 
+.page-scroller {
+  opacity: 0;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  border: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
+  position: fixed;
+  z-index: 1050;
+  right: 20px;
+  bottom: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: rgba(3,169,244,0.1);
+  cursor: pointer;
+  -webkit-backface-visibility: hidden;
+          backface-visibility: hidden;
+  -webkit-transform: translateZ(0);
+          transform: translateZ(0);
+  transition: opacity 0.16s linear;
+  pointer-events: none;
+}
+
+.page-scroller__ctrl {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-top: -12px;
+  margin-left: -12px;
+  fill: #666;
+  width: 24px;
+  height: 24px;
+  transition: -webkit-transform 0.25s ease-in-out;
+  transition: transform 0.25s ease-in-out;
+  transition: transform 0.25s ease-in-out, -webkit-transform 0.25s ease-in-out;
+}
+
+.page-scroller:hover,
+.page-scroller:focus {
+  background-color: rgba(3,169,244,0.12);
+}
+
+.page-scroller:active {
+  background-color: rgba(3,169,244,0.14);
+}
+
+.page-scroller--memorized .page-scroller__ctrl {
+  -webkit-transform: rotate(180deg);
+          transform: rotate(180deg);
+}
+
+.page-scroller--memorized,
+.page-scroller--visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
 .remodal {
   background: #fff;
   padding: 40px;
