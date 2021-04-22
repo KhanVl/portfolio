@@ -1,0 +1,116 @@
+.m-servicesBlock
+    flex none
+    padding-top 132px
+    background #f8f8f8
+    overflow hidden
+    @media (max-width:1280px)
+        padding-top 60px
+    @media (max-width:768px)
+        padding-top 30px
+    &__inner
+        display flex
+        font-size 0
+        align-items flex-end
+    &__title
+        font-family: Museo Sans Cyrl;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 58px;
+        color: #212121;
+        margin-bottom 26px
+        @media (max-width:1280px)
+            text-align center
+            margin-bottom 16px
+        @media (max-width:1023px)
+            text-align center
+            font-size 38px
+            line-height: 1.3
+        @media (max-width:480px)
+            font-size 24px
+    &__discription
+        font-family: TT Hoves;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 17px;
+        line-height: 20px;
+        color: #212121;
+        margin-bottom 57px
+        @media (max-width:1280px)
+            text-align center
+        @media (max-width:1023px)
+            margin-bottom 20px  
+    &__left
+        margin-left -67px
+        @media (max-width:1280px)
+            display none
+    &__right
+        margin-left 129px
+        @media (max-width:1280px)
+            margin-left 0
+            flex 1
+    &__columns
+        display flex
+        .m-servicesBlock__column:first-child
+            margin-right 91px
+        @media (max-width:1280px)
+            justify-content center
+        @media (max-width:1024px)
+            flex-direction column
+            align-items center
+    &__column
+        @media (max-width:1024px)
+            max-width 350px
+            width 100%
+            margin-right 0 !important
+    &__item
+        display flex
+        max-width 350px
+        margin-bottom 75px
+        @media (max-width:1280px)
+            margin-bottom 50px
+    &__number
+        min-width 37px
+        font-family: Museo Sans Cyrl;
+        font-style: normal;
+        font-weight: 900;
+        font-size: 17px;
+        line-height: 130%;
+        text-align: right;
+        color: #FF0000;
+        text-align-last left
+    &__content
+        &-title
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: 900;
+            font-size: 17px;
+            line-height: 20px;
+            text-transform: uppercase;
+            color: #212121;
+            margin-bottom 11px
+        &-anonce
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 15px;
+            line-height: 145%;
+            color: #212121;
+            margin-bottom 16px
+        &-link a  
+            font-family: TT Hoves;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 15px;
+            line-height: 18px;
+            color: #FF0000;
+            position relative
+            padding-right 35px
+            &:before
+                content ''
+                position absolute
+                right 0
+                top 5px
+                width 24px
+                height 9px
+                background url(../img/Arrow 2.svg) 0 0 no-repeat

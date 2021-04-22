@@ -1,0 +1,30 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+	header: false
+	footer: false
+	left: false
+	right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block main %}
+	{% include 'b-clothingRepair.html' %}
+	{% include 'b-allServices.html' %}
+	{% include 'b-workExamples.html' %}
+	{% set mods = 'margin' %}
+	{% include 'b-tabs.html' %}
+	{% include 'b-fieldService.html' %}
+	{% include 'b-textInfoBlock.html' %}
+	{% include 'b-map.html' %}
+
+{% endblock %}
+
+{% block afterMain %}
+	{% include 'remodal.html' %}
+{% endblock %}

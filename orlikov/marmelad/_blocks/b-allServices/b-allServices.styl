@@ -1,0 +1,82 @@
+.b-allServices
+    flex none
+    padding 143px 0 105px
+    @media (max-width:1280px)
+        padding 100px 0
+    @media (max-width:767px)
+        padding 40px 0
+    &__items
+        display flex
+        justify-content space-between
+        flex-wrap wrap
+        @media (max-width:1280px)
+            justify-content space-around
+    &__item
+        display flex
+        flex 0 0 350px
+        max-width 350px
+        margin-bottom 58px
+        margin-right 100px
+        &:nth-child(3n)
+            margin-right 0  
+        @media (max-width:1280px)
+            margin-bottom 48px      
+            margin-right 0    
+        @media (max-width:767px)
+            flex 0 0 100% 
+            max-width 100%
+            &:last-child
+                margin-bottom 0
+    &__number
+        min-width 44px
+        font-family: Museo Sans Cyrl;
+        font-style: normal;
+        font-weight: 900;
+        font-size: 20px;
+        line-height: 140%;
+        text-align: right;
+        color: #FF0000;
+        text-align-last left
+        @media (max-width:767px)
+            font-size 16px
+    &__content
+        &-title
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: 900;
+            font-size: 20px;
+            line-height: 140%;
+            text-transform: uppercase;
+            color: #212121;
+            margin-bottom 11px
+            @media (max-width:767px)
+                font-size 16px
+        &-anonce
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 15px;
+            line-height: 145%;
+            color: #212121;
+            margin-bottom 16px
+            @media (max-width:767px)
+                font-size 14px
+        &-link a  
+            font-family: TT Hoves;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 15px;
+            line-height: 18px;
+            color: #FF0000;
+            position relative
+            padding-right 35px
+            @media (max-width:767px)
+                font-size 14px
+            &:before
+                content ''
+                position absolute
+                right 0
+                top 5px
+                width 24px
+                height 9px
+                background url(../img/Arrow 2.svg) 0 0 no-repeat

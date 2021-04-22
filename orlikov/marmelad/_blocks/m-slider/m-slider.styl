@@ -1,0 +1,169 @@
+.m-slider
+    flex none
+    background #d7eaeb
+    &__inner
+        display flex
+        justify-content center
+        position relative
+    &__slider
+        display flex
+        max-width 1074px
+        .owl-nav
+            position absolute
+            top 50%
+            left 0
+            right 0
+            @media (max-width:1390px)
+                bottom 10px
+                top auto    
+                height 48px
+            @media (max-width:767px)
+                display none
+        .owl-prev
+            position absolute
+            top 0
+            left -143px
+            outline none
+            width 48px
+            height 48px
+            background #E7F2F3 !important
+            border-radius 50%
+            font-size 0 !important
+            transition background-color .5s
+            z-index 10
+            @media (max-width:1390px)
+                left 0
+            &:before
+                content ''
+                position absolute
+                left 0
+                right 0
+                bottom 0
+                top 0
+                background url(../img/Vector1.svg) center center no-repeat
+                display flex
+                align-items center
+                justify-content center
+                transform: rotate(180deg);
+            &:hover
+                background #fff !important
+        .owl-next
+            position absolute
+            top 0
+            right -143px
+            outline none
+            width 48px
+            height 48px
+            background #E7F2F3 !important
+            border-radius 50%
+            font-size 0 !important
+            transition background-color .5s
+            z-index 10
+            @media (max-width:1390px)
+                left 52px
+                right auto
+            &:before
+                content ''
+                position absolute
+                left 0
+                right 0
+                bottom 0
+                top 0
+                background url(../img/Vector1.svg) center center no-repeat
+                display flex
+                align-items center
+                justify-content center
+            &:hover
+                background #fff !important
+        .owl-dots
+            position absolute
+            bottom 20px
+            left 0
+            right 0
+            text-align center
+            @media (max-width:479px)
+                bottom auto
+                top 5px
+        .owl-dot
+            width 12px
+            height 12px
+            border: 0.5px solid #FFFFFF !important;
+            box-sizing: border-box
+            border-radius 50%
+            margin 0 2px
+            transition background-color .5s
+        .owl-dot.active
+            background #fff
+    &__item
+        display flex
+        justify-content space-between
+        max-width 1074px
+        min-height 400px
+        height 100%
+        @media (max-width:767px)
+            min-height 250px
+        &-content
+            margin-top 94px
+            @media (max-width:1280px)
+                margin-top 50px
+        &-title
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: 600;
+            font-size: 48px;
+            line-height: 125.5%;
+            text-transform: uppercase;
+            color: #212121;
+            max-width 739px
+            @media (max-width:1280px)
+                font-size 38px
+            @media (max-width:767px)
+                font-size 25px
+            @media (max-width:479px)
+                font-size 18px
+        &-link
+            margin-top 48px
+            @media (max-width:1280px)
+                margin-top 20px
+            a
+                font-family: Museo Sans Cyrl;
+                font-style: normal;
+                font-weight: normal;
+                font-size: 12px;
+                line-height: 14px;
+                display: flex;
+                align-items: center;
+                text-transform: uppercase;
+                color: #45464D;
+                background #ebf5f5
+                display inline-block
+                padding 10px 34px
+                transition background-color .2s, color .2s
+                @media (max-width:479px)
+                    padding 8px 15px
+                &:hover
+                    background #f00
+                    color #fff
+        &-img  
+            display flex
+            align-items flex-end
+            @media (max-width:1023px)
+                max-width 204px
+            @media (max-width:767px)
+                max-width 124px
+    .fsSmall
+        .m-slider__item-title
+            font-size 38px
+            @media (max-width:767px)
+                font-size 25px
+            @media (max-width:479px)
+                font-size 18px
+    .redBut
+        .m-slider__item-link a
+            color #fff
+            background #f00
+            transition background-color .5s, color .5s, box-shadow .5s
+            &:hover
+                color #f00
+                background #fff
+                box-shadow: inset 0px 0px 0px 1px rgba(255,0,0,1)

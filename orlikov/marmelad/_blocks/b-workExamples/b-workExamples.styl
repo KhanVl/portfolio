@@ -1,0 +1,114 @@
+.b-workExamples
+    flex none
+    margin-bottom 140px
+    @media (max-width:1023px)
+        margin-bottom 80px
+    @media (max-width:767px)
+        margin-bottom 0
+    &__slider
+        position relative
+        @media (max-width:767px)
+            padding-bottom 25px    
+    &__title
+        font-family: Museo Sans Cyrl;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 140%;
+        color: #212121;
+        margin-bottom 64px
+        @media (max-width:1280px)
+            font-size 38px
+            margin-bottom 30px
+        @media (max-width:767px)
+            font-size 24px
+            margin-bottom 30px
+            text-align center
+    &__content
+        display flex
+        justify-content center
+    &__item
+        &-left
+            display flex
+            align-items flex-end
+            margin-right: 28px;
+            @media (max-width:1023px)
+                flex-direction column
+                align-items center
+                margin-right 0
+            .b-workExamples__item-title
+                text-align right
+                @media (max-width:1023px)
+                    text-align center
+        &-right
+            display flex
+            align-items flex-end
+            @media (max-width:1023px)
+                flex-direction column
+                align-items center
+        &-img
+            margin 0 30px
+            @media (max-width:1023px)
+                margin 0 20px    
+            @media (max-width:767px)
+                margin 0 10px
+        &-title
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 24px;
+            line-height: 29px;
+            text-transform: uppercase;
+            color: #45464D;
+            min-width 85px
+            @media (max-width:1023px)
+                order 1
+                text-align center
+                margin-top 10px
+            @media (max-width:479px)
+                font-size 16px
+        &-text
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 18px;
+            line-height: 22px;
+            color: #45464D;
+            margin-top 30px
+            text-align center
+            @media (max-width:767px)
+                margin-top 15px
+            @media (max-width:479px)
+                margin-top 5px
+                font-size 16px
+    &__content
+        display flex
+    .owl-prev
+        position absolute
+        top 39%
+        left 86px
+        width 115px
+        height 20px
+        background url(../img/longArrow.svg) 0 50% no-repeat !important
+        font-size 0 !important
+        outline none
+        @media (max-width:1280px)
+            top auto
+            bottom 0
+        @media (max-width:479px)
+            width 58px
+    .owl-next
+        position absolute
+        top 39%
+        right 86px
+        width 115px
+        height 20px
+        background url(../img/longArrow.svg) 0 50% no-repeat !important
+        font-size 0 !important
+        transform: rotate(180deg);
+        outline none
+        @media (max-width:1280px)
+            top auto
+            bottom 0
+        @media (max-width:479px)
+            width 58px

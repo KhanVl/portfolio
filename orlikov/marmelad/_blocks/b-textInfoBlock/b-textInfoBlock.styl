@@ -1,0 +1,66 @@
+.b-textInfoBlock
+    flex none
+    padding 152px 0 73px
+    @media (max-width:1280px)
+        padding 80px 0
+    @media (max-width:1023px)
+        padding 40px 0
+    &__inner
+        display flex
+        @media (max-width:1023px)
+            flex-direction column
+    &__title
+        font-family: Museo Sans Cyrl;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 100%;
+        color: #212121;
+        flex 0 0 596px
+        @media (max-width:1280px)
+            flex 0 0 30%
+            font-size 38px
+        @media (max-width:1023px)
+            flex 0 0 100%
+            margin-bottom 20px
+        @media (max-width:767px)
+            font-size 24px
+    &__anonce
+        font-family: Museo Sans Cyrl;
+        font-style: normal;
+        font-weight: 300;
+        font-size: 18px;
+        color: #212121;
+        max-width 882px
+        line-height: 1.6;
+        @media (max-width:1023px)
+            font-size 14px
+        span
+            font-weight normal
+    &__items
+        margin-top 69px
+        @media (max-width:1023px)
+            margin-top 30px
+        &-title
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: 600;
+            font-size: 18px;
+            line-height: 160%;
+            color: #212121;
+            margin-bottom 12px
+        &-item
+            position relative
+            padding-left 12px
+            margin-bottom: 32px;
+            &:last-child
+                margin-bottom 0
+            &:before
+                content ''
+                position absolute
+                top 10px
+                left -8px
+                width 8px
+                height 8px
+                background #f00
+                border-radius 50%

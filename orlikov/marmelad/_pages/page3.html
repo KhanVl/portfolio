@@ -1,0 +1,29 @@
+= yaml =
+pageTitle: Ателье орликов в Москве
+layout: !!map
+	header: true
+	footer: true
+	left: false
+	right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block main %}
+	{% include 'b-studio.html' %}
+	{% include 'm-advantages.html' %}
+	{% include 'i-slider.html' %}
+	{% include 'b-video.html' %}
+	{% include 'b-awards.html' %}
+	{% include 'b-warranty.html' %}
+	{% include 'b-cooperation.html' %}
+	{% include 'b-instagram.html' %}
+	
+{% endblock %}
+
+{% block afterMain %}
+	{% include 'remodal.html' %}
+{% endblock %}

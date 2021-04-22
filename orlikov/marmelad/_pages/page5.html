@@ -1,0 +1,41 @@
+= yaml =
+pageTitle: СКИДКА 5% ЗА УСТАНОВКУ ПРИЛОЖЕНИЯ ОРЛИКОВ
+layout: !!map
+	header: false
+	footer: false
+	left: false
+	right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block main %}
+{% include 'b-appendix.html' %}
+{% include 'p-loyalty.html' %}
+{% include 'm-slider.html' %}
+{% include 'b-discount.html' %}
+{% include 'b-fieldService.html' %}
+{% include 'b-advantages.html' %}
+<div block="m-connectWithUs">
+	<div elem="inner" class="site-width">
+		<div elem="title">Найти ближайшее ателье</div><!-- <= title -->
+		<div elem="anonce">Закажите звонок специалиста или позвоните<br> по телефону <a href="tel:+74950211112">+7 (495) 021–11–12</a></div><!-- <= anonce -->
+		<form action="" elem="checkout">
+			<span elem="checkout-input">
+				<span elem="checkout-number">+7</span>
+				<input  type="text" placeholder="(900) 000-00-00">
+			</span>
+			<button elem="checkout-button">Заказать звонок</button>
+		</form>
+	</div><!-- <= inner -->
+</div><!-- m-connectWithUs -->
+{% set mods = "full" %}
+{% include 'b-map.html' %}
+{% endblock %}
+
+{% block afterMain %}
+{% include 'remodal.html' %}
+{% endblock %}

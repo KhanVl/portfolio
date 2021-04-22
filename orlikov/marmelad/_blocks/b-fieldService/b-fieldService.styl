@@ -1,0 +1,156 @@
+.b-fieldService
+	flex none
+	background #F3F3F3
+	padding 30px 0 65px
+	@media (max-width:1280px)
+		padding 10px 0
+	@media (max-width:1023px)
+		padding 30px 0	
+	&__inner
+		display flex
+		justify-content space-around
+	&__left
+		max-width 610px
+		margin-top 53px
+		margin-left 44px
+		@media (max-width:1280px)
+			margin 0
+			display flex
+			flex-direction column
+			justify-content center
+	&__right
+		margin-right: 37px;
+		@media (max-width:1280px)
+			margin-right 0
+			max-width 50%
+		@media (max-width:1023px)
+			display none
+	&__title
+		font-family: Museo Sans Cyrl;
+		font-style: normal;
+		font-weight: 600;
+		font-size: 50px;
+		line-height: 140%;
+		color: #212121;
+		margin-bottom: 32px;
+		@media screen and (max-width: 1280px)
+			font-size 32px
+			line-height 1	
+			margin-bottom 10px
+		@media (max-width:1023px)
+			text-align center
+		@media screen and (max-width: 436px)
+			font-size 24px
+	&__anonce
+		font-family: Museo Sans Cyrl;
+		font-style: normal;
+		font-weight: 300;
+		font-size: 20px;
+		line-height: 140%;
+		color: #212121;
+		margin-bottom: 5px;
+		@media screen and (max-width: 1280px)
+			font-size 14px
+		@media (max-width:1023px)
+			text-align center
+		a
+			font-weight 300
+			color #f00
+			text-decoration underline
+			&:hover
+				text-decoration none
+	&__checkout
+		margin-top 58px
+		font-style 0
+		display flex
+		position relative
+		@media screen and (max-width: 1280px)
+			margin-top 20px
+		@media (max-width:1023px)
+			text-align center
+			justify-content center
+		@media screen and (max-width: 436px)
+			justify-content center
+		&-input
+			display flex
+			font-family: TT Hoves;
+			font-size: 20px;
+			line-height: 24px;
+			color #a2a2a2
+			padding 0
+			background: #FFFFFF;
+			border: 1px solid #F3F3F3;
+			box-sizing: border-box;
+			box-shadow: 0px 4px 15px rgba(54, 67, 73, 0.08);
+			margin-right 27px
+			max-width 310px
+			width 100%
+			@media screen and (max-width: 1280px)
+				font-size 16px
+				max-width 220px   
+				margin-right 10px
+			@media screen and (max-width: 480px)
+				max-width 61%
+			@media screen and (max-width: 436px)
+				font-size 14px
+				margin-right 0
+			input
+				outline none
+				border none
+				padding 0 12px
+				width 100%
+				font-family: TT Hoves;
+				font-size: 20px;
+				line-height: 24px;
+				color #a2a2a2
+				@media screen and (max-width: 1280px)
+					font-size 16px
+				@media screen and (max-width: 436px)
+					font-size 13px
+				&::placeholder
+					font-family: TT Hoves;
+					font-size: 20px;
+					line-height: 24px;
+					color #a2a2a2
+					@media screen and (max-width: 1280px)
+						font-size 16px
+					@media screen and (max-width: 436px)
+						font-size 13px
+		&-number
+			background #F8F8F8
+			padding 15px 18px 15px 17px
+			display inline-block
+			min-width 56px
+			@media screen and (max-width: 1280px)
+				padding 10px 15px 10px 16px
+				min-width 50px
+			@media screen and (max-width: 480px)
+				padding 7px 10px 5px 11px
+				min-width 41px
+		&-button
+			outline none
+			font-family: Museo Sans Cyrl;
+			font-size: 16px;
+			line-height: 18px;
+			display: flex;
+			align-items: center;
+			text-transform: uppercase;
+			color #fff
+			border none
+			background: #FF0000;
+			box-shadow: 0px 4px 15px rgba(54, 67, 73, 0.08);
+			padding 0 25px
+			transition background-color .5s, color .5s
+			border 2px solid #FF0000
+			@media screen and (max-width: 1280px)
+				font-size 13px
+				padding 0 10px
+			@media screen and (max-width: 436px)
+				font-size 11px
+				padding 0 3px
+			&:hover
+				background #fff
+				color #FF0000
+			&:active,
+			&:focus
+				outline none

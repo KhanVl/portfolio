@@ -1,0 +1,107 @@
+.b-clothingRepair
+    flex none
+    padding 85px 0
+    position relative
+    @media screen and (max-width: 1280px)
+        padding 80px 0
+
+    @media (max-width:1023px)
+        padding 50px 0
+    @media (max-width:767px)
+        padding 30px 0
+    &__inner
+        display flex
+        justify-content space-between
+        @media screen and (max-width: 1280px) 
+            display block
+    &__left
+        padding-top 35px
+        @media screen and (max-width: 1280px)
+            padding-top 0
+            position relative
+            z-index 1
+    &__right
+        margin-right 22px
+        overflow hidden
+        @media screen and (max-width: 1280px) 
+            margin 20px 0 0
+            text-align center
+            
+            img 
+                max-width 50%
+
+    &__title
+        h1
+            font-weight: 600;
+            font-size: 65px;
+            line-height: 140%;
+            text-transform uppercase
+            color #212121
+            font-family Museo Sans Cyrl
+            margin-bottom 15px
+            @media screen and (max-width: 1280px)
+                line-height 1
+                font-size 55px
+            @media screen and (max-width: 1023px)
+                text-align center
+                font-size 38px
+            @media screen and (max-width: 480px)
+                font-size 26px
+    &__discription
+        font-weight: 300;
+        font-size: 24px;
+        line-height: 160%;
+        letter-spacing: 1px;
+        margin-bottom: 60px;
+        @media screen and (max-width: 1280px)
+            line-height 1
+            font-size 20px
+            margin-bottom 30px
+        @media screen and (max-width: 1023px)
+            text-align center
+        @media screen and (max-width: 480px)
+            font-size 17px    
+    &__items
+        display flex
+        flex-wrap wrap
+        justify-content space-between
+        @media (max-width:767px)
+            justify-content center
+    &__item
+        max-width 226px
+        margin-right 20px
+        padding 16px 16px
+        @media (max-width:1023px)
+            margin-right 0
+            max-width 245px
+            width 50%
+            text-align center
+        &-img
+            margin-bottom: 16px;
+            @media (max-width:767px)
+                margin-bottom 10px
+            img
+                @media (max-width:1280px)
+                    background #fff
+                    border-radius 5px
+                    padding 3px
+        &-title
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: 900;
+            font-size: 16px;
+            line-height: 140%;
+            color: #212121;
+            margin-bottom 9px
+            @media (max-width:767px)
+                margin-bottom 5px
+        &-anonce
+            max-width 238px
+            font-family: Museo Sans Cyrl;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 14px;
+            line-height: 140%;
+            color: #000000;
+            @media (max-width:767px)
+                max-width 100%

@@ -1,0 +1,29 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+	header: false
+	footer: false
+	left: false
+	right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block main %}
+	{% include 'm-firstBlock.html' %}
+	{% include 'm-servicesBlock.html' %}
+	{% include 'm-slider.html' %}
+	{% include 'm-advantages.html' %}
+	{% include 'm-editBlock.html' %}
+	{% include 'm-connectWithUs.html' %}
+	{#% include 'b-singlePhone.html' %#}
+	{% include 'b-map.html' %}
+{% endblock %}
+
+{% block afterMain %}
+	{% include 'remodal.html' %}
+{% endblock %}

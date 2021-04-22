@@ -1,0 +1,26 @@
+= yaml =
+pageTitle: page8
+bodyClasses: home
+layout: !!map
+	header: true
+	footer: true
+	left: false
+	right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block main %}
+	{% include 'b-atelierAvenue.html' %}
+	{% set mods = 'margin' %}
+	{% include 'b-appendix.html' %}
+
+	{% include 'b-map.html' %}
+{% endblock %}
+
+{% block afterMain %}
+	{% include 'remodal.html' %}
+{% endblock %}

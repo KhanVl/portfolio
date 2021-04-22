@@ -1,0 +1,80 @@
+<div block="b-map" mods="{{mods}}">
+	{% if mods == 'contacts' %}
+			<div elem="content" class="site-width">
+				<div elem="in">
+					<div elem="part" mods="info">
+						<div elem="title">Единый телефон сети</div>
+						<div elem="info">
+							<div elem="info-icon">
+								<img src="img/phonemini.svg" alt="">
+							</div>
+							<a href="tel:+74950211112">+7 (495)021–11–12</a>
+							<div elem="info-note">Ежедневно с 09:00 до 23:00</div>
+						</div>	
+						<div elem="info">
+							<div elem="info-icon">
+								<img src="img/whatsapp.svg" alt="">
+							</div>
+							<a href="tel:+79266484545">+7 (926)648–45–45</a>
+							<div elem="info-note">Отправить фото на консультацию</div>
+						</div>	
+						<div elem="info">
+							<div elem="info-icon">
+								<img src="img/email.svg" alt="">
+							</div>
+							<a href="mailto:info@orlikov.ru">info@orlikov.ru</a>
+						</div>	
+					</div>
+					<div elem="part" mods="address">
+						<div elem="title">Адреса:</div>
+						<div elem="location">
+							
+						</div>
+					</div>
+				</div>
+			</div>	
+			<div elem="block" id="map"></div>
+	{% else %}
+		{% if mods != 'full' %}
+			<div elem="content" class="site-width">
+				<div elem="in">
+					<div elem="part" mods="info">
+
+						<div elem="title">Единый телефон сети</div>
+						<div elem="info">
+							<div elem="info-icon">
+								<img src="img/phonemini.svg" alt="">
+							</div>
+							<a href="tel:+74950211112">+7 (495)021–11–12</a>
+							<div elem="info-note">Ежедневно с 09:00 до 23:00</div>
+						</div>	
+						<div elem="info">
+							<div elem="info-icon">
+								<img src="img/whatsapp.svg" alt="">
+							</div>
+							<a href="tel:+79266484545">+7 (926)648–45–45</a>
+							<div elem="info-note">Отправить фото на консультацию</div>
+						</div>	
+						<div elem="info">
+							<div elem="info-icon">
+								<img src="img/email.svg" alt="">
+							</div>
+							<a href="mailto:info@orlikov.ru">info@orlikov.ru</a>
+						</div>	
+					</div>
+					<div elem="part" mods="address">
+						<div elem="title">Адреса:</div>
+						<div elem="location">
+							
+						</div>
+					</div>
+				</div>
+			{% endif %}
+				<div elem="block" id="map"></div>
+			{% if mods != 'full' %}
+			</div>	
+		{% endif %}
+	{% endif %}
+	
+</div><!-- b-map -->
+

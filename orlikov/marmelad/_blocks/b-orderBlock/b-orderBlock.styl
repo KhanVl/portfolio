@@ -1,0 +1,181 @@
+.b-orderBlock
+    flex none
+    padding 70px 0
+    @media (max-width:1280px)
+        padding 40px 0
+    &__title
+        font-family: Museo Sans Cyrl;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 50px;
+        line-height: 140%;
+        color: #212121;
+        margin-bottom: 32px;
+        text-align center
+        @media screen and (max-width: 1280px)
+            font-size 38px
+            margin-bottom 10px
+        @media screen and (max-width: 1023px)
+            font-size 26px
+    &__anonce
+        font-family: Museo Sans Cyrl;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 20px;
+        line-height: 140%;
+        text-align: center;
+        color: #212121;
+        margin-bottom: 5px;
+        @media screen and (max-width: 1280px)
+            font-size 16px
+        @media screen and (max-width: 436px)
+            font-size 14px
+        a
+            font-weight 700
+            color #f00
+            &:hover
+                text-decoration underline
+    &__items
+        display flex
+        justify-content center
+        margin-bottom 40px
+        margin-top 40px
+        @media (max-width:1280px)
+            flex-wrap wrap
+            justify-content space-around
+            margin-bottom 20px
+    &__item
+        max-width 280px
+        flex 0 0 280px
+        margin-right 20px
+        @media (max-width:1280px)
+            margin-bottom 30px
+            margin-right 0
+        @media (max-width:1023px)
+            margin-bottom 20px
+        &--dateMod
+            position relative
+            &:before
+                content ''
+                position absolute
+                right 18px
+                top 12px
+                width 21px
+                height 22px
+                background: url(../img/date_range.svg) no-repeat;
+                pointer-events none
+        &--addrMod
+            position relative
+            &:before
+                content ''
+                position absolute
+                right 18px
+                top 12px
+                width 14px
+                height 20px
+                background: url(../img/addrIcon.svg) no-repeat;
+                pointer-events none
+        &:last-child
+            margin-right 0
+        &--number
+            display flex
+        &-number
+            background #f8f8f8
+            color #a2a2a2
+            font-family: TT Hoves;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 15px;
+            line-height: 18px
+            padding 15px
+            width: 52px;
+        input
+            color #a2a2a2
+            font-family: TT Hoves;
+            font-style: normal;
+            font-weight: normal;
+            font-size: 15px;
+            line-height: 18px
+            outline none
+            background: #FFFFFF;
+            border: 1px solid #F3F3F3;
+            box-sizing: border-box;
+            box-shadow: 0px 4px 15px rgba(54, 67, 73, 0.08);
+            padding 10px 12px
+            width 100%
+            display block  
+            height: 48px;
+        input[type="date"]::-webkit-calendar-picker-indicator
+            color: rgba(0, 0, 0, 0);
+            opacity: 1;
+            display: block;
+            background: url(../img/date_range.svg) no-repeat;
+            width: 20px;
+            height: 20px;
+            border-width: thin;
+            outline none
+                 
+    &__buttons
+        display flex
+        flex-direction column
+        align-items center
+        
+    &__button
+        padding 18px 83px
+        margin-bottom 8px
+        border 2px solid transparent 
+        transition .4s ease all
+        &:hover
+            border 2px solid #f00   
+            
+        @media screen and (max-width: 480px)
+            min-width 280px
+            padding 18px 30px         
+    &__send-text
+        font-family: TT Hoves;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 11px;
+        line-height: 13px;
+        color: #45464D;
+.b-check2 
+    display flex
+    align-items center 
+    font-weight: 300;
+    font-size: 11px;
+    line-height: 13px;
+    color: #161E1E;
+    cursor pointer
+    margin 0
+    font-family: TT Hoves;
+    position relative
+    &__in 
+        width 12px 
+        height 12px 
+        position relative 
+        min-width 12px
+        margin-right 10px
+        border: 1px solid rgba(#040707, .2);
+        background #000
+        &:before 
+            content ''
+            display block 
+            height 4px 
+            width 7px 
+            border-left 1.5px solid #fff
+            border-bottom 1.5px solid #fff
+            position absolute 
+            left 50% 
+            top 50% 
+            transform translate(-50%, -70%) rotate(-50deg)
+            opacity 0 
+            transition .4s ease all
+    input 
+        position absolute 
+        left 0 
+        top 0 
+        opacity 0
+        &:checked 
+            & + .b-check2__in 
+                &:before 
+                    opacity 1

@@ -1,0 +1,52 @@
+= yaml =
+pageTitle: Единый телефон сети
+layout: !!map
+	header: false
+	footer: false
+	left: false
+	right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+{% endblock %}
+
+{% block main %}
+{% set mods = "contacts" %}
+{% include 'b-map.html' %}
+<div block="m-connectWithUs">
+	<div elem="inner" class="site-width">
+		<div elem="title">Не нашли ателье рядом?</div>
+		<div elem="anonce">Оформите ВЫЕЗДНОЕ ОБСЛУЖИВАНИЕ<br> <a href="#">Подробнее об услуге</a></div>
+		<form action="" elem="checkout">
+			<span elem="checkout-input">
+				<span elem="checkout-number">+7</span>
+				<input  type="text" placeholder="(900) 000-00-00">
+			</span>
+			<button elem="checkout-button">Заказать звонок</button>
+		</form>
+	</div>
+</div>
+
+
+<div block="b-cooperation" mods="white">
+	<div elem="content" class="site-width" mods="white">
+		<div elem="img"><img src="img/cooperation-img.png"></div>
+		<div elem="info">
+			<div elem="title" class="siteTitle">Сотрудничество</div>
+			<div elem="text">
+				<p>Вы хотите сотрудничать с компанией "Ателье Орликов"? Отправьте письменное предложение на Email: <a href="mailto:24@orlikov.ru">24@orlikov.ru</a></p>
+				<p>Если у Вас возникнут вопросы, мы с радостью ответим на них по многоканальному телефону <a href="tel:+74950211112">+7 (495) 021–11-12</a></p>
+			</div>
+		</div>	
+	</div>
+</div><!-- b-cooperation -->
+
+{% endblock %}
+
+
+{% block afterMain %}
+	{% include 'remodal.html' %}
+{% endblock %}
+ 
