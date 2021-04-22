@@ -27,11 +27,16 @@
 		
 	&__password,
 	&__mail,
-	&__language 
+	&__language,
+	&__error 
 		display flex
 		align-items center
 		margin-bottom 25px
 	
+	&__error 
+		color red
+		margin 0
+		
 	input 
 		border 1px solid #232323
 		margin-left 30px
@@ -89,7 +94,8 @@
 
 		&__mail,
 		&__password,
-		&__language
+		&__language,
+		&__error
 			flex-direction column
 			align-items flex-start 
 			
