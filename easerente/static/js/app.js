@@ -97,10 +97,6 @@ $(function () {
     e.preventDefault();
     $(this).closest('.b-edit__item').before($(this).closest('.b-edit__item').prev('.b-edit__item').clone(true));
   });
-  $('#responsiveTabsDemo').responsiveTabs({
-    startCollapsed: 'accordion',
-    animation: 'slide'
-  });
   $(".b-settings__phone").mask("+7(999) 999-99-99");
   $('.is-child > a').on('click', function (event) {
     event.preventDefault();

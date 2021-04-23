@@ -2129,31 +2129,6 @@ button {
   color: #ec4433;
 }
 
-.b-message__list li.r-tabs-state-active a,
-.b-message__list li a:hover {
-  background: #f4f9fb;
-}
-
-.b-message__forward {
-  display: -ms-flexbox;
-  display: flex;
-  -ms-flex-align: center;
-      align-items: center;
-}
-
-.b-message__forward .svg-icon {
-  fill: #616161;
-  -webkit-transform: scale(-1, 1);
-          transform: scale(-1, 1);
-}
-
-.b-message__forward-text {
-  margin-left: 5px;
-  font-size: 14px;
-  line-height: 1.3;
-  color: #212121;
-}
-
 .b-message__text {
   color: #000;
   font-family: "Helvetica";
@@ -2185,19 +2160,10 @@ button {
       flex: 1 1;
 }
 
-.b-message__tab {
+.b-message__block {
   background: #f4f9fb;
-  display: none;
   padding: 28px;
   border-radius: 8px;
-}
-
-.b-message__tab.r-tabs-state-active {
-  display: block;
-}
-
-.b-message .r-tabs-accordion-title {
-  display: none;
 }
 
 .b-message__item {
@@ -3670,38 +3636,6 @@ button {
 
   .b-message__list {
     display: none;
-  }
-
-  .b-message .r-tabs-accordion-title {
-    display: block;
-    -ms-flex-pack: justify;
-        justify-content: space-between;
-    width: 250px;
-  }
-
-  .b-message .r-tabs-accordion-title a {
-    color: #000;
-    display: -ms-flexbox;
-    display: flex;
-    -ms-flex-pack: justify;
-        justify-content: space-between;
-    -ms-flex-align: center;
-        align-items: center;
-    font-family: "Helvetica";
-    font-weight: 400;
-    font-size: 16px;
-    padding: 8px 8px 8px 8px;
-    background: #f4f9fb;
-    margin-bottom: 10px;
-  }
-
-  .b-message .r-tabs-accordion-title a span {
-    color: #ec4433;
-    text-align: right;
-  }
-
-  .b-message .b-message__tab.r-tabs-state-active {
-    margin-bottom: 10px;
   }
 
   .b-profile {
