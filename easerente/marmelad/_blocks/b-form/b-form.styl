@@ -10,10 +10,8 @@
 
 	&__title 
 		font-size 21px
-		font-weight 500
+		font-weight 600
 		line-height 1.3
-		padding-bottom 35px
-		padding-left 100px
 
 	&__button 
 		padding 5px 50px
@@ -24,108 +22,72 @@
 			&:hover 
 				text-decoration none
 				color #000000 
-		
-	&__password,
-	&__mail,
-	&__language,
-	&__error 
+				
+	&__item 
 		display flex
-		align-items center
-		margin-bottom 25px
-	
-	&__error 
-		color red
-		margin 0
-		
-	input 
-		border 1px solid #232323
-		margin-left 30px
-		padding 5px 10px 
-		border-radius 5px 
-		outline none 
-		width 100%
-			
-
-	select 
-		padding 5px 10px  5px 0
-		border none
-		background none
-		border-bottom 1px solid #444444
-		outline none 
-		cursor pointer
-		padding-bottom 5px
-			
-	&__note 
-		font-size 18px
-		font-weight 400
-		line-height 1.3
-		width 20%
-		
-
-		
-	&__info 
-		padding-left 100px
-		
-	&__buttons 
-		margin-top 40px
-		margin-bottom 20px
-	
-		
-	&__checkbox 
-		display inline-flex
-		align-items center
 		margin-bottom 30px
 		
-		span 
-			margin-left 10px
+		&-title 
+			width 23%
+			text-align right
+			margin-right 30px
+			color #000000
 			font-weight 300
-			font-size 14px
-			
+			font-size 18px
+			line-height 1.3
+		
+		&-in 
+			width 77%
+			input
+				height 40px
+				padding 5px 10px 
+				outline none 
+				width 100%
+				
 	&__social 
 		color #000000
 		display block
 		&:hover 
 			color #000000
-			text-decoration none
+			text-decoration none		
 			
-
+	&__buttons 
+		display flex
+		align-items center
+			
+	@media screen and (max-width: 1024px) 
+		&__item 
+			&-title 
+				font-size 16px
+				
 	@media screen and (max-width: 768px) 
-		margin 40px 0 
-
-		&__mail,
-		&__password,
-		&__language,
-		&__error
+		&__item 
 			flex-direction column
-			align-items flex-start 
+			margin-bottom 15px
+			&-title 
+				width 100%
+				text-align left
+				padding-bottom 5px
+				margin-right 0
 			
-			input 
-				margin-left 0
-				max-width 480px 
-
-		&__note 
-			padding-bottom 15px
-			width 100%
-			text-align left
-			
-		&__buttons 
-			margin 25px 0 5px 0 
-			flex-direction column
-			display flex
+			&-in 
+				width 100%
+				display flex
+				flex-direction column
+	@media screen and (max-width: 480px) 
+		&__buttons
+			flex-direction column			
+			align-items flex-start
+			justify-content flex-start	
 			
 		&__button 
-			max-width 200px 
-			
-		&__title 
-			padding-left 0
-			text-align left
-		
-		&__info 
-			padding-left 0
-			text-align left
-			
-		&__checkbox 
-			margin-bottom 15px
+			&--forget 
+				margin-left 0 
+				
+
+
+
+
 			
 	.b-check
 		flex 1 0 auto 
@@ -146,4 +108,6 @@
 			justify-content flex-start
 			height 24px
 			width auto
+			
+
 			

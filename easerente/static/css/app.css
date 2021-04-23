@@ -1834,7 +1834,7 @@ button {
 .b-edit__item-in select {
   height: 40px;
   padding: 5px 10px;
-  outlie: none;
+  outline: none;
 }
 
 .b-edit__item-in select + select {
@@ -1859,9 +1859,6 @@ button {
   font-weight: 400;
   font-size: 19px;
   line-height: 1.3;
-}
-
-.b-edit__note {
   padding: 20px 0 0 0;
 }
 
@@ -1969,10 +1966,8 @@ button {
 
 .b-form__title {
   font-size: 21px;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.3;
-  padding-bottom: 35px;
-  padding-left: 100px;
 }
 
 .b-form__button {
@@ -1990,69 +1985,31 @@ button {
   color: #000;
 }
 
-.b-form__password,
-.b-form__mail,
-.b-form__language,
-.b-form__error {
+.b-form__item {
   display: -ms-flexbox;
   display: flex;
-  -ms-flex-align: center;
-      align-items: center;
-  margin-bottom: 25px;
-}
-
-.b-form__error {
-  color: #f00;
-  margin: 0;
-}
-
-.b-form input {
-  border: 1px solid #232323;
-  margin-left: 30px;
-  padding: 5px 10px;
-  border-radius: 5px;
-  outline: none;
-  width: 100%;
-}
-
-.b-form select {
-  padding: 5px 10px 5px 0;
-  border: none;
-  background: none;
-  border-bottom: 1px solid #444;
-  outline: none;
-  cursor: pointer;
-  padding-bottom: 5px;
-}
-
-.b-form__note {
-  font-size: 18px;
-  font-weight: 400;
-  line-height: 1.3;
-  width: 20%;
-}
-
-.b-form__info {
-  padding-left: 100px;
-}
-
-.b-form__buttons {
-  margin-top: 40px;
-  margin-bottom: 20px;
-}
-
-.b-form__checkbox {
-  display: -ms-inline-flexbox;
-  display: inline-flex;
-  -ms-flex-align: center;
-      align-items: center;
   margin-bottom: 30px;
 }
 
-.b-form__checkbox span {
-  margin-left: 10px;
+.b-form__item-title {
+  width: 23%;
+  text-align: right;
+  margin-right: 30px;
+  color: #000;
   font-weight: 300;
-  font-size: 14px;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.b-form__item-in {
+  width: 77%;
+}
+
+.b-form__item-in input {
+  height: 40px;
+  padding: 5px 10px;
+  outline: none;
+  width: 100%;
 }
 
 .b-form__social {
@@ -2063,6 +2020,13 @@ button {
 .b-form__social:hover {
   color: #000;
   text-decoration: none;
+}
+
+.b-form__buttons {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: center;
+      align-items: center;
 }
 
 .b-form .b-check {
@@ -3693,6 +3657,10 @@ button {
     margin-left: 40px;
   }
 
+  .b-form__item-title {
+    font-size: 16px;
+  }
+
   .b-message__list {
     display: none;
   }
@@ -4249,58 +4217,25 @@ button {
         flex-direction: column;
   }
 
-  .b-form {
-    margin: 40px 0;
-  }
-
-  .b-form__mail,
-  .b-form__password,
-  .b-form__language,
-  .b-form__error {
+  .b-form__item {
     -ms-flex-direction: column;
         flex-direction: column;
-    -ms-flex-align: start;
-        align-items: flex-start;
+    margin-bottom: 15px;
   }
 
-  .b-form__mail input,
-  .b-form__password input,
-  .b-form__language input,
-  .b-form__error input {
-    margin-left: 0;
-    max-width: 480px;
-  }
-
-  .b-form__note {
-    padding-bottom: 15px;
+  .b-form__item-title {
     width: 100%;
     text-align: left;
+    padding-bottom: 5px;
+    margin-right: 0;
   }
 
-  .b-form__buttons {
-    margin: 25px 0 5px 0;
-    -ms-flex-direction: column;
-        flex-direction: column;
+  .b-form__item-in {
+    width: 100%;
     display: -ms-flexbox;
     display: flex;
-  }
-
-  .b-form__button {
-    max-width: 200px;
-  }
-
-  .b-form__title {
-    padding-left: 0;
-    text-align: left;
-  }
-
-  .b-form__info {
-    padding-left: 0;
-    text-align: left;
-  }
-
-  .b-form__checkbox {
-    margin-bottom: 15px;
+    -ms-flex-direction: column;
+        flex-direction: column;
   }
 
   .b-job {
@@ -4839,6 +4774,19 @@ button {
 
   .file {
     padding-bottom: 0;
+  }
+
+  .b-form__buttons {
+    -ms-flex-direction: column;
+        flex-direction: column;
+    -ms-flex-align: start;
+        align-items: flex-start;
+    -ms-flex-pack: start;
+        justify-content: flex-start;
+  }
+
+  .b-form__button--forget {
+    margin-left: 0;
   }
 
   .b-job__list-menu {
