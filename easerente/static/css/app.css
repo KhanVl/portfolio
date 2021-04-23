@@ -1234,21 +1234,28 @@ button {
   opacity: 1;
 }
 
-.header-message,
-.header-settings {
+.app-header__buttons a {
   color: #037aff;
   font-weight: 400;
   font-size: 18px;
   line-height: 1.3;
+  margin-left: 20px;
 }
 
-.header-message:hover,
-.header-settings:hover {
+.app-header__buttons a:hover {
   color: #037aff;
 }
 
-.header-settings {
-  margin-left: 20px;
+.app-header__buttons a.btn-1 {
+  color: #fff;
+}
+
+.app-header__buttons a.app-header__button--simple {
+  color: #000;
+}
+
+.app-header__buttons a.app-header__button--simple:hover {
+  color: #fff;
 }
 
 .a-banner {
