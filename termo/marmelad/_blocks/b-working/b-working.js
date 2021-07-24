@@ -52,7 +52,7 @@ if ($('#map_contact').length || $('#contactMap').length) {
         var collection, placemark;
 
         var myMap = new ymaps.Map("map_contact", {
-            center: [37.617635, 55.755814],
+            center: [55.755814 , 37.617635],
             zoom: 11
         }, {
             searchControlProvider: "yandex#search"
@@ -60,7 +60,7 @@ if ($('#map_contact').length || $('#contactMap').length) {
         //Расположим метку на карте(если это требуется)
         var object_service = [{
             name: "ТЕРМОТЕХНИКА",
-            center: [37.760132, 55.725285]
+            center: [55.725285 , 37.617635]
         }];
         collection = new ymaps.GeoObjectCollection(null, {
             preset: "islands#greenIcon"

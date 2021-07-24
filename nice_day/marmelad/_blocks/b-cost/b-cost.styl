@@ -1,0 +1,120 @@
+.b-cost
+	font-family 'Manrope'
+	overflow hidden
+	margin 144px 0 
+	
+	&__title 
+		margin-bottom 65px
+		
+	&__items 
+		display flex
+		flex-wrap wrap 
+		margin-left -30px
+		
+	&__item 
+		width calc(33.33% - 30px)
+		margin-left 30px
+		background #FFFFFF
+		border 1px solid #FF9770
+		box-sizing border-box
+		box-shadow 0px 5px 40px rgba(206, 216, 227, 0.3)
+		border-radius 20px
+		min-height 203px
+		padding 25px
+		display flex
+		margin-bottom 12px
+
+		&--width 
+			width 100%
+		
+	&__subtitle 
+		font-size 12px
+		line-height 16px
+		color #758690
+		opacity 0.7
+		padding-bottom 5px
+		&--width 
+			color #395260
+		
+	&__sum 
+		font-weight bold
+		font-size 24px
+		line-height 33px
+		color #FF9770
+		&--width 
+			font-size 30px
+			line-height 1.2
+		
+	&__block 
+		border-bottom 1px solid #CCCCCC
+		margin-bottom 10px
+		padding-bottom 25px
+		&--width 
+			max-width 262px
+		
+	&__time 
+		font-weight bold
+		font-size 30px
+		line-height 41px
+		color #FF9770
+		&--width 
+			padding-bottom 12px
+		
+	&__text 
+		font-size 14px
+		line-height 19px
+		color #395260
+		max-width 642px 
+		
+	&__info 
+		flex 1 
+		
+	@media screen and (max-width: 1024px) 
+		margin 80px 0
+
+		&__title 
+			margin-bottom 40px
+			
+		&__item 
+			width 100%
+			padding 20px
+			min-height 100%
+			margin-left 0 
+			
+		&__items 
+			margin-left 0
+			
+		&__block 
+			padding-bottom 10px
+			margin-bottom 5px
+			max-width 100%
+			
+		&__time 
+			font-size 22px
+			
+		&__sum 
+			font-size 22px
+			
+		&__text 
+			max-width 100%
+			
+		&__img 
+			margin-left 20px
+			
+	@media screen and (max-width: 768px) 
+		margin 60px 0 
+		
+		&__img 
+			display none
+			
+		&__time 
+			padding-bottom 5px
+			
+		&__title 
+			margin-bottom 25px
+			
+		&__item 
+			padding 15px
+		
+	@media screen and (max-width: 480px) 
+		margin 40px 0 

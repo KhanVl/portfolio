@@ -1,0 +1,53 @@
+= yaml =
+pageTitle: Главная
+bodyClasses: home
+layout: !!map
+    header: true
+    footer: true
+    left: false
+    right: false
+= yaml =
+
+{% extends 'app.html' %}
+
+{% block inlineStyles %}
+	
+{% endblock %}
+
+{% block main %}
+
+{% include 'b-main.html' %}
+{% include 'b-about.html' %}
+{% include 'b-choose.html' %}
+{% include 'b-educators.html' %}
+{% include 'b-video.html' %}
+{% include 'f-slider.html' %}
+{% include 'b-form.html' %}
+{% include 'b-cost.html' %}
+{% include 'b-items.html' %}
+<div block="b-form">
+    <div elem="content" class="site-width">
+        <div elem="container" mods="orange" style="background-image: url(img/form-bg.jpg);">
+            <div elem="block" mods="orange">
+                <h2 elem="title" mods="orange">Пробный день бесплатно!</h2>
+                <div elem="text" mods="orange">Заполните форму записи, и мы согласуем с вами удобный день для посещения. Либо позвоните нам по телефону:   <a href="tel:+74951616485">+7 495 161-64-85</a></div>
+                <form block="f-form" action="" method="get">
+                    <div elem="block">
+                        <input type="text" placeholder="Полное имя">
+                        <input elem="phone" type="text" placeholder="+7">
+                        <button mods="orange" elem="button" type="submit" class="btn-2" value="submit">Получить консультацию</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% include 'b-slider.html' %}
+{% include 'b-map.html' %}
+
+{% endblock %}
+
+{% block afterMain %}
+    {% include 'remodal.html' %}
+{% endblock %}
+

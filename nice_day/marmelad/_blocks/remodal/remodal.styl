@@ -1,0 +1,95 @@
+.remodal
+	background #FFFFFF
+	border-radius 20px
+	padding 56px 32px
+	max-width 370px 
+	&-close 
+		position absolute 
+		right 20px
+		top 20px
+		width 44px
+		height 44px 
+		
+		&:before,
+		&:after 
+			content ''
+			display block 
+			position absolute 
+			left 50%
+			top 50%
+			width 24px
+			height 2px 
+			background #c4c4c4
+			margin -1px 0 0 -12px
+			transition .4s ease all
+		
+		&:before
+			transform rotate(45deg)
+		
+		&:after
+			transform rotate(-45deg)
+		
+		&:hover 
+			&:before,
+			&:after 
+				background #ff9770
+				
+	@media screen and (max-width: 768px) 
+		padding 40px 20px 
+	
+.remodal-form
+	text-align left
+	
+	&__title 
+		font-family 'RotondaC'
+		font-weight bold
+		font-size 30px
+		line-height 127.2%
+		color #FF9770
+		margin-bottom 32px
+		
+	&__item 
+		margin-bottom 16px
+		input 
+			background #F2F2F2
+			border 1px solid #EBECEE
+			box-sizing border-box
+			border-radius 10px
+			font-family 'Manrope'
+			font-size 16px
+			line-height 22px
+			color #C6C6C8
+			padding 16px 22px 
+			width 100%
+			outline none 
+			&:placeholder
+				color #C6C6C8
+				
+	&__button 
+		background #FF9770
+		border 2px solid #FF9770
+		width 100%
+		padding 20px
+		margin-top 8px
+		margin-bottom 10px
+		&:hover 
+			color #FF9770
+			
+	&__note 
+		font-family 'Manrope'
+		font-weight 300
+		font-size 10px
+		line-height 14px
+		text-align center
+		color #C1C1C1
+		
+	@media screen and (max-width: 768px) 
+		&__item 
+			margin-bottom 10px
+			input 
+				padding 9px 20px 
+				
+		&__button 
+			margin-top 0
+		
+	

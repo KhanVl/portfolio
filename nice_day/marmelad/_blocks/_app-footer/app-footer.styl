@@ -1,0 +1,69 @@
+.app-footer
+  flex none 
+  background #F08892
+  padding 72px 0 68px 0 
+  
+  &__content 
+    display flex
+  
+  &__info 
+    flex 1 0 auto 
+
+  &__logo 
+    display inline-block
+    margin-bottom 48px
+    
+  &__text 
+    font-size 17px
+    line-height 25px
+    color #FFFFFF
+    
+  &__text + &__text 
+    padding-top 16px
+    
+  &__number 
+    display block
+    font-family 'RotondaC'
+    font-weight bold
+    font-size 36px
+    line-height 46px
+    color #FFFFFF
+    margin-bottom 35px
+    &:hover 
+      color #fff
+      
+  @media screen and (max-width: 1024px) 
+    padding 30px 0 
+    &__logo 
+      img 
+        width 180px
+        height 60px
+      
+  @media screen and (max-width: 768px) 
+    &__content 
+      flex-direction column
+      align-items center
+      text-align center
+      
+    &__info 
+      margin-bottom 15px
+      
+    &__text + &__text 
+      padding-top 8px
+      
+    &__logo 
+      margin-bottom 25px
+      
+    &__number 
+      margin-bottom 20px
+      font-size 25px
+      line-height 1.2
+      
+  @media screen and (max-width: 480px) 
+    &__text 
+      font-size 15px
+      
+    &__logo 
+      img 
+        width 160px
+        height 50px

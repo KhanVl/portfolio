@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+    <head>
+
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <meta name="theme-color" content="">
+
+        <meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE">
+        <meta name="format-detection" content="telephone=no">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<link type="image/png" href="favicon.png" rel="icon">
+        <link rel="preconnect" href="https://fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+        <meta name="msapplication-tap-highlight" content="no">
+
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+
+        <meta name="MobileOptimized" content="320">
+        <meta name="HandheldFriendly" content="True">
+
+        
+        <!-- Primary Meta Tags -->
+        <meta name="title" content="Главная - Marmelad v6.10.4 / develop">
+        <meta name="description" content="Заготовка фронтенд проекта для продвинутых и начинающих 🤘">
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://github.com/solversgroup/marmelad">
+        <meta property="og:title" content="Главная">
+        <meta property="og:description" content="Заготовка фронтенд проекта для продвинутых и начинающих 🤘">
+        <meta property="og:image" content="https://github.com/solversgroup/marmelad/blob/master/marmelad.svg?sanitize=true">
+
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary_large_image">
+        <meta property="twitter:url" content="https://github.com/solversgroup/marmelad">
+        <meta property="twitter:title" content="Главная">
+        <meta property="twitter:description" content="Заготовка фронтенд проекта для продвинутых и начинающих 🤘">
+        <meta property="twitter:image" content="https://github.com/solversgroup/marmelad/blob/master/marmelad.svg?sanitize=true">
+        
+
+        <title>Главная - Marmelad v6.10.4 / develop</title>
+
+        <link rel="stylesheet" href="css/plugins.min.css">
+        <link rel="stylesheet" href="css/app.css">
+
+        
+	
+
+
+    </head>
+
+    <body class="app home">
+
+        <svg class="main-svg-sprite main-svg-sprite--icons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><symbol viewBox="0 0 24 24" id="close" xmlns="http://www.w3.org/2000/svg"><path d="M18.984 6.422L13.406 12l5.578 5.578-1.406 1.406L12 13.406l-5.578 5.578-1.406-1.406L10.594 12 5.016 6.422l1.406-1.406L12 10.594l5.578-5.578z"></path></symbol><symbol viewBox="0 0 24 24" id="menu" xmlns="http://www.w3.org/2000/svg"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"></path></symbol><symbol viewBox="0 0 16 16" id="phone" xmlns="http://www.w3.org/2000/svg"><path d="M14.737 10.535a9.14 9.14 0 01-2.87-.457 1.231 1.231 0 00-1.249.265l-1.817 1.37A10.149 10.149 0 014.285 7.2L5.62 5.426c.337-.338.458-.835.313-1.289a9.15 9.15 0 01-.46-2.874C5.474.566 4.909 0 4.212 0H1.263C.566 0 0 .566 0 1.263.01 9.398 6.602 15.991 14.737 16c.697 0 1.263-.566 1.263-1.263v-2.94c0-.697-.566-1.262-1.263-1.262zM15.625 6a.375.375 0 01-.375-.375A4.881 4.881 0 0010.375.75a.375.375 0 010-.75A5.63 5.63 0 0116 5.625a.375.375 0 01-.375.375zM12.625 6a.375.375 0 01-.375-.375c0-1.036-.84-1.875-1.875-1.875a.375.375 0 010-.75A2.625 2.625 0 0113 5.625a.375.375 0 01-.375.375z"></path></symbol><symbol viewBox="0 0 32 32" id="search" xmlns="http://www.w3.org/2000/svg"><path d="M19.427 20.427a8.5 8.5 0 112-2l5.585 5.585c.55.55.546 1.431 0 1.976l-.023.023a1.398 1.398 0 01-1.976 0l-5.585-5.585zM14.5 20a6.5 6.5 0 100-13 6.5 6.5 0 000 13z"></path></symbol></svg><svg class="main-svg-sprite main-svg-sprite--colored" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><symbol id="marmelad" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><style>.ast6{fill:#fff}</style><path fill="#f7e018" d="M272 274.8c-37.5 0-67.9-30.4-67.9-67.9 0-31.4-25.6-57-57-57-37.5 0-67.9-30.4-67.9-67.9s30.4-67.9 67.9-67.9c106.3 0 192.8 86.5 192.8 192.8 0 37.5-30.4 67.9-67.9 67.9z"></path><path fill="#1988c6" d="M243.8 394.9c0-37.5 30.4-67.9 67.9-67.9 31.4 0 57-25.6 57-57 0-37.5 30.4-67.9 67.9-67.9s67.9 30.4 67.9 67.9c0 106.3-86.5 192.8-192.8 192.8-37.5 0-67.9-30.4-67.9-67.9z"></path><path fill="#f16524" d="M133.5 200.3c31.3 20.7 39.9 62.8 19.2 94.1-17.3 26.2-10.1 61.6 16.1 79 31.3 20.7 39.9 62.8 19.2 94.1s-62.8 39.9-94.1 19.2C5.2 427.9-19.2 308.1 39.4 219.5c20.7-31.3 62.8-39.9 94.1-19.2z"></path><path fill="#e5cd1a" d="M234.1 206.9c0-31.4-25.6-57-57-57-37.5 0-67.9-30.4-67.9-67.9 0-33.7 24.5-61.7 56.7-67-6.2-.6-12.5-.9-18.8-.9-37.5 0-67.9 30.4-67.9 67.9s30.4 67.9 67.9 67.9c31.4 0 57 25.6 57 57 0 37.5 30.4 67.9 67.9 67.9 5.2 0 10.2-.6 15-1.7-30.3-6.8-52.9-33.8-52.9-66.2z"></path><path fill="#1c73ba" d="M273.8 394.9c0-37.5 30.4-67.9 67.9-67.9 31.4 0 57-25.6 57-57 0-32.3 22.6-59.4 52.9-66.2-4.8-1.1-9.8-1.7-15-1.7-37.5 0-67.9 30.4-67.9 67.9 0 31.4-25.6 57-57 57-37.5 0-67.9 30.4-67.9 67.9s30.4 67.9 67.9 67.9c6.4 0 12.6-.3 18.8-.9-32.1-5.3-56.7-33.3-56.7-67z"></path><path fill="#e54c21" d="M123.9 486.6C35.2 427.9 10.8 308.1 69.4 219.5c10.1-15.2 25.2-25.1 41.7-28.8-26.8-6.1-55.7 4.5-71.7 28.8C-19.2 308.2 5.2 428 93.9 486.6c16.1 10.6 35 13.5 52.4 9.6-7.8-1.8-15.4-5-22.4-9.6z"></path><path d="M347.4 206.9c0-110.4-89.8-200.3-200.3-200.3-41.6 0-75.4 33.8-75.4 75.4s33.8 75.4 75.4 75.4c27.3 0 49.5 22.2 49.5 49.5 0 41.6 33.8 75.4 75.4 75.4 41.6 0 75.4-33.8 75.4-75.4zm-135.8 0c0-35.6-28.9-64.5-64.5-64.5-33.3 0-60.4-27.1-60.4-60.4s27.1-60.4 60.4-60.4c102.2 0 185.3 83.1 185.3 185.3 0 33.3-27.1 60.4-60.4 60.4s-60.4-27.1-60.4-60.4z"></path><path d="M120.7 82h-15c0 22.9 18.6 41.4 41.4 41.4 17.7 0 34.7 5.5 49 15.9l8.8-12.1c-16.9-12.3-36.9-18.8-57.8-18.8-14.5.1-26.4-11.8-26.4-26.4zm186.7 80.2c-12.8-45.8-44.8-84.1-87.7-105l-6.6 13.5c39.1 19 68.2 53.8 79.8 95.5l14.5-4zM190.9 62.1c4.5 1.4 9.1 3 13.5 4.8l5.7-13.9c-4.8-2-9.8-3.8-14.8-5.3l-4.4 14.4zM185.2 45c-5.1-1.2-10.3-2.2-15.5-2.9l-2 14.9c4.7.6 9.4 1.5 14.1 2.6l3.4-14.6z" class="ast6"></path><path d="M436.6 194.7c-41.6 0-75.4 33.8-75.4 75.4 0 27.3-22.2 49.5-49.5 49.5-41.6 0-75.4 33.8-75.4 75.4s33.8 75.4 75.4 75.4c110.4 0 200.3-89.8 200.3-200.3 0-41.6-33.8-75.4-75.4-75.4zM311.7 455.3c-33.3 0-60.4-27.1-60.4-60.4s27.1-60.4 60.4-60.4c35.6 0 64.5-28.9 64.5-64.5 0-33.3 27.1-60.4 60.4-60.4S497 236.7 497 270c0 102.2-83.1 185.3-185.3 185.3z"></path><path d="M407.5 312.4l14.1 5.1c1.8-5.1 3.3-10.3 4.3-15.6l-14.7-2.8c-.9 4.6-2.1 9-3.7 13.3zm-10.7 20.3l12.2 8.7c3.1-4.4 5.9-9.1 8.3-13.9l-13.4-6.6c-2 4.1-4.4 8-7.1 11.8z"></path><path d="M363.3 326.9c-14.2 12.9-32.5 19.9-51.6 19.9-26.5 0-48.1 21.6-48.1 48.1h15c0-18.2 14.8-33.1 33.1-33.1 22.8 0 44.7-8.5 61.6-23.8l-10-11.1z" class="ast6"></path><path d="M365.6 418.5l5.1 14.1c4.9-1.8 9.8-3.8 14.5-6l-6.4-13.6c-4.3 2.1-8.7 3.9-13.2 5.5zm-22.9 6.4l2.9 14.7c5.1-1 10.2-2.3 15.2-3.8l-4.3-14.4c-4.5 1.5-9.2 2.6-13.8 3.5zm-23.7 2.9l.7 15c5.2-.2 10.5-.7 15.6-1.4l-2-14.9c-4.8.7-9.5 1.1-14.3 1.3z"></path><path d="M481.9 254.1l-14.1 5c1.2 3.5 1.9 7.2 1.9 11 0 32.2-9.7 63.3-28 89.7l12.3 8.5c20.1-29 30.7-63 30.7-98.3 0-5.4-1-10.8-2.8-15.9zM454 225.3c-5.5-2.2-11.4-3.3-17.4-3.3v15c4.1 0 8.1.8 11.9 2.2l5.5-13.9zm10.2 26.5l12.5-8.3c-3.3-5-7.4-9.2-12.3-12.7l-8.7 12.2c3.4 2.5 6.2 5.4 8.5 8.8z" class="ast6"></path><path d="M172.9 367c-22.8-15-29-45.8-14-68.6 11.1-16.8 15-36.9 11-56.6-4-19.7-15.5-36.7-32.3-47.8-16.8-11.1-36.9-15-56.6-11-19.7 4-36.7 15.5-47.8 32.3-60.9 92.1-35.5 216.6 56.6 277.5 12.5 8.3 26.8 12.5 41.4 12.5 5.1 0 10.2-.5 15.2-1.5 19.7-4 36.7-15.5 47.8-32.3s15-36.9 11-56.6c-4-19.8-15.5-36.8-32.3-47.9zm8.8 96.2c-8.9 13.5-22.5 22.6-38.3 25.9-15.8 3.2-31.9.1-45.4-8.8C12.8 424-10.7 308.8 45.7 223.6c8.9-13.5 22.5-22.6 38.3-25.9 4.1-.8 8.1-1.2 12.2-1.2 11.7 0 23.2 3.4 33.2 10 13.5 8.9 22.6 22.5 25.9 38.3 3.2 15.8.1 31.9-8.8 45.4-19.6 29.7-11.4 69.7 18.2 89.4 13.5 8.9 22.6 22.5 25.9 38.3 3.1 15.8 0 31.9-8.9 45.3z"></path><path d="M116.8 452C100.1 441 86 427.1 75 410.8l-12.4 8.4c12.2 18 27.6 33.2 45.9 45.3 6.9 4.5 14.7 6.9 22.8 6.9 2.8 0 5.6-.3 8.4-.9l-3-14.7c-7 1.5-14.1.1-19.9-3.8zm5.1-200.4c.4 1.8.5 3.6.5 5.4 0 5.1-1.5 10.2-4.4 14.5-10.7 16.2-16.3 34.8-16.3 54.1 0 6.6.7 13.3 2 19.9l14.7-3c-1.1-5.6-1.7-11.3-1.7-16.9 0-16.3 4.8-32.1 13.8-45.8 4.5-6.8 6.9-14.7 6.9-22.8 0-2.8-.3-5.6-.8-8.4-.3-1.3-.6-2.6-1-3.9l-14.3 4.4c.3.8.5 1.7.6 2.5zm-3.9-9.5l12.4-8.4c-3-4.5-6.9-8.3-11.5-11.4-.6-.4-1.1-.7-1.7-1.1l-7.7 12.9c.4.2.7.5 1.1.7 3 2 5.4 4.4 7.4 7.3zm-15.7-10.9l3.6-14.6c-5.9-1.5-12.1-1.6-18.2-.3l3 14.7c3.9-.8 7.9-.7 11.6.2z" class="ast6"></path></symbol></svg>
+
+
+
+        <div class="app__wrapper">
+
+            <header class="app-header">
+    <div class="app-header__content site-width">
+    	<a href="#" class="app-header__logo"><img src="img/logo.svg"></a>
+    	<div class="app-header__info">
+    		<div class="app-header__top">
+    			<div class="app-header__text">Association Montessori International (AMI)</div>
+    			<div class="app-header__text">г. Химки, ЖК "Берег", ул. Береговая, 2</div>
+    		</div>	
+    		<nav class="app-header__bottom">
+    			<ul class="app-header__list">
+    				<li><a class="js-scroll" href="#block1">О центре</a></li>
+    				<li><a class="js-scroll" href="#block2">Преимущества</a></li>
+    				<li><a class="js-scroll" href="#block3">Педагоги</a></li>
+    				<li><a class="js-scroll" href="#block4">Галерея</a></li>
+    				<li><a class="js-scroll" href="#block5">Цены</a></li>
+    				<li><a class="js-scroll" href="#block6">Отзывы</a></li>
+    			</ul>
+    		</nav>
+    	</div>	
+    	<div class="app-header__block">
+    		<a href="tel:+84951866857" class="app-header__phone">
+      <div class="svg-icon svg-icon--phone" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#phone"></use>
+        </svg>
+      </div>
+     <span>8 495 186 -68 - 57</span></a>
+    		<a href="https://api.whatsapp.com/send/?phone=79200000000&text=Здравствуйте%2C+у+меня+есть+вопрос" class="app-header__whatsapp"><img src="img/whatsapp.svg"> <span>Написать в WhatsApp</span></a>
+            <a href="#" class="app-header__menu">
+      <div class="svg-icon svg-icon--menu" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#menu"></use>
+        </svg>
+      </div>
+    </a>
+    	</div>
+    </div>
+</header><!-- b:app-header -->
+
+
+<div class="b-fixed">
+    <div class="b-fixed__shadow js-close"></div>
+    <a class="b-fixed__close js-close" href="#">
+        
+      <div class="svg-icon svg-icon--close" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#close"></use>
+        </svg>
+      </div>
+    
+    </a>
+    <div class="b-fixed__content">
+        <nav class="b-fixed__list">
+            <!-- js clone   -->
+            
+        </nav>
+        <div class="b-fixed__container site-width">
+            <div class="b-fixed__block">
+                <a href="tel:+84951866857" class="b-fixed__phone">
+      <div class="svg-icon svg-icon--phone" aria-hidden="true">
+        <svg class="svg-icon__link">
+          <use xlink:href="#phone"></use>
+        </svg>
+      </div>
+     <span>8 495 186 -68 - 57</span></a>
+                <a href="https://api.whatsapp.com/send/?phone=79200000000&text=Здравствуйте%2C+у+меня+есть+вопрос" class="b-fixed__whatsapp"><img src="img/whatsapp.svg"> <span>Написать в WhatsApp</span></a>
+            </div>
+            <div class="b-fixed__adress">
+                <div class="b-fixed__text">Association Montessori International (AMI)</div>
+                <div class="b-fixed__text">г. Химки, ЖК "Берег", ул. Береговая, 2</div>
+            </div>  
+        </div>      
+    </div>
+</div>  
+
+
+
+
+            <div class="app__content">
+
+                
+
+                <main class="app__main">
+                    
+
+<div class="b-main">
+	<div class="b-main__content site-width">
+		<div class="b-main__info">
+			<div class="b-main__label">Частный детский сад</div>
+			<h1 class="b-main__title">РАЗВИТИЕ КОТОРОЕ ПРИНОСИТ РЕБЁНКУ УДОВОЛЬСТВИЕ </h1>
+			<div class="b-main__text">Приглашаем на бесплатный ознакомительный день</div>
+			<a href="#popup" class="b-main__signup btn-1">Записаться</a>
+		</div>
+		<div class="b-main__img"><img src="img/bg-main.png"></div>
+	</div>
+</div><!-- b-main -->
+<div id="block1" class="b-about">
+	<div class="b-about__content site-width">
+		<div class="b-about__user">
+			<div style="background-image: url(img/about-img.png);" class="b-about__img"><img src="img/about-img.png"></div>
+			<div class="b-about__block">
+				<div class="b-about__subtitle">Кира Швейн</div>
+				<div class="b-about__text">Действующий Монтессори - педагог</div>
+				<div class="b-about__text">Диплом Монтенссори-педагога AMI</div>
+			</div>	
+			<div class="b-about__icon"><img src="img/about-icon.svg"></div>
+		</div>
+		<div class="b-about__info">
+			<h3 class="b-about__title">О нашем центре</h3>
+			<div class="b-about__note">Мы работаем по всемирно известной методике Марии Монтессори. Основными принципами системы являются: самостоятельность ребёнка; свобода в установленных границах; естественное психологическое, физическое и социальное развитие ребёнка.</div>
+			<div class="b-about__info-subtitle">Преимущества методики: </div>
+			<div class="b-about__items">
+				<div class="b-about__item">
+					<div class="b-about__num">01</div>
+					<div class="b-about__item-text">Международно признанный стандарт </div>
+				</div>
+				<div class="b-about__item">
+					<div class="b-about__num">02</div>
+					<div class="b-about__item-text">Бережное развитие ребенка </div>
+				</div>
+				<div class="b-about__item">
+					<div class="b-about__num">03</div>
+					<div class="b-about__item-text">Возможность познавать мир и развиваться в индивидуальном ритме </div>
+				</div>
+				<div class="b-about__item">
+					<div class="b-about__num">04</div>
+					<div class="b-about__item-text">Развитие эмоционального интеллекта ребенка, адаптивных навыков, чувства собственной значимости и достоинства </div>
+				</div>
+				<div class="b-about__item">
+					<div class="b-about__num">05</div>
+					<div class="b-about__item-text">Поддерживающая среда  </div>
+				</div>
+			</div>	
+		</div>
+	</div>
+</div><!-- b-about -->
+<div id="block2" class="b-choose">
+	<div class="b-choose__content site-width">
+		<h2 class="b-choose__title">Почему родители выбирают нас</h2>
+		<div class="b-choose__items">
+			<div class="b-choose__item">
+				<div class="b-choose__subtitle"><span>Индивидуальная программа</span> <img src="img/choose-img1.png"></div>
+				<div class="b-choose__text">Ваш ребёнок - один такой на белом свете! И он обязательно отличается от других детей. Ведь он – индивидуальность со своим характером, желаниями и способностями.
+				Мы составляем для каждого ребенка свою, особенную, программу, чтобы развивать самостоятельность, личность, 
+				а главное, чтобы занятия приносили удовольствие ребенку, заинтересовывали его, не вызывали отторжение. </div>
+			</div>
+			<div class="b-choose__item b-choose__item--small">
+				<div class="b-choose__subtitle"><span>Атмосфера</span> <img src="img/choose-img2.png"></div>
+				<div class="b-choose__text">Атмосферу доброй детской сказки без правильных скучных линий 
+				и острых углов создавал известный детский дизайнер с душой ребёнка Юрий Сырков.</div>
+			</div>
+			<div class="b-choose__item b-choose__item--small">
+				<div class="b-choose__subtitle"><span>Чистый воздух</span> <img src="img/choose-img3.png"></div>
+				<div class="b-choose__text">Увлажнитель воздуха, контроль 
+				за температурой в помещении, очиститель воздуха,  - всё это создаёт безопасную и комфортную атмосферу в нашем центре.</div>
+			</div>
+			<div class="b-choose__item">
+				<div class="b-choose__subtitle"><span>Чистая вода</span> <img src="img/choose-img4.png"></div>
+				<div class="b-choose__text">Важно, чтобы в течение дня ребёнок утолял жажду чистой питьевой водой, а не соками, сладким чаем или разбавленными сгущенным молоком напитками. В нашем частном детском саду мы следим за этим, регулярно пополняем запасы чистой питьевой воды и разливаем её в индивидуальные бутылочки!</div>
+			</div>
+			<div class="b-choose__form">
+				<div class="b-choose__form-title">Оставьте заявку и запишитесь на ознакомительный день, чтобы увидеть все своими глазами!</div>
+				<div class="b-choose__img"><img src="img/choose-bg.png"></div>
+				<form action="#" class="b-choose__block">
+					<div class="b-choose__block-in">
+						<input type="text" placeholder="+7 (999) 000-00-00" class="b-choose__phone">
+						<button class="b-choose__button">Записаться</button>
+					</div>
+				</form>
+			</div>
+		</div>	
+	</div>
+</div><!-- b-choose -->
+<div class="b-educators">
+	<div id="block3" class="b-educators__content site-width">
+		<h2 class="b-educators__title">Педогоги - носители англиского языка</h2>
+		<div class="b-educators__text">Параллельно с применяемой методикой развития Марии Монтессори, мы вовлекаем ребёнка в изучение английского языка. Мы не просто называем предметы и говорим отдельные фразы на иностранном языке, мы активно общаемся с детьми 
+		и в повседневной жизни. Подобное изучение языка является самым комфортным и результативным для детского возраста. </div>
+		<div class="b-educators__items">
+			<div class="b-educators__item">
+				<div style="background-image: url(img/educators-img1.png);" class="b-educators__img"><img src="img/educators-img1.png"></div>
+				<div class="b-educators__block">
+					<div class="b-educators__item-title">Иванова Екатерина Ивановна</div>
+					<div class="b-educators__item-text">Носитель английского языка</div>
+				</div>	
+			</div>
+			<div class="b-educators__item">
+				<div style="background-image: url(img/educators-img1.png);" class="b-educators__img"><img src="img/educators-img1.png"></div>
+				<div class="b-educators__block">
+					<div class="b-educators__item-title">Иванова Екатерина Ивановна</div>
+					<div class="b-educators__item-text">Носитель английского языка</div>
+				</div>	
+			</div>
+			<div class="b-educators__item">
+				<div style="background-image: url(img/educators-img1.png);" class="b-educators__img"><img src="img/educators-img1.png"></div>
+				<div class="b-educators__block">
+					<div class="b-educators__item-title">Иванова Екатерина Ивановна</div>
+					<div class="b-educators__item-text">Носитель английского языка</div>
+				</div>	
+			</div>
+		</div>	
+	</div>
+</div><!-- b-educators -->
+<div id="block4" class="b-video">
+	<div class="b-video__content site-width">
+		<h3 class="b-video__title">Развивающие занятия на английском языке с носителем</h3>
+		<div class="b-video__text">
+			Посмотрите короткие отрывки занятий наших воспитанников с носителем английского языка Айзой.
+			<div class="b-video__left"><img src="img/arr-l.svg"></div>
+			<div class="b-video__right"><img src="img/arr-r.svg"></div>
+		</div>
+		<div class="b-video__block">
+			<div class="b-video__item">
+				<iframe allowfullscreen="" src="https://www.youtube.com/embed/1myl3tL0KPE" title="YouTube video player"></iframe>
+				<div style="background-image: url(img/video-img1.jpg);" class="b-video__preview">
+					<img src="img/play.svg">
+				</div>
+			</div>	
+			<div class="b-video__item">
+				<iframe allowfullscreen="" src="https://www.youtube.com/embed/1myl3tL0KPE" title="YouTube video player"></iframe>
+				<div style="background-image: url(img/video-img2.jpg);" class="b-video__preview">
+					<img src="img/play.svg">
+				</div>
+			</div>	
+		</div>
+	</div>
+</div><!-- b-video -->
+
+
+<div class="f-slider">
+	<div class="f-slider__content site-width">
+		<div class="f-slider__title">Фиксируем мгновения радости</div>
+		<div class="f-slider__inner">
+			<div class="f-slider__info">
+				<div class="f-slider__block">
+					<div class="f-slider__subtitle"><span>Познавай играя</span> <img src="img/slider-icon1.png"></div>
+					<div class="f-slider__text">В центре Nice Day нет уроков, как в школе. Только игры и познание путем вовлечения в них ребенка индивидуально или совместно с друзьями.</div>
+				</div>	
+				<div class="f-slider__block">
+					<div class="f-slider__subtitle"><span>Сделай сам</span> <img src="img/slider-icon2.png"></div>
+					<div class="f-slider__text">Большую роль мы уделяем развитию навыков самообслуживания. Ваш ребенок учится справляться с несложными бытовыми работами. Но выбирает именно то занятие, которое ему нравится, по душе!</div>
+				</div>
+				<div class="f-slider__block">
+					<div class="f-slider__subtitle"><span>Целых 3 часа на свежем воздухе</span> <img src="img/slider-icon3.png"></div>
+					<div class="f-slider__text">Дошкольный возраст - это время веселых игр, развлечений, и самой активной стадии физического развития детей. Наши воспитатели заботятся, чтобы ваш ребёнок развивал ловкость, смекалку  и выносливость, а процесс социальной адаптации стал, благодаря играм, максимально естественным!</div>
+				</div>
+			</div>
+			<div class="f-slider__part">
+				
+				<div class="f-slider__gallery f-slider__gallery--max owl-carousel owl-theme owl-theme--main">
+				  <a class="f-slider__item spotlight" href="img/slider-img1.jpg" style="background-image: url(img/slider-img1.jpg);"></a>
+				  <a class="f-slider__item spotlight" href="img/slider-img2.jpg" style="background-image: url(img/slider-img2.jpg);"></a>
+				  <a class="f-slider__item spotlight" href="img/slider-img3.jpg" style="background-image: url(img/slider-img3.jpg);"></a>
+				  <a class="f-slider__item spotlight" href="img/slider-img4.jpg" style="background-image: url(img/slider-img4.jpg);"></a>
+				</div>
+
+				<div class="f-slider__gallery f-slider__gallery--min owl-carousel owl-theme owl-theme--ctrl">
+				  <div data-index="1" style="background-image: url(img/slider-img1.jpg);" class="f-slider__item"></div>
+				  <div data-index="2" style="background-image: url(img/slider-img2.jpg);" class="f-slider__item"></div>
+				  <div data-index="3" style="background-image: url(img/slider-img3.jpg);" class="f-slider__item"></div>
+				  <div data-index="4" style="background-image: url(img/slider-img4.jpg);" class="f-slider__item"></div>
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+</div><!-- f-slider -->
+<div class="b-form">
+	<div class="b-form__content site-width">
+		<div class="b-form__container">
+			<div class="b-form__block">
+				<h2 class="b-form__title">Получить индивидуальную конусультацию</h2>
+				<div class="b-form__text">Заполните форму записи, и мы свяжемся с Вами в ближайшее время.</div>
+				<form action="" method="get" class="f-form">
+	<div class="f-form__block">
+		<input type="text" placeholder="Полное имя">
+		<input type="text" placeholder="+7" class="f-form__phone">
+		<button type="submit" class="f-form__button btn-2" value="submit">Получить консультацию</button>
+	</div>
+</form><!-- f-form -->
+				<div class="b-form__img"><img src="img/form-img.png"></div>
+			</div>
+		</div>
+	</div>
+</div><!-- b-form -->
+<div id="block5" class="b-cost">
+	<div class="b-cost__content site-width">
+		<h2 class="b-cost__title">Стоимость</h2>
+		<div class="b-cost__items">
+			<div class="b-cost__item">
+				<div class="b-cost__info">
+					<div class="b-cost__block">
+						<div class="b-cost__subtitle">Ежемесячный платеж</div>
+						<div class="b-cost__sum">25 000 ₽</div>
+					</div>
+					<div class="b-cost__time">с 7:00 до 13:00</div>
+				</div>
+			</div>	
+			<div class="b-cost__item">
+				<div class="b-cost__info">
+					<div class="b-cost__block">
+						<div class="b-cost__subtitle">Ежемесячный платеж</div>
+						<div class="b-cost__sum">25 000 ₽</div>
+					</div>
+					<div class="b-cost__time">с 7:00 до 13:00</div>
+				</div>
+			</div>	
+			<div class="b-cost__item">
+				<div class="b-cost__info">
+					<div class="b-cost__block">
+						<div class="b-cost__subtitle">Ежемесячный платеж</div>
+						<div class="b-cost__sum">25 000 ₽</div>
+					</div>
+					<div class="b-cost__time">с 7:00 до 13:00</div>
+				</div>
+			</div>		
+			<div class="b-cost__item b-cost__item--width">
+				<div class="b-cost__info">
+					<div class="b-cost__block b-cost__block--width">
+						<div class="b-cost__subtitle b-cost__subtitle--width">Разовый платеж</div>
+						<div class="b-cost__sum b-cost__sum--width">500  ₽ в час</div>
+					</div>
+					<div class="b-cost__time b-cost__time--width">5 дней адаптации</div>
+					<div class="b-cost__text">Для того, чтобы на 100% определиться с выбором нашего частного детского центра Nice Day, вы можете пройти адаптационный пятидневный период в свободном режиме. Платите только за фактическое пребывание в центре. А не за целый день.</div>
+				</div>
+				<div class="b-cost__img"><img src="img/cost-img.jpg"></div>
+			</div>	
+		</div>	
+	</div>
+</div><!-- b-cost -->
+<div class="b-items">
+	<div class="b-items__content site-width">
+		<h2 class="b-items__title">В стоимость включено</h2>
+		<div class="b-items__items">
+			<div class="b-items__item">
+				<div class="b-items__img"><img src="img/items-img1.png"></div>
+				<div class="b-items__text">Прибывание в группе до 23 человек</div>
+			</div>
+			<div class="b-items__item">
+				<div class="b-items__img"><img src="img/items-img2.png"></div>
+				<div class="b-items__text">Обучающие и развлекательные программы</div>
+			</div>
+			<div class="b-items__item">
+				<div class="b-items__img"><img src="img/items-img3.png"></div>
+				<div class="b-items__text">Питание  согласно прибыванию</div>
+			</div>
+			<div class="b-items__item">
+				<div class="b-items__img"><img src="img/items-img4.png"></div>
+				<div class="b-items__text">Прогулки на  свежем воздухе</div>
+			</div>
+			<div class="b-items__item">
+				<div class="b-items__img"><img src="img/items-img5.png"></div>
+				<div class="b-items__text">Раздаточные матириалы для развития и игр</div>
+			</div>
+			<div class="b-items__item">
+				<div class="b-items__img"><img src="img/items-img6.png"></div>
+				<div class="b-items__text">Общение с носителями английского языка</div>
+			</div>
+		</div>
+	</div>
+</div><!-- b-items -->
+<div class="b-form">
+    <div class="b-form__content site-width">
+        <div style="background-image: url(img/form-bg.jpg);" class="b-form__container b-form__container--orange">
+            <div class="b-form__block b-form__block--orange">
+                <h2 class="b-form__title b-form__title--orange">Пробный день бесплатно!</h2>
+                <div class="b-form__text b-form__text--orange">Заполните форму записи, и мы согласуем с вами удобный день для посещения. Либо позвоните нам по телефону:   <a href="tel:+74951616485">+7 495 161-64-85</a></div>
+                <form action="" method="get" class="f-form">
+                    <div class="f-form__block">
+                        <input type="text" placeholder="Полное имя">
+                        <input type="text" placeholder="+7" class="f-form__phone">
+                        <button type="submit" class="f-form__button f-form__button--orange btn-2" value="submit">Получить консультацию</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="b-slider">
+	<div id="block6" class="b-slider__content site-width">
+		<h2 class="b-slider__title">Честные отзывы</h2>
+
+
+		<div class="b-slider__inner">
+			<div class="b-slider__items owl-carousel">
+				<div class="b-slider__item">
+					<div class="b-slider__user">
+						<div class="b-slider__img"><img src="img/b-slider-img1.png"></div>
+						<div class="b-slider__subtitle">Вячеслав, ИП, Москва</div>
+					</div>	
+					<div class="b-slider__text">Отношение сотрудников вежливое и учтивoе, отвечают развернуто и на понятном языке. Деньги выдали сразу же пoсле того, как заложил мaшину, в размере 400 тыс. рублей. Дaлее все пoгасил и вернул свoю машину, прoблем с этим не вoзникло. Рекoмендую к обращению.</div>
+					<div class="b-slider__block">
+						<div class="b-slider__source">Источник <a href="#">Яндекс</a></div>
+						<div class="b-slider__date">12 декабря 2019</div>
+					</div>	
+				</div>
+				<div class="b-slider__item">
+					<div class="b-slider__user">
+						<div class="b-slider__img"><img src="img/b-slider-img1.png"></div>
+						<div class="b-slider__subtitle">Вячеслав, ИП, Москва</div>
+					</div>	
+					<div class="b-slider__text">Отношение сотрудников вежливое и учтивoе, отвечают развернуто и на понятном языке. Деньги выдали сразу же пoсле того, как заложил мaшину, в размере 400 тыс. рублей. Дaлее все пoгасил и вернул свoю машину, прoблем с этим не вoзникло. Рекoмендую к обращению.</div>
+					<div class="b-slider__block">
+						<div class="b-slider__source">Источник <a href="#">Яндекс</a></div>
+						<div class="b-slider__date">12 декабря 2019</div>
+					</div>	
+				</div>
+				<div class="b-slider__item">
+					<div class="b-slider__user">
+						<div class="b-slider__img"><img src="img/b-slider-img1.png"></div>
+						<div class="b-slider__subtitle">Вячеслав, ИП, Москва</div>
+					</div>	
+					<div class="b-slider__text">Отношение сотрудников вежливое и учтивoе, отвечают развернуто и на понятном языке. Деньги выдали сразу же пoсле того, как заложил мaшину, в размере 400 тыс. рублей. Дaлее все пoгасил и вернул свoю машину, прoблем с этим не вoзникло. Рекoмендую к обращению.</div>
+					<div class="b-slider__block">
+						<div class="b-slider__source">Источник <a href="#">Яндекс</a></div>
+						<div class="b-slider__date">12 декабря 2019</div>
+					</div>	
+				</div>
+				<div class="b-slider__item">
+					<div class="b-slider__user">
+						<div class="b-slider__img"><img src="img/b-slider-img1.png"></div>
+						<div class="b-slider__subtitle">Вячеслав, ИП, Москва</div>
+					</div>	
+					<div class="b-slider__text">Отношение сотрудников вежливое и учтивoе, отвечают развернуто и на понятном языке. Деньги выдали сразу же пoсле того, как заложил мaшину, в размере 400 тыс. рублей. Дaлее все пoгасил и вернул свoю машину, прoблем с этим не вoзникло. Рекoмендую к обращению.</div>
+					<div class="b-slider__block">
+						<div class="b-slider__source">Источник <a href="#">Яндекс</a></div>
+						<div class="b-slider__date">12 декабря 2019</div>
+					</div>	
+				</div>
+				<div class="b-slider__item">
+					<div class="b-slider__user">
+						<div class="b-slider__img"><img src="img/b-slider-img1.png"></div>
+						<div class="b-slider__subtitle">Вячеслав, ИП, Москва</div>
+					</div>	
+					<div class="b-slider__text">Отношение сотрудников вежливое и учтивoе, отвечают развернуто и на понятном языке. Деньги выдали сразу же пoсле того, как заложил мaшину, в размере 400 тыс. рублей. Дaлее все пoгасил и вернул свoю машину, прoблем с этим не вoзникло. Рекoмендую к обращению.</div>
+					<div class="b-slider__block">
+						<div class="b-slider__source">Источник <a href="#">Яндекс</a></div>
+						<div class="b-slider__date">12 декабря 2019</div>
+					</div>	
+				</div>
+			</div>
+		</div>
+	</div>
+</div><!-- b-slider -->
+<div class="b-map">
+	<div class="b-map__content site-width">
+		<div class="b-map__info">
+			<h2 class="b-map__title">Добро пожаловать</h2>
+			<div class="b-map__workTime">Работаем пн-пт: с 7.00 до 19.00</div>
+			<div class="b-map__adress"><span>Адрес: </span>Московская область г. Химки, мкр. Клязьма-Старбеево, д. Ивакино, ул. Береговая, 2 ЖК "Берег"</div>
+			<a href="tel:+ 74951616485" class="b-map__item">
+				<img src="img/map-phone.svg">
+				<span>+ 7 (495) 161-64-85</span>
+			</a>
+			<a href="mailto:nathalie.malaya@gmail.com" class="b-map__item">
+				<img src="img/map-mail.svg">
+				<span>nathalie.malaya@gmail.com</span>
+			</a>
+			<div class="b-map__button">
+				<a href="#popup2" class="btn-1">Заказать звонок</a>
+			</div>
+			<a href="#" class="b-map__whatsapp">
+				<img src="img/map-whatsapp.svg">
+				<span>Написать в WhatsApp</span>
+			</a>
+		</div>
+		<div class="b-map__map">
+			<div id="map_contact" class="b-map__map-inner"></div>
+		</div>
+	</div>
+</div><!-- b-map -->
+
+
+
+
+                </main><!-- e:main -->
+
+
+            </div><!-- b:m-content -->
+            
+            <footer class="app-footer">
+	<div class="app-footer__content site-width">
+		<div class="app-footer__info">
+			<a href="#" class="app-footer__logo"><img src="img/logo.svg"></a>
+			<div class="app-footer__adress">
+				<div class="app-footer__text">г. Химки, ЖК "Берег", ул. Береговая, 2</div>
+				<div class="app-footer__text">Association Montessori International (AMI)</div>
+			</div>	
+		</div>
+		<div class="app-footer__block">
+			<a href="tel:+74951616485" class="app-footer__number">+ 7 (495) 161-64-85</a>
+			<div class="app-footer__button"><a href="#popup2" class="btn-1">Заказать звонок</a></div>
+		</div>	
+	</div>
+</footer><!-- b:app-footer -->
+
+
+        </div><!-- b:wrapper -->
+
+        <button type="button" class="page-scroller">
+    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20" class="page-scroller__ctrl">
+        <path d="M2.582 13.891c-0.272 0.268-0.709 0.268-0.979 0s-0.271-0.701 0-0.969l7.908-7.83c0.27-0.268 0.707-0.268 0.979 0l7.908 7.83c0.27 0.268 0.27 0.701 0 0.969s-0.709 0.268-0.978 0l-7.42-7.141-7.418 7.141z"></path>
+    </svg>
+</button><!-- b:m-page-scroller -->
+
+
+        
+    <div data-remodal-id="popup" data-remodal-options="hashTracking: true, closeOnOutsideClick: true" class="remodal">
+    <div data-remodal-action="close" class="remodal-close"></div>
+    <div class="remodal-content">
+    	<form class="remodal-form">
+    		<div class="remodal-form__title">Записаться</div>
+    		<div class="remodal-form__item">
+    			<input required="" type="text" placeholder="Имя">
+    		</div>
+    		<div class="remodal-form__item">
+    			<input required="" type="tel" placeholder="Телефон" class="remodal-form__phone">
+    		</div>
+    		<button type="submit" class="remodal-form__button btn-2">Записаться</button>
+    		<div class="remodal-form__note">Нажимая на кнопку, я соглашаюсь  с политикой конфиденциальности</div>
+    	</form>
+    </div>
+</div>
+
+
+
+<div data-remodal-id="popup2" data-remodal-options="hashTracking: true, closeOnOutsideClick: true" class="remodal">
+    <div data-remodal-action="close" class="remodal-close"></div>
+    <div class="remodal-content">
+    	<form class="remodal-form">
+    		<div class="remodal-form__title">Заказать звонок</div>
+    		<div class="remodal-form__item">
+    			<input required="" type="text" placeholder="Имя">
+    		</div>
+    		<div class="remodal-form__item">
+    			<input required="" type="tel" placeholder="Телефон" class="remodal-form__phone">
+    		</div>
+    		<button type="submit" class="remodal-form__button btn-2">Связаться со мной</button>
+    		<div class="remodal-form__note">Нажимая на кнопку, я соглашаюсь  с политикой конфиденциальности</div>
+    	</form>
+    </div>
+</div>
+
+
+        
+        <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU"></script>
+        <script src="js/vendors/jquery-3.4.1.min.js"></script>
+        <script src="js/plugins.min.js"></script>
+        <script src="js/app.js"></script>
+
+    </body><!-- b:w-page -->
+</html>

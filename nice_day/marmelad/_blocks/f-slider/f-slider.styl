@@ -1,0 +1,153 @@
+.f-slider
+	font-family 'Manrope'
+	margin 144px 0 
+	
+	&__title 
+		font-weight bold
+		font-size 42px
+		line-height 57px
+		color #2E2E2E
+		margin-bottom 38px
+		
+	&__subtitle 
+		display flex
+		align-items center
+		margin-bottom 15px
+		span	
+			font-weight bold
+			font-size 24px
+			line-height 120%
+			color #000000
+			opacity 0.7
+			flex 1 
+			
+	&__text 
+		font-weight 500
+		font-size 15px
+		line-height 150%
+		color #395260
+		opacity 0.7
+		
+	&__info 
+		width 31.5%
+		
+	&__block 
+		margin-bottom 40px
+		&:last-child 
+			margin-bottom 0
+
+	&__inner 
+		display flex
+		align-items flex-start
+		justify-content space-between
+		
+	&__info 
+		width 370px
+		margin-right 20px
+		
+	&__part 
+		flex 1 
+		position relative
+		max-width 720px 
+		
+	&__item 
+		display block
+		position relative
+		border-radius 10px 
+		background-size cover
+		background-position 50% 0
+		background-repeat no-repeat
+		
+		&:before 
+			content ''
+			display block
+			
+			
+	&__gallery 
+		&--max 
+			.f-slider__item:before
+				padding-top calc(9.2 / 16 * 100%)
+		&--min 
+			position static
+			margin-top 15px
+			.f-slider__item
+				cursor pointer 
+				&:before
+					padding-top calc(11.2 / 16 * 100%)
+
+	.owl-dots
+		display flex
+		flex-wrap wrap 
+		justify-content center
+		padding-top 17px
+		*
+			width: 6px;
+			height: 6px;
+			outline none 
+			background: rgba(255, 155, 117, 0.8) !important;
+			border-radius 100%
+			margin 0 4px
+			transition .4s ease all
+			&.active,
+			&:hover 
+				background #FE9269 !important
+				box-shadow 0 0 0 4px #FE9269 
+				
+	.owl-nav
+		> *
+			position absolute
+			top calc(5.4 / 16 * 100%)
+			transform translateY(-50%)
+			outline none 
+			z-index 5
+			&.owl-prev
+				left 24px
+			
+			&.owl-next 
+				right 24px
+				
+	@media screen and (max-width: 1024px) 
+		margin 80px 0 
+
+		&__inner 
+			display block
+			
+		&__info 
+			margin 0 0 40px 
+			width 100%
+			display flex
+			flex-wrap wrap 
+			justify-content space-between
+			
+		&__block 
+			min-width 50%
+			padding 0 20px 
+			flex 1 
+			
+		&__subtitle 
+			img 
+				max-width 30px
+			
+	@media screen and (max-width: 768px)
+		margin 60px 0 
+		
+		&__block 
+			min-width 1px
+			width 100%
+			flex none 
+			padding 0
+
+		&__title 
+			font-size 32px
+			
+	@media screen and (max-width: 480px) 
+		margin 40px 0 
+		
+		&__title 
+			font-size 24px
+			margin-bottom 20px
+			line-height 1.3
+			
+		&__subtitle 
+			span 
+				font-size 18px
